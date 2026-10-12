@@ -1,0 +1,248 @@
+{
+ "corpus": 129437,
+ "comparable": 129133,
+ "source": "QM9 (dsgdb9nsd), 13C predicted by the shipped network",
+ "levels": {
+  "0.01": {
+   "pairs": 2,
+   "molecules": 4,
+   "different_skeleton": 2,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    }
+   ]
+  },
+  "0.05": {
+   "pairs": 2,
+   "molecules": 4,
+   "different_skeleton": 2,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    }
+   ]
+  },
+  "0.1": {
+   "pairs": 2,
+   "molecules": 4,
+   "different_skeleton": 2,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    }
+   ]
+  },
+  "0.25": {
+   "pairs": 2,
+   "molecules": 4,
+   "different_skeleton": 2,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    }
+   ]
+  },
+  "0.5": {
+   "pairs": 15,
+   "molecules": 30,
+   "different_skeleton": 15,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "CC12OC1(C)C1OC21",
+     "b": "CC12OC1C1OC21C",
+     "formula": "C6H8O2",
+     "w1_ppm": 0.2921
+    },
+    {
+     "a": "NC1=NN(C=O)N=N1",
+     "b": "N=CNC1=NON=N1",
+     "formula": "C2H3N5O",
+     "w1_ppm": 0.2928
+    },
+    {
+     "a": "OCC1=NC=NNC1=O",
+     "b": "OCC1=CN=C(O)N=N1",
+     "formula": "C4H5N3O2",
+     "w1_ppm": 0.3065
+    },
+    {
+     "a": "NC1=C(O)NC(O)=C1N",
+     "b": "NC1=C(O)C(O)=C(N)N1",
+     "formula": "C4H7N3O2",
+     "w1_ppm": 0.3374
+    },
+    {
+     "a": "N=C1NC(=O)N=NO1",
+     "b": "NC1=NON=NC1=O",
+     "formula": "C2H2N4O2",
+     "w1_ppm": 0.349
+    },
+    {
+     "a": "O=N(=O)C1=CN=NC=N1",
+     "b": "O=N(=O)C1=CN=CN=N1",
+     "formula": "C3H2N4O2",
+     "w1_ppm": 0.3882
+    }
+   ]
+  },
+  "1.0": {
+   "pairs": 152,
+   "molecules": 300,
+   "different_skeleton": 152,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "CC12OC1(C)C1OC21",
+     "b": "CC12OC1C1OC21C",
+     "formula": "C6H8O2",
+     "w1_ppm": 0.2921
+    },
+    {
+     "a": "NC1=NN(C=O)N=N1",
+     "b": "N=CNC1=NON=N1",
+     "formula": "C2H3N5O",
+     "w1_ppm": 0.2928
+    },
+    {
+     "a": "OCC1=NC=NNC1=O",
+     "b": "OCC1=CN=C(O)N=N1",
+     "formula": "C4H5N3O2",
+     "w1_ppm": 0.3065
+    },
+    {
+     "a": "NC1=C(O)NC(O)=C1N",
+     "b": "NC1=C(O)C(O)=C(N)N1",
+     "formula": "C4H7N3O2",
+     "w1_ppm": 0.3374
+    },
+    {
+     "a": "N=C1NC(=O)N=NO1",
+     "b": "NC1=NON=NC1=O",
+     "formula": "C2H2N4O2",
+     "w1_ppm": 0.349
+    },
+    {
+     "a": "O=N(=O)C1=CN=NC=N1",
+     "b": "O=N(=O)C1=CN=CN=N1",
+     "formula": "C3H2N4O2",
+     "w1_ppm": 0.3882
+    }
+   ]
+  },
+  "2.0": {
+   "pairs": 2285,
+   "molecules": 4307,
+   "different_skeleton": 2285,
+   "examples": [
+    {
+     "a": "C1C2OC1C21C2CC1O2",
+     "b": "C1C2OC3CC4OC1C234",
+     "formula": "C7H8O2",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "C1C2CC1C21C2CC1C2",
+     "b": "C1C2CC3CC4CC1C234",
+     "formula": "C9H12",
+     "w1_ppm": 0.0
+    },
+    {
+     "a": "CC12OC1(C)C1OC21",
+     "b": "CC12OC1C1OC21C",
+     "formula": "C6H8O2",
+     "w1_ppm": 0.2921
+    },
+    {
+     "a": "NC1=NN(C=O)N=N1",
+     "b": "N=CNC1=NON=N1",
+     "formula": "C2H3N5O",
+     "w1_ppm": 0.2928
+    },
+    {
+     "a": "OCC1=NC=NNC1=O",
+     "b": "OCC1=CN=C(O)N=N1",
+     "formula": "C4H5N3O2",
+     "w1_ppm": 0.3065
+    },
+    {
+     "a": "NC1=C(O)NC(O)=C1N",
+     "b": "NC1=C(O)C(O)=C(N)N1",
+     "formula": "C4H7N3O2",
+     "w1_ppm": 0.3374
+    },
+    {
+     "a": "N=C1NC(=O)N=NO1",
+     "b": "NC1=NON=NC1=O",
+     "formula": "C2H2N4O2",
+     "w1_ppm": 0.349
+    },
+    {
+     "a": "O=N(=O)C1=CN=NC=N1",
+     "b": "O=N(=O)C1=CN=CN=N1",
+     "formula": "C3H2N4O2",
+     "w1_ppm": 0.3882
+    }
+   ]
+  }
+ }
+}

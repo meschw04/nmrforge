@@ -1,0 +1,50 @@
+{
+ "threshold_ppm": 2.226,
+ "score_within_ppm": 1.344,
+ "n15_tolerance_ppm": 4.04,
+ "rows": {
+  "1H": {
+   "n_containing_pct": 66.67,
+   "amide_pct": 100.0
+  },
+  "hsqc": {
+   "n_containing_pct": 73.33,
+   "amide_pct": 50.0
+  },
+  "cosy": {
+   "n_containing_pct": 53.33,
+   "amide_pct": 100.0
+  },
+  "hmbc": {
+   "n_containing_pct": 86.67,
+   "amide_pct": 100.0
+  },
+  "15N": {
+   "n_containing_pct": 60.0,
+   "amide_pct": 100.0
+  },
+  "hsqc15n": {
+   "n_containing_pct": 26.67,
+   "amide_pct": 50.0
+  },
+  "hmbc + 15N": {
+   "n_containing_pct": 93.33,
+   "amide_pct": 100.0
+  },
+  "hmbc + hsqc15n": {
+   "n_containing_pct": 86.67,
+   "amide_pct": 100.0
+  },
+  "1H + hsqc + cosy + hmbc": {
+   "n_containing_pct": 86.67,
+   "amide_pct": 100.0
+  },
+  "1H + hsqc + cosy + hmbc + 15N + hsqc15n": {
+   "n_containing_pct": 93.33,
+   "amide_pct": 100.0
+  }
+ },
+ "stereo_pairs_set_aside": 46,
+ "pairs_scored": 15,
+ "amide_pairs": 2
+}

@@ -1,0 +1,50 @@
+{
+ "level": "orca/B3LYP/6-31G*/CPCM(chloroform)//B97-3c",
+ "geometry": "B97-3c",
+ "solvent": "chloroform",
+ "n_molecules": 80,
+ "fits": {
+  "13C": {
+   "slope": -0.9315072535893547,
+   "intercept": 187.81789352926964,
+   "r_squared": 0.9819249245273249,
+   "n_points": 610,
+   "n_molecules": 74,
+   "train": {
+    "set": "train",
+    "n": 429,
+    "mae_ppm": 4.151199547415911,
+    "rmsd_ppm": 7.913019336874369,
+    "max_ppm": 85.32898300982346
+   },
+   "test": {
+    "set": "held-out molecules",
+    "n": 181,
+    "mae_ppm": 3.7321287463486974,
+    "rmsd_ppm": 4.768989220842293,
+    "max_ppm": 22.98019053500076
+   }
+  },
+  "1H": {
+   "slope": -1.0809825826207826,
+   "intercept": 32.57436905726166,
+   "r_squared": 0.825966763976406,
+   "n_points": 31,
+   "n_molecules": 8,
+   "train": {
+    "set": "train",
+    "n": 17,
+    "mae_ppm": 0.26779398853507963,
+    "rmsd_ppm": 0.3201949344245482,
+    "max_ppm": 0.7673740274134646
+   },
+   "test": {
+    "set": "held-out molecules",
+    "n": 14,
+    "mae_ppm": 0.7521459400014953,
+    "rmsd_ppm": 0.9939883975679293,
+    "max_ppm": 1.9724319549589344
+   }
+  }
+ }
+}

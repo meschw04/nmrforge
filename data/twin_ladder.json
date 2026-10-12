@@ -1,0 +1,54 @@
+{
+ "threshold_ppm": 1.344,
+ "pairs": 84,
+ "ladder": {
+  "13C": {
+   "separated": 0,
+   "cumulative_pct": 0.0
+  },
+  "1H": {
+   "separated": 80,
+   "cumulative_pct": 95.24
+  },
+  "hsqc": {
+   "separated": 0,
+   "cumulative_pct": 95.24
+  },
+  "cosy": {
+   "separated": 0,
+   "cumulative_pct": 95.24
+  },
+  "hmbc": {
+   "separated": 3,
+   "cumulative_pct": 98.81
+  }
+ },
+ "unseparated": 1,
+ "survivor_examples": [
+  {
+   "a": "CC12OC1(C)C1OC21",
+   "b": "CC12OC1C1OC21C",
+   "formula": "C6H8O2",
+   "13c_w1_ppm": 0.292
+  }
+ ],
+ "independent": {
+  "1H": {
+   "separated": 80,
+   "pct": 95.24
+  },
+  "hsqc": {
+   "separated": 67,
+   "pct": 79.76
+  },
+  "hmbc": {
+   "separated": 83,
+   "pct": 98.81
+  },
+  "cosy": {
+   "separated": 63,
+   "pct": 75.0
+  }
+ },
+ "median_carbons": 5.0
+}

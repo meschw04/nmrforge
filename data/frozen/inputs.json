@@ -1,0 +1,17 @@
+{
+ "data/raw/nmrshiftdb2/nmrshiftdb2withsignals.sd": "0e86688360e23c88ccf0eb82a1251315fa57ec6f5b376dc8886f3311793a0afe",
+ "data/raw/nmrshiftdb2/nmrshiftdb2withsignals_3d.sd": "b55073efc3e2ecb805039f8abd7512754d0bd26c31c3a8ac0904809489be3995",
+ "data/raw/geom/summary_drugs.json": "ef40336c8c19309e8b2512ea67014ab14cd8251ccd69cfd5c5cf4b73518e8d28",
+ "data/raw/bmrb-stats/aa_filt.csv": "20d68c242b13ee43524e5b3538da50841420fece8cec8572cc8ed2abb1ab6023",
+ "data/ml/nmrshiftdb_shifts.jsonl": "9cee82e3fcc40ae590d8e37d93efedb4ff1d436fb19f274861c21027fc3d17dd",
+ "data/delta50_evaluation.json": "15f9d96868d16b96811a40b4bbe32c6dd7398093ea933695954f56da80ccc730",
+ "data/stereo_pairs.json": "102b1b5d3801bd7d4d05be138601d84b0178a699aa73a044c381ffc71275c09b",
+ "data/stereo_dft.jsonl": "897620b6a017505d66644952b52ff3322429d1b7485adb56bb1d53b24c478d91",
+ "data/stereo_dft_crest.jsonl": "1107db64136833b1fd219a14d96a9ae1782be637cb3fce28d7d669cebcab976b",
+ "data/crest_controls.json": "1e94fd28d4265d5b9c973a07a5abde8203eba8c133c986d35728951ca8d2a07c",
+ "data/frozen/nitrogen_orca.tar.xz": "2aa07a4cf0e22fc36635b0b00f429ff04eb5da41f7d271e3ca1704d484bc42ca",
+ "src/nmrforge/data/models/shift_gnn_13c.pt": "c1e906bfd038f6aaa0bcee6a20c214b34293bfdd78833c886f9bf1ae406d6311",
+ "src/nmrforge/data/models/shift_gnn_1h.pt": "9d624598294ffc67580310401668a9cca1cb4b8e07b8a1716a9f7446414d712e",
+ "src/nmrforge/data/models/delta_gnn.pt": "2c2b18670fb844395c62f70c94dfb470e9737895cf0fb2a6a3152c657c320c03",
+ "src/nmrforge/data/fitted_scaling.json": "ab0891ccc6a2f4bff1d2e0ea74a740d415ddd311f54fb11ba0c28897edc94781"
+}

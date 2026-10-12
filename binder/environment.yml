@@ -1,0 +1,14 @@
+# The environment Binder (repo2docker) builds for the tutorials.
+# xtb comes from conda-forge; everything else from pip in postBuild.
+name: nmrforge
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - xtb
+  - git
+  - pip
+  - pip:
+      # CPU-only PyTorch: a fraction of the size of the default CUDA build
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch

@@ -1,0 +1,42 @@
+{
+ "0.1": {
+  "pairs": 43,
+  "same_connectivity": 39,
+  "different_skeleton": 4
+ },
+ "0.25": {
+  "pairs": 57,
+  "same_connectivity": 49,
+  "different_skeleton": 8
+ },
+ "0.5": {
+  "pairs": 68,
+  "same_connectivity": 58,
+  "different_skeleton": 10
+ },
+ "1.0": {
+  "pairs": 98,
+  "same_connectivity": 74,
+  "different_skeleton": 24
+ },
+ "1.344": {
+  "pairs": 130,
+  "same_connectivity": 89,
+  "different_skeleton": 41
+ },
+ "2.0": {
+  "pairs": 275,
+  "same_connectivity": 147,
+  "different_skeleton": 128
+ },
+ "2.226": {
+  "pairs": 332,
+  "same_connectivity": 164,
+  "different_skeleton": 168
+ },
+ "3.0": {
+  "pairs": 673,
+  "same_connectivity": 222,
+  "different_skeleton": 451
+ }
+}

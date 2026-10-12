@@ -1,0 +1,505 @@
+{
+ "maps": {
+  "DFT + scaling": {
+   "C": 2.226,
+   "H": 0.081,
+   "N": 4.04
+  },
+  "DFT + scaling, noise-floored": {
+   "nmrshiftdb2": {
+    "C": 2.950328277414144,
+    "H": 0.3148040803210761,
+    "N": 4.04
+   }
+  },
+  "DFT + scaling, own control": "matched",
+  "DFT + learned correction": {
+   "C": 1.158,
+   "H": 0.064,
+   "N": 4.04
+  },
+  "DFT + learned correction, noise-floored": {
+   "nmrshiftdb2": {
+    "C": 2.950328277414144,
+    "H": 0.3148040803210761,
+    "N": 4.04
+   }
+  },
+  "DFT + learned correction, own control": "matched"
+ },
+ "noise_floor_ppm": {
+  "C": 2.950328277414144,
+  "H": 0.3148040803210761,
+  "N": 0.029111271673968986
+ },
+ "noise_floor_by_source_ppm": {
+  "nmrshiftdb2": {
+   "C": 2.950328277414144,
+   "H": 0.3148040803210761,
+   "N": 0.029111271673968986
+  }
+ },
+ "enantiomer_control_by_source": {
+  "nmrshiftdb2 C": {
+   "median": 0.017109645932844586,
+   "max": 2.950328277414144,
+   "n": 23
+  },
+  "nmrshiftdb2 H": {
+   "median": 0.10013667550842409,
+   "max": 0.3148040803210761,
+   "n": 23
+  },
+  "nmrshiftdb2 N": {
+   "median": 0.012753897024083471,
+   "max": 0.029111271673968986,
+   "n": 4
+  }
+ },
+ "noe_cutoff_angstrom": 4.0,
+ "skipped": {
+  "DFT missing or stereo check failed": 56
+ },
+ "enantiomer_control_max_gap_ppm": {
+  "C": {
+   "median": 0.017109645932844586,
+   "max": 2.950328277414144,
+   "n": 23
+  },
+  "H": {
+   "median": 0.10013667550842409,
+   "max": 0.3148040803210761,
+   "n": 23
+  },
+  "N": {
+   "median": 0.012753897024083471,
+   "max": 0.029111271673968986,
+   "n": 4
+  }
+ },
+ "controls": [
+  {
+   "pair_id": 5,
+   "heavy_atoms": 31,
+   "rotatable": 3,
+   "conformers_a": 8,
+   "conformers_b": 6,
+   "gap_C": 0.5264329846856199,
+   "gap_H": 0.10013667550842409
+  },
+  {
+   "pair_id": 7,
+   "heavy_atoms": 19,
+   "rotatable": 0,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.01495569328872648,
+   "gap_H": 0.0018774504340393072
+  },
+  {
+   "pair_id": 9,
+   "heavy_atoms": 16,
+   "rotatable": 2,
+   "conformers_a": 2,
+   "conformers_b": 2,
+   "gap_C": 1.417683671215343,
+   "gap_H": 0.09054892136581305
+  },
+  {
+   "pair_id": 11,
+   "heavy_atoms": 10,
+   "rotatable": 0,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.013086231627660538,
+   "gap_H": 0.00093872521702143
+  },
+  {
+   "pair_id": 12,
+   "heavy_atoms": 10,
+   "rotatable": 2,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.0074778466443774505,
+   "gap_H": 0.0018774504340424158
+  },
+  {
+   "pair_id": 15,
+   "heavy_atoms": 17,
+   "rotatable": 5,
+   "conformers_a": 16,
+   "conformers_b": 16,
+   "gap_C": 0.317996982856549,
+   "gap_H": 0.1400355054120067
+  },
+  {
+   "pair_id": 17,
+   "heavy_atoms": 12,
+   "rotatable": 3,
+   "conformers_a": 6,
+   "conformers_b": 6,
+   "gap_C": 0.10142717497176079,
+   "gap_H": 0.006859047550398678
+  },
+  {
+   "pair_id": 18,
+   "heavy_atoms": 8,
+   "rotatable": 0,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.005608384983279535,
+   "gap_H": 0.0009387252170212079
+  },
+  {
+   "pair_id": 19,
+   "heavy_atoms": 7,
+   "rotatable": 1,
+   "conformers_a": 2,
+   "conformers_b": 2,
+   "gap_C": 0.052186128502015094,
+   "gap_H": 0.266821656006345
+  },
+  {
+   "pair_id": 21,
+   "heavy_atoms": 26,
+   "rotatable": 2,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.014020962458232589,
+   "gap_H": 0.002816175651060071
+  },
+  {
+   "pair_id": 22,
+   "heavy_atoms": 7,
+   "rotatable": 2,
+   "conformers_a": 5,
+   "conformers_b": 5,
+   "gap_C": 0.010749361415577141,
+   "gap_H": 0.11103557343683157
+  },
+  {
+   "pair_id": 23,
+   "heavy_atoms": 10,
+   "rotatable": 1,
+   "conformers_a": 7,
+   "conformers_b": 7,
+   "gap_C": 0.0059691835959228,
+   "gap_H": 0.12663852320790348
+  },
+  {
+   "pair_id": 24,
+   "heavy_atoms": 18,
+   "rotatable": 4,
+   "conformers_a": 16,
+   "conformers_b": 16,
+   "gap_C": 0.017109645932844586,
+   "gap_H": 0.10748948996853325
+  },
+  {
+   "pair_id": 25,
+   "heavy_atoms": 14,
+   "rotatable": 3,
+   "conformers_a": 7,
+   "conformers_b": 8,
+   "gap_C": 0.6416846869002448,
+   "gap_H": 0.1359360644578227
+  },
+  {
+   "pair_id": 26,
+   "heavy_atoms": 8,
+   "rotatable": 1,
+   "conformers_a": 5,
+   "conformers_b": 6,
+   "gap_C": 0.2604881369241099,
+   "gap_H": 0.0528149338296553
+  },
+  {
+   "pair_id": 27,
+   "heavy_atoms": 9,
+   "rotatable": 1,
+   "conformers_a": 3,
+   "conformers_b": 3,
+   "gap_C": 0.023969086621718816,
+   "gap_H": 0.0010716606753065072
+  },
+  {
+   "pair_id": 28,
+   "heavy_atoms": 21,
+   "rotatable": 1,
+   "conformers_a": 3,
+   "conformers_b": 4,
+   "gap_C": 2.950328277414144,
+   "gap_H": 0.3148040803210761
+  },
+  {
+   "pair_id": 29,
+   "heavy_atoms": 10,
+   "rotatable": 1,
+   "conformers_a": 4,
+   "conformers_b": 4,
+   "gap_C": 0.01417997978227703,
+   "gap_H": 0.12053768336749582
+  },
+  {
+   "pair_id": 31,
+   "heavy_atoms": 20,
+   "rotatable": 1,
+   "conformers_a": 2,
+   "conformers_b": 2,
+   "gap_C": 0.014945057665428862,
+   "gap_H": 0.17332506106182244
+  },
+  {
+   "pair_id": 32,
+   "heavy_atoms": 9,
+   "rotatable": 1,
+   "conformers_a": 4,
+   "conformers_b": 4,
+   "gap_C": 0.0028790607122033407,
+   "gap_H": 0.06143078130312696
+  },
+  {
+   "pair_id": 33,
+   "heavy_atoms": 11,
+   "rotatable": 0,
+   "conformers_a": 3,
+   "conformers_b": 3,
+   "gap_C": 0.00724715607479709,
+   "gap_H": 0.01920598903921822
+  }
+ ],
+ "by_map": {
+  "DFT + scaling": {
+   "all": {
+    "pairs": 28,
+    "13C": 67.86,
+    "1H": 89.29,
+    "15N": 10.71,
+    "hsqc": 89.29,
+    "cosy": 82.14,
+    "hmbc": 89.29,
+    "noesy": 92.86,
+    "any": 92.86
+   },
+   "nmrshiftdb2 E/Z": {
+    "pairs": 3,
+    "13C": 66.67,
+    "1H": 66.67,
+    "15N": 0.0,
+    "hsqc": 66.67,
+    "cosy": 33.33,
+    "hmbc": 66.67,
+    "noesy": 66.67,
+    "any": 66.67
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 25,
+    "13C": 68.0,
+    "1H": 92.0,
+    "15N": 12.0,
+    "hsqc": 92.0,
+    "cosy": 88.0,
+    "hmbc": 92.0,
+    "noesy": 96.0,
+    "any": 96.0
+   },
+   "nmrshiftdb2 enantiomers, CONTROL": {
+    "pairs": 23,
+    "13C": 4.35,
+    "1H": 4.35,
+    "15N": 0.0,
+    "hsqc": 4.35,
+    "cosy": 4.35,
+    "hmbc": 4.35,
+    "noesy": 8.7,
+    "any": 8.7
+   }
+  },
+  "DFT + scaling, noise-floored": {
+   "all": {
+    "pairs": 28,
+    "13C": 60.71,
+    "1H": 53.57,
+    "15N": 10.71,
+    "hsqc": 71.43,
+    "cosy": 60.71,
+    "hmbc": 75.0,
+    "noesy": 78.57,
+    "any": 85.71
+   },
+   "nmrshiftdb2 E/Z": {
+    "pairs": 3,
+    "13C": 33.33,
+    "1H": 66.67,
+    "15N": 0.0,
+    "hsqc": 66.67,
+    "cosy": 33.33,
+    "hmbc": 66.67,
+    "noesy": 66.67,
+    "any": 66.67
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 25,
+    "13C": 64.0,
+    "1H": 52.0,
+    "15N": 12.0,
+    "hsqc": 72.0,
+    "cosy": 64.0,
+    "hmbc": 76.0,
+    "noesy": 80.0,
+    "any": 88.0
+   },
+   "nmrshiftdb2 enantiomers, CONTROL": {
+    "pairs": 23,
+    "13C": 0.0,
+    "1H": 0.0,
+    "15N": 0.0,
+    "hsqc": 0.0,
+    "cosy": 0.0,
+    "hmbc": 0.0,
+    "noesy": 8.7,
+    "any": 8.7
+   }
+  },
+  "DFT + scaling, own control": {
+   "all": {
+    "pairs": 20,
+    "13C": 60.0,
+    "1H": 85.0,
+    "15N": 10.0,
+    "hsqc": 85.0,
+    "cosy": 80.0,
+    "hmbc": 85.0,
+    "noesy": 90.0,
+    "any": 90.0
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 20,
+    "13C": 60.0,
+    "1H": 85.0,
+    "15N": 10.0,
+    "hsqc": 85.0,
+    "cosy": 80.0,
+    "hmbc": 85.0,
+    "noesy": 90.0,
+    "any": 90.0
+   }
+  },
+  "DFT + learned correction": {
+   "all": {
+    "pairs": 28,
+    "13C": 89.29,
+    "1H": 92.86,
+    "15N": 10.71,
+    "hsqc": 92.86,
+    "cosy": 85.71,
+    "hmbc": 92.86,
+    "noesy": 96.43,
+    "any": 96.43
+   },
+   "nmrshiftdb2 E/Z": {
+    "pairs": 3,
+    "13C": 66.67,
+    "1H": 66.67,
+    "15N": 0.0,
+    "hsqc": 66.67,
+    "cosy": 33.33,
+    "hmbc": 66.67,
+    "noesy": 66.67,
+    "any": 66.67
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 25,
+    "13C": 92.0,
+    "1H": 96.0,
+    "15N": 12.0,
+    "hsqc": 96.0,
+    "cosy": 92.0,
+    "hmbc": 96.0,
+    "noesy": 100.0,
+    "any": 100.0
+   },
+   "nmrshiftdb2 enantiomers, CONTROL": {
+    "pairs": 23,
+    "13C": 4.35,
+    "1H": 4.35,
+    "15N": 0.0,
+    "hsqc": 4.35,
+    "cosy": 4.35,
+    "hmbc": 4.35,
+    "noesy": 8.7,
+    "any": 8.7
+   }
+  },
+  "DFT + learned correction, noise-floored": {
+   "all": {
+    "pairs": 28,
+    "13C": 64.29,
+    "1H": 57.14,
+    "15N": 10.71,
+    "hsqc": 71.43,
+    "cosy": 60.71,
+    "hmbc": 71.43,
+    "noesy": 82.14,
+    "any": 85.71
+   },
+   "nmrshiftdb2 E/Z": {
+    "pairs": 3,
+    "13C": 33.33,
+    "1H": 66.67,
+    "15N": 0.0,
+    "hsqc": 66.67,
+    "cosy": 33.33,
+    "hmbc": 66.67,
+    "noesy": 66.67,
+    "any": 66.67
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 25,
+    "13C": 68.0,
+    "1H": 56.0,
+    "15N": 12.0,
+    "hsqc": 72.0,
+    "cosy": 64.0,
+    "hmbc": 72.0,
+    "noesy": 84.0,
+    "any": 88.0
+   },
+   "nmrshiftdb2 enantiomers, CONTROL": {
+    "pairs": 23,
+    "13C": 4.35,
+    "1H": 0.0,
+    "15N": 0.0,
+    "hsqc": 0.0,
+    "cosy": 0.0,
+    "hmbc": 4.35,
+    "noesy": 8.7,
+    "any": 8.7
+   }
+  },
+  "DFT + learned correction, own control": {
+   "all": {
+    "pairs": 20,
+    "13C": 90.0,
+    "1H": 85.0,
+    "15N": 10.0,
+    "hsqc": 90.0,
+    "cosy": 80.0,
+    "hmbc": 90.0,
+    "noesy": 90.0,
+    "any": 95.0
+   },
+   "nmrshiftdb2 diastereomers": {
+    "pairs": 20,
+    "13C": 90.0,
+    "1H": 85.0,
+    "15N": 10.0,
+    "hsqc": 90.0,
+    "cosy": 80.0,
+    "hmbc": 90.0,
+    "noesy": 90.0,
+    "any": 95.0
+   }
+  }
+ }
+}

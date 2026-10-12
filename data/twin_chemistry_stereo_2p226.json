@@ -1,0 +1,142 @@
+{
+ "threshold_ppm": 2.226,
+ "corpus": 32526,
+ "pairs": 332,
+ "twin_rate_by_size": {
+  "1-4": {
+   "molecules": 2328,
+   "twinned": 39,
+   "rate_pct": 1.675
+  },
+  "5-7": {
+   "molecules": 7727,
+   "twinned": 187,
+   "rate_pct": 2.42
+  },
+  "8-10": {
+   "molecules": 8985,
+   "twinned": 181,
+   "rate_pct": 2.014
+  },
+  "11-14": {
+   "molecules": 6804,
+   "twinned": 116,
+   "rate_pct": 1.705
+  },
+  "15-20": {
+   "molecules": 4518,
+   "twinned": 48,
+   "rate_pct": 1.062
+  },
+  "21+": {
+   "molecules": 2164,
+   "twinned": 46,
+   "rate_pct": 2.126
+  }
+ },
+ "separating_power_by_size": {
+  "1-4": {
+   "pairs": 21,
+   "1H": 38.1,
+   "hsqc": 38.1,
+   "cosy": 38.1,
+   "hmbc": 38.1
+  },
+  "5-7": {
+   "pairs": 99,
+   "1H": 43.43,
+   "hsqc": 48.48,
+   "cosy": 41.41,
+   "hmbc": 52.53
+  },
+  "8-10": {
+   "pairs": 94,
+   "1H": 48.94,
+   "hsqc": 55.32,
+   "cosy": 52.13,
+   "hmbc": 62.77
+  },
+  "11-14": {
+   "pairs": 71,
+   "1H": 61.97,
+   "hsqc": 61.97,
+   "cosy": 53.52,
+   "hmbc": 73.24
+  },
+  "15-20": {
+   "pairs": 24,
+   "1H": 8.33,
+   "hsqc": 12.5,
+   "cosy": 4.17,
+   "hmbc": 12.5
+  },
+  "21+": {
+   "pairs": 23,
+   "1H": 8.7,
+   "hsqc": 8.7,
+   "cosy": 26.09,
+   "hmbc": 21.74
+  }
+ },
+ "separating_power_by_chemistry": {
+  "amide / peptide-like": {
+   "pairs": 21,
+   "1H": 23.81,
+   "hsqc": 19.05,
+   "cosy": 28.57,
+   "hmbc": 28.57
+  },
+  "aromatic-rich": {
+   "pairs": 151,
+   "1H": 67.55,
+   "hsqc": 75.5,
+   "cosy": 62.91,
+   "hmbc": 86.75
+  },
+  "carbonyl": {
+   "pairs": 148,
+   "1H": 33.11,
+   "hsqc": 35.14,
+   "cosy": 34.46,
+   "hmbc": 39.19
+  },
+  "fully saturated": {
+   "pairs": 152,
+   "1H": 22.37,
+   "hsqc": 22.37,
+   "cosy": 26.97,
+   "hmbc": 24.34
+  },
+  "heteroatom-rich": {
+   "pairs": 63,
+   "1H": 26.98,
+   "hsqc": 26.98,
+   "cosy": 28.57,
+   "hmbc": 26.98
+  },
+  "polycyclic": {
+   "pairs": 57,
+   "1H": 19.3,
+   "hsqc": 22.81,
+   "cosy": 22.81,
+   "hmbc": 28.07
+  }
+ },
+ "separating_power_by_skeleton": {
+  "different skeleton": {
+   "pairs": 168,
+   "1H": 77.38,
+   "hsqc": 84.52,
+   "cosy": 72.02,
+   "hmbc": 97.02
+  },
+  "same skeleton": {
+   "pairs": 164,
+   "1H": 9.15,
+   "hsqc": 9.15,
+   "cosy": 13.41,
+   "hmbc": 9.76
+  }
+ },
+ "include_stereo": true
+}

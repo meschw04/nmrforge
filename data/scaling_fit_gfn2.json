@@ -1,0 +1,29 @@
+{
+ "level": "orca/PBE0/pcSseg-2/CPCM(chloroform)//gfn2",
+ "geometry": "gfn2",
+ "solvent": "chloroform",
+ "n_molecules": 80,
+ "fits": {
+  "13C": {
+   "slope": -0.940234075080514,
+   "intercept": 166.4128887448195,
+   "r_squared": 0.4508066862822605,
+   "n_points": 592,
+   "n_molecules": 72,
+   "train": {
+    "set": "train",
+    "n": 438,
+    "mae_ppm": 13.437914587652804,
+    "rmsd_ppm": 37.50051562486703,
+    "max_ppm": 452.1486167659956
+   },
+   "test": {
+    "set": "held-out molecules",
+    "n": 154,
+    "mae_ppm": 26.401251009812466,
+    "rmsd_ppm": 79.42750853485909,
+    "max_ppm": 724.692424577854
+   }
+  }
+ }
+}

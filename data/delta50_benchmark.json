@@ -1,0 +1,20 @@
+{
+ "13C": {
+  "n_molecules": 40,
+  "n_shifts": 110,
+  "dft_mae_ppm": 2.2444256056084853,
+  "dft_rmsd_ppm": 2.9113792892856294,
+  "gnn_mae_ppm": 1.9264895659938006,
+  "gnn_rmsd_ppm": 4.531110411868432,
+  "skipped": []
+ },
+ "1H": {
+  "n_molecules": 35,
+  "n_shifts": 73,
+  "dft_mae_ppm": 0.14117840307821103,
+  "dft_rmsd_ppm": 0.183696262780013,
+  "gnn_mae_ppm": 0.6034273657878604,
+  "gnn_rmsd_ppm": 0.7123396303343424,
+  "skipped": []
+ }
+}

@@ -1,0 +1,199 @@
+{
+ "tolerance": {
+  "13C": 1.344,
+  "1H": 0.134,
+  "15N": 4.04
+ },
+ "experiments": [
+  "13c_dept",
+  "1H",
+  "1h_int",
+  "hsqc",
+  "cosy",
+  "hmbc"
+ ],
+ "nmrshiftdb2": {
+  "corpus": 32526,
+  "twin_pairs": 130,
+  "twin_pairs_with_dept": 99,
+  "twin_rate_pct_with_dept": 0.5810736026563365
+ },
+ "GEOM-Drug": {
+  "corpus": 290663,
+  "twin_pairs": 3244,
+  "twin_pairs_with_dept": 3119,
+  "twin_rate_pct_with_dept": 1.72054922711181,
+  "constitutional": {
+   "pairs": 497,
+   "13c_dept": {
+    "counted": 25.150905432595575,
+    "count_free": 20.925553319919516
+   },
+   "1H": {
+    "counted": 57.34406438631791,
+    "count_free": 43.86317907444668
+   },
+   "1h_int": {
+    "counted": 66.39839034205231,
+    "count_free": 65.19114688128772
+   },
+   "hsqc": {
+    "counted": 57.947686116700204,
+    "count_free": 56.53923541247485
+   },
+   "cosy": {
+    "counted": 66.19718309859155,
+    "count_free": 57.74647887323944
+   },
+   "hmbc": {
+    "counted": 93.56136820925553,
+    "count_free": 88.32997987927565
+   }
+  },
+  "by_size": {
+   "15-20": {
+    "pairs": 237,
+    "13c_dept": {
+     "counted": 24.050632911392405,
+     "count_free": 19.831223628691983
+    },
+    "1H": {
+     "counted": 57.80590717299578,
+     "count_free": 44.72573839662447
+    },
+    "1h_int": {
+     "counted": 68.35443037974683,
+     "count_free": 67.51054852320675
+    },
+    "hsqc": {
+     "counted": 58.64978902953587,
+     "count_free": 55.69620253164557
+    },
+    "cosy": {
+     "counted": 65.82278481012658,
+     "count_free": 59.07172995780591
+    },
+    "hmbc": {
+     "counted": 96.20253164556962,
+     "count_free": 91.56118143459915
+    }
+   },
+   "21-30": {
+    "pairs": 71,
+    "13c_dept": {
+     "counted": 16.901408450704224,
+     "count_free": 15.492957746478874
+    },
+    "1H": {
+     "counted": 49.29577464788732,
+     "count_free": 38.028169014084504
+    },
+    "1h_int": {
+     "counted": 53.521126760563384,
+     "count_free": 53.521126760563384
+    },
+    "hsqc": {
+     "counted": 52.11267605633803,
+     "count_free": 52.11267605633803
+    },
+    "cosy": {
+     "counted": 60.563380281690144,
+     "count_free": 56.33802816901409
+    },
+    "hmbc": {
+     "counted": 84.50704225352112,
+     "count_free": 83.09859154929578
+    }
+   },
+   "11-14": {
+    "pairs": 164,
+    "13c_dept": {
+     "counted": 31.70731707317073,
+     "count_free": 25.609756097560975
+    },
+    "1H": {
+     "counted": 59.146341463414636,
+     "count_free": 42.68292682926829
+    },
+    "1h_int": {
+     "counted": 68.29268292682927,
+     "count_free": 65.85365853658537
+    },
+    "hsqc": {
+     "counted": 58.53658536585366,
+     "count_free": 58.53658536585366
+    },
+    "cosy": {
+     "counted": 71.34146341463415,
+     "count_free": 57.926829268292686
+    },
+    "hmbc": {
+     "counted": 93.29268292682927,
+     "count_free": 85.36585365853658
+    }
+   },
+   "8-10": {
+    "pairs": 20,
+    "13c_dept": {
+     "counted": 20.0,
+     "count_free": 20.0
+    },
+    "1H": {
+     "counted": 65.0,
+     "count_free": 60.0
+    },
+    "1h_int": {
+     "counted": 70.0,
+     "count_free": 70.0
+    },
+    "hsqc": {
+     "counted": 65.0,
+     "count_free": 65.0
+    },
+    "cosy": {
+     "counted": 60.0,
+     "count_free": 55.0
+    },
+    "hmbc": {
+     "counted": 95.0,
+     "count_free": 90.0
+    }
+   },
+   "5-7": {
+    "pairs": 4,
+    "13c_dept": {
+     "counted": 0.0,
+     "count_free": 0.0
+    },
+    "1H": {
+     "counted": 75.0,
+     "count_free": 75.0
+    },
+    "1h_int": {
+     "counted": 75.0,
+     "count_free": 75.0
+    },
+    "hsqc": {
+     "counted": 75.0,
+     "count_free": 75.0
+    },
+    "cosy": {
+     "counted": 25.0,
+     "count_free": 25.0
+    },
+    "hmbc": {
+     "counted": 100.0,
+     "count_free": 100.0
+    }
+   }
+  }
+ },
+ "near_misses": {
+  "pairs": 20,
+  "separated_by": {
+   "1h_int": 5,
+   "13c_dept": 0
+  },
+  "survive_everything": 15
+ }
+}

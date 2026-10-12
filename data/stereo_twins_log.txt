@@ -1,0 +1,50 @@
+enantiomer control (should be conformer noise only), max per-pair gap:
+  GEOM-Drug    C: median 4.046 ppm, worst 4.881 ppm, n = 4
+  GEOM-Drug    H: median 0.401 ppm, worst 0.523 ppm, n = 4
+  GEOM-Drug    N: median 1.728 ppm, worst 5.949 ppm, n = 4
+  nmrshiftdb2  C: median 0.703 ppm, worst 0.833 ppm, n = 2
+  nmrshiftdb2  H: median 0.165 ppm, worst 0.242 ppm, n = 2
+
+DFT + scaling {'C': 2.226, 'H': 0.081, 'N': 4.04}: % of stereoisomer twin pairs each experiment separates
+                                pairs    13C     1H    15N   hsqc   cosy   hmbc  noesy    any
+all                                78  83.3%  93.6%  28.2%  93.6%  88.5%  93.6%  96.2%  96.2%
+nmrshiftdb2 E/Z                     3  66.7%  66.7%   0.0%  66.7%  33.3%  66.7%  66.7%  66.7%
+nmrshiftdb2 diastereomers          30  73.3%  86.7%  13.3%  86.7%  83.3%  86.7%  93.3%  93.3%
+GEOM-Drug E/Z                      23  87.0% 100.0%  52.2% 100.0%  91.3% 100.0% 100.0% 100.0%
+GEOM-Drug diastereomers            22  95.5% 100.0%  27.3% 100.0% 100.0% 100.0% 100.0% 100.0%
+nmrshiftdb2 enantiomers, CONTROL      2   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+GEOM-Drug enantiomers, CONTROL      4 100.0% 100.0%  25.0% 100.0% 100.0% 100.0% 100.0% 100.0%
+
+DFT + scaling, noise-floored per source: % of stereoisomer twin pairs each experiment separates
+                                pairs    13C     1H    15N   hsqc   cosy   hmbc  noesy    any
+all                                78  61.5%  57.7%  19.2%  78.2%  59.0%  80.8%  85.9%  89.7%
+nmrshiftdb2 E/Z                     3  66.7%  66.7%   0.0%  66.7%  33.3%  66.7%  66.7%  66.7%
+nmrshiftdb2 diastereomers          30  73.3%  66.7%  10.0%  76.7%  66.7%  76.7%  83.3%  86.7%
+GEOM-Drug E/Z                      23  43.5%  60.9%  26.1%  87.0%  65.2%  87.0%  78.3%  87.0%
+GEOM-Drug diastereomers            22  63.6%  40.9%  27.3%  72.7%  45.5%  81.8% 100.0% 100.0%
+nmrshiftdb2 enantiomers, CONTROL      2   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+GEOM-Drug enantiomers, CONTROL      4  25.0%   0.0%   0.0%  25.0%   0.0%  25.0% 100.0% 100.0%
+
+DFT + learned correction {'C': 1.158, 'H': 0.064, 'N': 4.04}: % of stereoisomer twin pairs each experiment separates
+                                pairs    13C     1H    15N   hsqc   cosy   hmbc  noesy    any
+all                                78  92.3%  97.4%  28.2%  97.4%  91.0%  97.4%  98.7%  98.7%
+nmrshiftdb2 E/Z                     3  66.7%  66.7%   0.0%  66.7%  33.3%  66.7%  66.7%  66.7%
+nmrshiftdb2 diastereomers          30  90.0%  96.7%  13.3%  96.7%  90.0%  96.7% 100.0% 100.0%
+GEOM-Drug E/Z                      23  91.3% 100.0%  52.2% 100.0%  91.3% 100.0% 100.0% 100.0%
+GEOM-Drug diastereomers            22 100.0% 100.0%  27.3% 100.0% 100.0% 100.0% 100.0% 100.0%
+nmrshiftdb2 enantiomers, CONTROL      2   0.0%  50.0%   0.0%  50.0%  50.0%  50.0%  50.0%  50.0%
+GEOM-Drug enantiomers, CONTROL      4 100.0% 100.0%  25.0% 100.0% 100.0% 100.0% 100.0% 100.0%
+
+DFT + learned correction, noise-floored per source: % of stereoisomer twin pairs each experiment separates
+                                pairs    13C     1H    15N   hsqc   cosy   hmbc  noesy    any
+all                                78  62.8%  60.3%  19.2%  80.8%  59.0%  87.2%  85.9%  93.6%
+nmrshiftdb2 E/Z                     3  66.7%  66.7%   0.0%  66.7%  33.3%  66.7%  66.7%  66.7%
+nmrshiftdb2 diastereomers          30  90.0%  70.0%  10.0%  93.3%  66.7%  93.3%  83.3%  96.7%
+GEOM-Drug E/Z                      23  34.8%  60.9%  26.1%  82.6%  60.9%  87.0%  78.3%  87.0%
+GEOM-Drug diastereomers            22  54.5%  45.5%  27.3%  63.6%  50.0%  81.8% 100.0% 100.0%
+nmrshiftdb2 enantiomers, CONTROL      2   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+GEOM-Drug enantiomers, CONTROL      4  25.0%   0.0%   0.0%  25.0%   0.0%  25.0% 100.0% 100.0%
+
+skipped: {'DFT missing or stereo check failed': 2}
+
+written data/stereo_twins.json

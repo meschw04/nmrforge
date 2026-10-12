@@ -1,0 +1,10 @@
+{
+ "molecules": 400,
+ "errors": 0,
+ "expected": 1854,
+ "matched": 1854,
+ "complete_molecules": 400,
+ "unassigned_relay_peaks": 392,
+ "mae_h_ppm": 0.003463586856966223,
+ "mae_c_ppm": 3.7468475181072355e-05
+}

@@ -1,0 +1,92 @@
+[project]
+name = "nmrforge"
+version = "0.1.0.dev0"
+description = "Turnkey simulation of 1D and multidimensional NMR spectra from molecular structure"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }  # code only; model weights are CC BY-SA 4.0 (LICENSE-MODELS)
+authors = [{ name = "Marcus Schwarting" }]
+keywords = ["nmr", "spectroscopy", "quantum-chemistry", "spin-dynamics", "dft"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = [
+  "numpy>=1.26",
+  "scipy>=1.11",
+  "rdkit>=2024.3.1",
+  "matplotlib>=3.8",
+  "pydantic>=2.7",
+  "pyyaml>=6.0",
+  "typing-extensions>=4.10",
+  "platformdirs>=4.2",
+  "rich>=13.7",
+  "typer>=0.12",
+]
+
+[project.optional-dependencies]
+# pyscf-properties 0.1.0 on PyPI predates pySCF 2.14's grid blocking and
+# fails inside its NMR module, so the extra pins the GitHub commit that works.
+pyscf = [
+  "pyscf>=2.6",
+  "pyscf-properties @ git+https://github.com/pyscf/properties@4eee5a430fb47eca5962f36fdcaf75c2b87e7ede",
+  "basis_set_exchange>=0.10",
+]
+data  = ["nmrglue>=0.10", "pandas>=2.2", "requests>=2.32", "h5py>=3.11"]
+ml    = ["torch>=2.3", "scikit-learn>=1.5"]
+dev   = ["pytest>=8.2", "pytest-cov>=5.0", "ruff>=0.5", "mypy>=1.10", "ipykernel", "jupyter"]
+
+[project.urls]
+Homepage = "https://github.com/meschw04/nmrforge"
+Tutorials = "https://github.com/meschw04/nmrforge/tree/HEAD/tutorials"
+Issues = "https://github.com/meschw04/nmrforge/issues"
+
+[project.scripts]
+nmrforge = "nmrforge.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# the pyscf extra pins pyscf-properties to a commit (see above)
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nmrforge"]
+# The trained weights and fitted scaling factors are runtime data, not build
+# artefacts; without this they are absent from the wheel and the package
+# silently loses its shipped models.  The weights are CC BY-SA 4.0 -- see
+# LICENSE-MODELS -- while the code is MIT.
+artifacts = ["src/nmrforge/data/models/*.pt"]
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "examples", "tutorials", "docs/*.md", "LICENSE", "LICENSE-MODELS", "README.md", "CITATION.cff"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "NPY"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# typer's documented idiom is a function call in the argument default
+"src/nmrforge/cli.py" = ["B008"]
+# tutorials set the thread cap before importing, and teach plain zip()
+"tutorials/*.ipynb" = ["E402", "I001", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not slow and not network'"
+markers = [
+  "slow: long-running simulations",
+  "orca: requires an ORCA installation",
+  "xtb: requires the xtb binary",
+  "pyscf: requires pyscf",
+  "network: downloads data",
+]

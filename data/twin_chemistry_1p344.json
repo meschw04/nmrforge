@@ -1,0 +1,47 @@
+{
+ "threshold_ppm": 1.344,
+ "corpus": 32526,
+ "pairs": 41,
+ "twin_rate_by_size": {
+  "1-4": {
+   "molecules": 2328,
+   "twinned": 8,
+   "rate_pct": 0.344
+  },
+  "5-7": {
+   "molecules": 7727,
+   "twinned": 20,
+   "rate_pct": 0.259
+  },
+  "8-10": {
+   "molecules": 8985,
+   "twinned": 20,
+   "rate_pct": 0.223
+  },
+  "11-14": {
+   "molecules": 6804,
+   "twinned": 24,
+   "rate_pct": 0.353
+  },
+  "15-20": {
+   "molecules": 4518,
+   "twinned": 2,
+   "rate_pct": 0.044
+  },
+  "21+": {
+   "molecules": 2164,
+   "twinned": 8,
+   "rate_pct": 0.37
+  }
+ },
+ "separating_power_by_size": {},
+ "separating_power_by_chemistry": {
+  "aromatic-rich": {
+   "pairs": 25,
+   "1H": 48.0,
+   "hsqc": 60.0,
+   "cosy": 52.0,
+   "hmbc": 96.0
+  }
+ }
+}

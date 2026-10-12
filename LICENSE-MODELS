@@ -1,0 +1,44 @@
+Licence for the trained model weights
+=====================================
+
+Applies to:  src/nmrforge/data/models/*.pt
+Licence:     Creative Commons Attribution-ShareAlike 4.0 International
+             (CC BY-SA 4.0)  https://creativecommons.org/licenses/by-sa/4.0/
+
+Why these terms and not the code's
+----------------------------------
+The weights were fitted to assigned spectra from nmrshiftdb2, which is
+published under CC BY-SA 4.0. A model trained on a share-alike dataset is
+best treated as a derivative of it, so the weights carry nmrshiftdb2's
+licence forward rather than the package's MIT licence. The code and the
+weights are separate works distributed together; using the code does not
+put your own project under share-alike terms.
+
+What this asks of you
+---------------------
+* Attribution. Credit nmrshiftdb2 (see below) wherever you credit this
+  package's predictions.
+* ShareAlike. If you redistribute these weights, or anything derived from
+  them -- a fine-tune, a distillation, a quantisation, a merge -- that
+  redistribution must also be under CC BY-SA 4.0.
+* No additional restrictions. You may not add terms that legally prevent
+  others from doing what this licence permits.
+
+Using the models to make predictions puts no licence on the predictions or
+on your work. The obligations above attach to redistributing the weights.
+
+Attribution for the training data
+---------------------------------
+Steinbeck, C.; Krause, S.; Kuhn, S. NMRShiftDB -- Constructing a Free
+Chemical Information System with Open-Source Components.
+J. Chem. Inf. Comput. Sci. 2003, 43 (6), 1733-1739.
+https://nmrshiftdb.nmr.uni-koeln.de/   Licence: CC BY-SA 4.0
+
+What is deliberately absent
+---------------------------
+No NonCommercial-licensed data went into these weights. 2DNMRGym
+(CC BY-NC 4.0) and NP-MRD were kept out of training on purpose, so the
+weights carry no NonCommercial obligation and may be used commercially,
+subject to the attribution and share-alike terms above.
+
+Nothing here is legal advice.

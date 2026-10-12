@@ -1,0 +1,120 @@
+{
+ "source": "GEOM-Drug summary_drugs.json; 13C and 1H predicted by the graph network",
+ "threshold_ppm": 2.226,
+ "corpus": 290663,
+ "pairs": 2249,
+ "stereo_pairs_set_aside": 2749,
+ "twinned_molecules": 4340,
+ "by_size": {
+  "1-4": {
+   "molecules": 561,
+   "twin_rate_pct": 0.0,
+   "pairs_scored": 0,
+   "pairs_total": 0,
+   "different_skeleton_pct": 0.0
+  },
+  "5-7": {
+   "molecules": 4483,
+   "twin_rate_pct": 0.312,
+   "pairs_scored": 7,
+   "pairs_total": 7,
+   "different_skeleton_pct": 100.0,
+   "1H": 71.43,
+   "hsqc": 85.71,
+   "cosy": 42.86,
+   "hmbc": 100.0
+  },
+  "8-10": {
+   "molecules": 23278,
+   "twin_rate_pct": 0.79,
+   "pairs_scored": 95,
+   "pairs_total": 95,
+   "different_skeleton_pct": 100.0,
+   "1H": 76.84,
+   "hsqc": 89.47,
+   "cosy": 74.74,
+   "hmbc": 98.95
+  },
+  "11-14": {
+   "molecules": 86304,
+   "twin_rate_pct": 1.405,
+   "pairs_scored": 633,
+   "pairs_total": 633,
+   "different_skeleton_pct": 100.0,
+   "1H": 73.62,
+   "hsqc": 85.78,
+   "cosy": 77.88,
+   "hmbc": 98.26
+  },
+  "15-20": {
+   "molecules": 140368,
+   "twin_rate_pct": 1.658,
+   "pairs_scored": 1204,
+   "pairs_total": 1204,
+   "different_skeleton_pct": 100.0,
+   "1H": 71.51,
+   "hsqc": 88.95,
+   "cosy": 79.4,
+   "hmbc": 99.25
+  },
+  "21-30": {
+   "molecules": 35093,
+   "twin_rate_pct": 1.704,
+   "pairs_scored": 308,
+   "pairs_total": 308,
+   "different_skeleton_pct": 100.0,
+   "1H": 62.34,
+   "hsqc": 86.69,
+   "cosy": 79.22,
+   "hmbc": 96.43
+  },
+  "31+": {
+   "molecules": 576,
+   "twin_rate_pct": 0.694,
+   "pairs_scored": 2,
+   "pairs_total": 2,
+   "different_skeleton_pct": 100.0,
+   "1H": 0.0,
+   "hsqc": 0.0,
+   "cosy": 50.0,
+   "hmbc": 100.0
+  }
+ },
+ "by_chemistry": {
+  "aromatic-rich": {
+   "pairs": 1838,
+   "1H": 72.58,
+   "hsqc": 89.01,
+   "cosy": 79.0,
+   "hmbc": 98.97
+  },
+  "carbonyl": {
+   "pairs": 1730,
+   "1H": 70.98,
+   "hsqc": 87.17,
+   "cosy": 79.25,
+   "hmbc": 98.61
+  },
+  "polycyclic": {
+   "pairs": 1590,
+   "1H": 68.93,
+   "hsqc": 87.3,
+   "cosy": 78.24,
+   "hmbc": 98.49
+  },
+  "amide / peptide-like": {
+   "pairs": 1493,
+   "1H": 72.67,
+   "hsqc": 88.21,
+   "cosy": 79.91,
+   "hmbc": 99.0
+  },
+  "heteroatom-rich": {
+   "pairs": 226,
+   "1H": 77.88,
+   "hsqc": 90.27,
+   "cosy": 80.09,
+   "hmbc": 98.67
+  }
+ }
+}

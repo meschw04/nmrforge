@@ -1,0 +1,43 @@
+# environments and build artefacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# vendored external programs (several GB; install these yourself)
+vendor/
+logs/
+
+# scratch calculation directories
+scratch/
+*.gbw
+*.densities
+*.tmp
+nmr.inp
+nmr.out
+
+# Raw datasets are fetched, never committed: several may not be
+# redistributed at all (2DNMRGym is NonCommercial, HMDB and nmrshiftdb2
+# carry their own terms, papers are publisher PDFs). Only the README in
+# each data/raw/ directory is tracked; see docs/datasets.md.
+data/raw/**
+!data/raw/*/
+!data/raw/*/README.md
+data/cache/
+data/downloads/
+
+# Derived ML datasets and in-flight campaign checkpoints (regenerable)
+data/ml/
+data/*.partial.json
+.logs/
+docs/paper/template/

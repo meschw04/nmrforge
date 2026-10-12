@@ -1,0 +1,36 @@
+name,smiles,c13_ppm,h1_ppm
+Nitromethane,[H]C([H])([H])[N+](=O)[O-],62.49,4.33
+Nitroethane,[H]C([H])([H])C([H])([H])[N+](=O)[O-],12.31 70.47,1.59 4.42
+Acetaldehyde,[H]C(=O)C([H])([H])[H],30.99 199.97,2.21 9.80
+Oxirane,[H]C1([H])OC1([H])[H],40.94,2.69
+Acetonitrile,[H]C([H])([H])C#N,1.89 116.33,2.01
+Cyclopropane,[H]C1([H])C([H])([H])C1([H])[H],-3.15,0.25
+Acetone,[H]C([H])([H])C(=O)C([H])([H])[H],30.94 206.93,2.17
+Oxetane,[H]C1([H])OC([H])([H])C1([H])[H],22.35 72.55,2.70 4.76
+Methyl acetate,[H]C([H])([H])OC(=O)C([H])([H])[H],20.71 51.62 171.55,2.06 3.67
+Propionitrile,[H]C([H])([H])C([H])([H])C#N,10.48 10.92 120.68,1.30 2.36
+Isoxazole,[H]c1noc([H])c1[H],103.47 149.02 157.64,6.38 8.31 8.48
+Isobutylene,[H]C([H])=C(C([H])([H])[H])C([H])([H])[H],24.13 110.47 142.45,1.73 4.66
+2-Butyne,[H]C([H])([H])C#CC([H])([H])[H],3.37 74.54,1.75
+t-Butyl nitrate,[H]C([H])([H])C([N+](=O)[O-])(C([H])([H])[H])C([H])([H])[H],27.87 85.06,1.62
+Cyclobutanone,[H]C1([H])C(=O)C([H])([H])C1([H])[H],9.71 47.74 209.40,2.01 3.09
+Butyrolactone,[H]C1([H])OC(=O)C([H])([H])C1([H])[H],22.20 27.80 68.48 177.65,2.27 2.50 4.35
+Furan,[H]c1oc([H])c([H])c1[H],109.45 142.54,6.40 7.45
+3-Butyn-2-one,[H]C#CC(=O)C([H])([H])[H],32.63 78.10 81.84 183.94,2.38 3.21
+Pyrimidine,[H]c1nc([H])c([H])c([H])n1,121.58 156.94 159.10,7.34 8.76 9.21
+"1,4-Pyrazine",[H]c1nc([H])c([H])nc1[H],145.18,8.60
+Cyclopentane,[H]C1([H])C([H])([H])C([H])([H])C([H])([H])C1([H])[H],25.84,1.50
+N-Methylpyrrolidine,[H]C([H])([H])N1C([H])([H])C([H])([H])C([H])([H])C1([H])[H],24.06 42.14 56.27,1.81 2.38 2.50
+Cyclopentanone,[H]C1([H])C(=O)C([H])([H])C([H])([H])C1([H])[H],23.25 38.37 220.72,1.96 2.17
+Pivalonitrile,[H]C([H])([H])C(C#N)(C([H])([H])[H])C([H])([H])[H],28.09 28.43 125.94,1.37
+N-Methylpyrrole,[H]c1c([H])c([H])n(C([H])([H])[H])c1[H],36.08 108.18 121.66,3.67 6.14 6.61
+Pyridine,[H]c1nc([H])c([H])c([H])c1[H],123.78 136.09 149.74,7.30 7.69 8.62
+Cyclohexane,[H]C1([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])C1([H])[H],26.93,1.43
+t-Butylacetylene,[H]C#CC(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[H],27.23 30.88 66.36 93.21,1.25 2.07
+Benzene,[H]c1c([H])c([H])c([H])c([H])c1[H],128.34,7.36
+N-Methylpiperidine,[H]C([H])([H])N1C([H])([H])C([H])([H])C([H])([H])C([H])([H])C1([H])[H],23.73 25.96 46.87 56.53,1.42 1.60 2.25 2.35
+Cyclohexanone,[H]C1([H])C(=O)C([H])([H])C([H])([H])C([H])([H])C1([H])[H],25.02 27.03 42.00 212.15,1.72 1.87 2.34
+Fluorobenzene,[H]c1c([H])c([H])c(F)c([H])c1[H],115.32 123.98 129.96 162.86,7.06 7.13 7.34
+Nitrobenzene,[H]c1c([H])c([H])c([N+](=O)[O-])c([H])c1[H],123.52 129.31 134.56 148.25,7.56 7.70 8.24
+Toluene,[H]c1c([H])c([H])c(C([H])([H])[H])c([H])c1[H],21.46 125.31 128.24 129.05 137.89,2.36 7.16 7.17 7.25
+Anisole,[H]c1c([H])c([H])c(OC([H])([H])[H])c([H])c1[H],55.14 113.90 120.65 129.45 159.55,3.81 6.91 6.95 7.29

@@ -1,0 +1,82 @@
+<spin_simulation>
+	<version>2</version>
+	<name>2-Deoxyguanosine</name>
+	<ID>bmse000003</ID>
+	<SRC name="BMRB" ID="bmse000003"></SRC>
+	<InChI>InChI=1S/C10H13N5O4/c11-10-13-8-7(9(18)14-10)12-3-15(8)6-1-4(17)5(2-16)19-6/h3-6,16-17H,1-2H2,(H3,11,13,14,18)/t4-,5+,6+/m0/s1</InChI>
+	<comp_db_link>
+		<db_link DBname="CAS Registry" Accession_code="38559-49-8"></db_link>
+	</comp_db_link>
+	<mol_file_path>./alatis_output_bmse000003.mol</mol_file_path>
+	<experimental_spectrum>
+		<type>Bruker</type>
+		<root_folder>./1H/</root_folder>
+	</experimental_spectrum>
+	<field_strength>400.13</field_strength>
+	<field_strength_applied_flag>1</field_strength_applied_flag>
+	<num_simulation_points>32768</num_simulation_points>
+	<num_simulation_points_applied_flag>1</num_simulation_points_applied_flag>
+	<path_2D_image>./bmse000003_.jpg</path_2D_image>
+	<num_split_matrices>0</num_split_matrices>
+	<roi_rmsd>0.02059</roi_rmsd>
+	<notes>
+		<status>Done</status>
+		<note></note>
+	</notes>
+	<coupling_matrix>
+		<label>merged</label>
+		<index>1</index>
+		<lw>1.883</lw>
+		<peak_shape_coefficients>
+			<lorentzian>0.383</lorentzian>
+			<gaussian>0.617</gaussian>
+		</peak_shape_coefficients>
+		<water_region>
+			<min_ppm>4.650</min_ppm>
+			<max_ppm>5.0000</max_ppm>
+			<remove_flag>1</remove_flag>
+		</water_region>
+		<DSS_region>
+			<min_ppm>-0.1000</min_ppm>
+			<max_ppm>0.1000</max_ppm>
+			<remove_flag>1</remove_flag>
+		</DSS_region>
+		<additional_coupling_constants>
+		</additional_coupling_constants>
+		<spin_names>
+			<spin index="1" name="20"></spin>
+			<spin index="2" name="21"></spin>
+			<spin index="3" name="25"></spin>
+			<spin index="4" name="26"></spin>
+			<spin index="5" name="27"></spin>
+			<spin index="6" name="24"></spin>
+			<spin index="7" name="22"></spin>
+			<spin index="8" name="23"></spin>
+		</spin_names>
+		<chemical_shifts_ppm>
+			<cs index="1" ppm="2.50252"></cs>
+			<cs index="2" ppm="2.77573"></cs>
+			<cs index="3" ppm="4.11822"></cs>
+			<cs index="4" ppm="4.61080"></cs>
+			<cs index="5" ppm="6.28676"></cs>
+			<cs index="6" ppm="7.97112"></cs>
+			<cs index="7" ppm="3.80460"></cs>
+			<cs index="8" ppm="3.75094"></cs>
+		</chemical_shifts_ppm>
+		<couplings_Hz>
+			<coupling from_index="1" to_index="2" value="-14.5427197"></coupling>
+			<coupling from_index="1" to_index="3" value="3.7656925"></coupling>
+			<coupling from_index="1" to_index="5" value="6.2362164"></coupling>
+			<coupling from_index="2" to_index="3" value="5.1545379"></coupling>
+			<coupling from_index="2" to_index="5" value="7.7826575"></coupling>
+			<coupling from_index="3" to_index="4" value="2.8790532"></coupling>
+			<coupling from_index="4" to_index="7" value="4.2285576"></coupling>
+			<coupling from_index="4" to_index="8" value="4.9007147"></coupling>
+			<coupling from_index="7" to_index="8" value="-11.9998535"></coupling>
+		</couplings_Hz>
+		<peak_list>
+		</peak_list>
+		<spectrum>
+		</spectrum>
+	</coupling_matrix>
+</spin_simulation>

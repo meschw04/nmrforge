@@ -1,0 +1,28 @@
+{
+ "solvent": "CHCl3",
+ "level": "B3LYP/6-311+G(2d,p)",
+ "H": {
+  "n": 342,
+  "mean_difference_ppm": 0.04345087719298236,
+  "mae_ppm": 0.07657368421052614,
+  "max_ppm": 0.40759999999999863,
+  "slope_orca_vs_nwchem": 1.0032240540362707,
+  "intercept": -0.04807851610901839,
+  "r": 0.9992895955035255,
+  "residual_rmsd_ppm": 0.0944464847112448,
+  "residual_max_ppm": 0.4147097236163475
+ },
+ "C": {
+  "n": 221,
+  "mean_difference_ppm": 0.48009683257918667,
+  "mae_ppm": 1.4222841628959286,
+  "max_ppm": 11.672799999999995,
+  "slope_orca_vs_nwchem": 1.0139930776907684,
+  "intercept": -0.8290156479872663,
+  "r": 0.9994891730270129,
+  "residual_rmsd_ppm": 1.9554199719851995,
+  "residual_max_ppm": 10.406797243665267
+ },
+ "n_molecules": 50,
+ "provenance": "Measured by nmrforge.validate.delta50.cross_check_orca: DELTA50's 50 molecules recomputed in ORCA 6.1.1 at B3LYP/6-311+G(2d,p)/CPCM(chloroform) and compared with the published NWChem 7.2.2 / COSMO shieldings."
+}

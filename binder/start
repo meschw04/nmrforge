@@ -1,0 +1,7 @@
+#!/bin/bash
+# Binder gives each session one or two CPUs and 2 GB of memory. More
+# threads only contend, and pySCF's default 4 GB working budget would
+# exceed the memory limit, so both are capped here.
+export OMP_NUM_THREADS=1
+export NMRFORGE_PYSCF_MEMORY_MB=1000
+exec "$@"

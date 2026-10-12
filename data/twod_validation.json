@@ -1,0 +1,110 @@
+{
+ "cosy": {
+  "overall": {
+   "matched": 34,
+   "total": 34
+  },
+  "by_separation": {
+   "2": {
+    "matched": 6,
+    "total": 6
+   },
+   "3": {
+    "matched": 22,
+    "total": 22
+   },
+   "5": {
+    "matched": 2,
+    "total": 2
+   },
+   "6": {
+    "matched": 4,
+    "total": 4
+   }
+  },
+  "records": [
+   {
+    "record": "3,5-Bis(trifluoromethyl)aniline-sym__compound1.nmredata",
+    "matched": 0,
+    "reference": 0,
+    "known_error": false
+   },
+   {
+    "record": "arborinine_full_assignments-a__compound1.nmredata",
+    "matched": 6,
+    "reference": 6,
+    "known_error": false
+   },
+   {
+    "record": "arborinine_full_assignments__compound1.nmredata",
+    "matched": 6,
+    "reference": 6,
+    "known_error": false
+   },
+   {
+    "record": "caryophyllene_oxide_full_assignments_hasError__compound1.nmredata",
+    "matched": 22,
+    "reference": 22,
+    "known_error": true
+   }
+  ]
+ },
+ "hmbc": {
+  "overall": {
+   "matched": 89,
+   "total": 94
+  },
+  "by_separation": {
+   "1": {
+    "matched": 2,
+    "total": 3
+   },
+   "2": {
+    "matched": 26,
+    "total": 26
+   },
+   "3": {
+    "matched": 58,
+    "total": 60
+   },
+   "4": {
+    "matched": 0,
+    "total": 2
+   },
+   "5": {
+    "matched": 1,
+    "total": 1
+   },
+   "6": {
+    "matched": 2,
+    "total": 2
+   }
+  },
+  "records": [
+   {
+    "record": "3,5-Bis(trifluoromethyl)aniline-sym__compound1.nmredata",
+    "matched": 0,
+    "reference": 0,
+    "known_error": false
+   },
+   {
+    "record": "arborinine_full_assignments-a__compound1.nmredata",
+    "matched": 15,
+    "reference": 15,
+    "known_error": false
+   },
+   {
+    "record": "arborinine_full_assignments__compound1.nmredata",
+    "matched": 19,
+    "reference": 21,
+    "known_error": false
+   },
+   {
+    "record": "caryophyllene_oxide_full_assignments_hasError__compound1.nmredata",
+    "matched": 55,
+    "reference": 58,
+    "known_error": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "threshold": 1.344,
+ "tolerance": {
+  "13C": 1.344,
+  "1H": 0.134,
+  "15N": 4.04
+ },
+ "experimental": {
+  "13C": 0.5,
+  "1H": 0.05
+ },
+ "structures": 6381,
+ "mae_13c": {
+  "held_out": 2.0000546403467054,
+  "training": 1.8173027965915118
+ },
+ "pairs": 5,
+ "all": {
+  "1H": {
+   "n": 5,
+   "measured_separates": 60.0,
+   "measured_tight_separates": 80.0,
+   "predicted_separates": 40.0,
+   "agree": 40.0,
+   "both": 1,
+   "measured_only": 2,
+   "predicted_only": 1,
+   "neither": 1
+  },
+  "hsqc": {
+   "n": 5,
+   "measured_separates": 80.0,
+   "measured_tight_separates": 100.0,
+   "predicted_separates": 40.0,
+   "agree": 60.0,
+   "both": 2,
+   "measured_only": 2,
+   "predicted_only": 0,
+   "neither": 1
+  },
+  "cosy": {
+   "n": 5,
+   "measured_separates": 60.0,
+   "measured_tight_separates": 80.0,
+   "predicted_separates": 40.0,
+   "agree": 80.0,
+   "both": 2,
+   "measured_only": 1,
+   "predicted_only": 0,
+   "neither": 2
+  },
+  "hmbc": {
+   "n": 5,
+   "measured_separates": 100.0,
+   "measured_tight_separates": 100.0,
+   "predicted_separates": 100.0,
+   "agree": 100.0,
+   "both": 5,
+   "measured_only": 0,
+   "predicted_only": 0,
+   "neither": 0
+  }
+ },
+ "held_out": {
+  "1H": {
+   "n": 0,
+   "measured_separates": null,
+   "measured_tight_separates": null,
+   "predicted_separates": null,
+   "agree": null,
+   "both": 0,
+   "measured_only": 0,
+   "predicted_only": 0,
+   "neither": 0
+  },
+  "hsqc": {
+   "n": 0,
+   "measured_separates": null,
+   "measured_tight_separates": null,
+   "predicted_separates": null,
+   "agree": null,
+   "both": 0,
+   "measured_only": 0,
+   "predicted_only": 0,
+   "neither": 0
+  },
+  "cosy": {
+   "n": 0,
+   "measured_separates": null,
+   "measured_tight_separates": null,
+   "predicted_separates": null,
+   "agree": null,
+   "both": 0,
+   "measured_only": 0,
+   "predicted_only": 0,
+   "neither": 0
+  },
+  "hmbc": {
+   "n": 0,
+   "measured_separates": null,
+   "measured_tight_separates": null,
+   "predicted_separates": null,
+   "agree": null,
+   "both": 0,
+   "measured_only": 0,
+   "predicted_only": 0,
+   "neither": 0
+  }
+ },
+ "rows": [
+  {
+   "a": "[H]c1sc(C([H])([H])C([H])(C([H])([H])[H])C([H])([H])[H])nc1C([H])([H])[H]",
+   "b": "[H]c1nc(C([H])([H])C([H])(C([H])([H])[H])C([H])([H])[H])sc1C([H])([H])[H]",
+   "entry_a": "20209169",
+   "entry_b": "20209314",
+   "n_carbon_classes": 7,
+   "held_out": false,
+   "measured": {
+    "1H": false,
+    "hsqc": true,
+    "cosy": false,
+    "hmbc": true
+   },
+   "measured_tight": {
+    "1H": false,
+    "hsqc": true,
+    "cosy": false,
+    "hmbc": true
+   },
+   "predicted": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": false,
+    "hmbc": true
+   },
+   "measured_count_free": {
+    "1H": {
+     "counted": false,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hsqc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.925
+    },
+    "cosy": {
+     "counted": false,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hmbc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.9
+    }
+   }
+  },
+  {
+   "a": "[H]OC([H])([H])c1c([H])c([H])c([H])c(Cl)c1Cl",
+   "b": "[H]OC([H])([H])c1c([H])c([H])c(Cl)c(Cl)c1[H]",
+   "entry_a": "20209494",
+   "entry_b": "20207999",
+   "n_carbon_classes": 7,
+   "held_out": false,
+   "measured": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "measured_tight": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "predicted": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "measured_count_free": {
+    "1H": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.93
+    },
+    "hsqc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 1.0
+    },
+    "cosy": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.76
+    },
+    "hmbc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 1.0
+    }
+   }
+  },
+  {
+   "a": "[H]c1c([H])c([H])c(-c2c([H])c([H])c(Cl)c(Cl)c2[H])c(Cl)c1[H]",
+   "b": "[H]c1c([H])c([H])c(-c2c([H])c(Cl)c([H])c([H])c2Cl)c(Cl)c1[H]",
+   "entry_a": "20200250",
+   "entry_b": "20198945",
+   "n_carbon_classes": 12,
+   "held_out": false,
+   "measured": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": false,
+    "hmbc": true
+   },
+   "measured_tight": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "predicted": {
+    "1H": false,
+    "hsqc": false,
+    "cosy": false,
+    "hmbc": true
+   },
+   "measured_count_free": {
+    "1H": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hsqc": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "cosy": {
+     "counted": false,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hmbc": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    }
+   }
+  },
+  {
+   "a": "[H]c1c([H])c(Cl)c(-c2c(Cl)c([H])c([H])c(Cl)c2Cl)c([H])c1Cl",
+   "b": "[H]c1c([H])c(Cl)c(-c2c([H])c([H])c(Cl)c(Cl)c2Cl)c([H])c1Cl",
+   "entry_a": "20096475",
+   "entry_b": "20096476",
+   "n_carbon_classes": 12,
+   "held_out": false,
+   "measured": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "measured_tight": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "predicted": {
+    "1H": false,
+    "hsqc": false,
+    "cosy": false,
+    "hmbc": true
+   },
+   "measured_count_free": {
+    "1H": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hsqc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.785
+    },
+    "cosy": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.75
+    },
+    "hmbc": {
+     "counted": true,
+     "count-free": true,
+     "dropout 0.3": 0.92
+    }
+   }
+  },
+  {
+   "a": "[H]c1c([H])c([H])c(-c2c([H])c([H])c(Cl)c([H])c2[H])c(Cl)c1[H]",
+   "b": "[H]c1c([H])c([H])c(-c2c([H])c([H])c(Cl)c([H])c2Cl)c([H])c1[H]",
+   "entry_a": "20200777",
+   "entry_b": "20200942",
+   "n_carbon_classes": 10,
+   "held_out": false,
+   "measured": {
+    "1H": false,
+    "hsqc": false,
+    "cosy": true,
+    "hmbc": true
+   },
+   "measured_tight": {
+    "1H": true,
+    "hsqc": true,
+    "cosy": true,
+    "hmbc": true
+   },
+   "predicted": {
+    "1H": false,
+    "hsqc": false,
+    "cosy": true,
+    "hmbc": true
+   },
+   "measured_count_free": {
+    "1H": {
+     "counted": false,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hsqc": {
+     "counted": false,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "cosy": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    },
+    "hmbc": {
+     "counted": true,
+     "count-free": false,
+     "dropout 0.3": 0.0
+    }
+   }
+  }
+ ]
+}

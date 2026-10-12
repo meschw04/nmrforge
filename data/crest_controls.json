@@ -1,0 +1,575 @@
+{
+ "searches": [
+  {
+   "smiles": "[H]C#C[C@@]([H])(O[H])[C@@]([H])(Br)C([H])([H])[H]",
+   "ok": true,
+   "n": 9,
+   "rejected": 0,
+   "emin": -22.3604137,
+   "seconds": 305.9538531303406
+  },
+  {
+   "smiles": "[H]C#C[C@]([H])(O[H])[C@]([H])(Br)C([H])([H])[H]",
+   "ok": true,
+   "n": 9,
+   "rejected": 0,
+   "emin": -22.36041458,
+   "seconds": 296.2327561378479
+  },
+  {
+   "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@@]1([H])N2C([H])([H])C([H])([H])C([H])([H])[C@]2([H])N2C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@]2([H])C1([H])[H]",
+   "ok": true,
+   "n": 405,
+   "rejected": 0,
+   "emin": -55.494965,
+   "seconds": 11146.057065486908
+  },
+  {
+   "smiles": "[H]C([H])([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@]1([H])N2C([H])([H])C([H])([H])C([H])([H])[C@@]2([H])N2C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@@]2([H])C1([H])[H]",
+   "ok": true,
+   "n": 406,
+   "rejected": 0,
+   "emin": -55.4949652,
+   "seconds": 11197.065061569214
+  },
+  {
+   "smiles": "[H]C([H])([H])C([H])([H])[C@@]1([H])O[C@]([H])(C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 7,
+   "rejected": 0,
+   "emin": -26.22168346,
+   "seconds": 440.55844283103943
+  },
+  {
+   "smiles": "[H]C([H])([H])C([H])([H])[C@]1([H])O[C@@]([H])(C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 7,
+   "rejected": 0,
+   "emin": -26.22168351,
+   "seconds": 434.4534273147583
+  },
+  {
+   "smiles": "[H]C([H])=C1C([H])([H])[C@@]([H])(OC(=O)C([H])([H])[H])[C@]([H])(Br)C(C([H])([H])[H])(C([H])([H])[H])[C@]12C([H])([H])C([H])=C(C([H])([H])[H])C([H])([H])C2([H])[H]",
+   "ok": true,
+   "n": 16,
+   "rejected": 0,
+   "emin": -61.4217777,
+   "seconds": 4422.32192158699
+  },
+  {
+   "smiles": "[H]C([H])=C1C([H])([H])[C@]([H])(OC(=O)C([H])([H])[H])[C@@]([H])(Br)C(C([H])([H])[H])(C([H])([H])[H])[C@@]12C([H])([H])C([H])=C(C([H])([H])[H])C([H])([H])C2([H])[H]",
+   "ok": true,
+   "n": 16,
+   "rejected": 0,
+   "emin": -61.42177424,
+   "seconds": 4733.502236604691
+  },
+  {
+   "smiles": "[H]C1([H])C(=O)N2C([H])([H])[C@@]3([H])C([H])([H])[C@]([H])(C(=O)N4C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@@]43[H])[C@]2([H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 4,
+   "rejected": 0,
+   "emin": -57.47578632,
+   "seconds": 1451.7149195671082
+  },
+  {
+   "smiles": "[H]C1([H])C(=O)N2C([H])([H])[C@]3([H])C([H])([H])[C@@]([H])(C(=O)N4C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@]43[H])[C@@]2([H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 4,
+   "rejected": 0,
+   "emin": -57.47578786,
+   "seconds": 1412.330234527588
+  },
+  {
+   "smiles": "[H]C1=C([H])[C@@]2([H])[C@@]([H])(C1([H])[H])[C@@]1([H])C([H])=C([H])[C@]2([H])C1([H])[H]",
+   "ok": true,
+   "n": 1,
+   "rejected": 0,
+   "emin": -27.50934241,
+   "seconds": 330.4210681915283
+  },
+  {
+   "smiles": "[H]C1=C([H])[C@]2([H])[C@]([H])(C1([H])[H])[C@]1([H])C([H])=C([H])[C@@]2([H])C1([H])[H]",
+   "ok": true,
+   "n": 1,
+   "rejected": 0,
+   "emin": -27.50934273,
+   "seconds": 327.8910217285156
+  },
+  {
+   "smiles": "[H]C1=C2N(C(=O)[C@@]3(OC(=O)C([H])([H])[H])C([H])([H])[C@]2([H])C([H])([H])N2C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@@]23[H])[C@]([H])(OC(=O)C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 14,
+   "rejected": 0,
+   "emin": -80.28872791,
+   "seconds": 9667.006670951843
+  },
+  {
+   "smiles": "[H]C1=C2N(C(=O)[C@]3(OC(=O)C([H])([H])[H])C([H])([H])[C@@]2([H])C([H])([H])N2C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@]23[H])[C@@]([H])(OC(=O)C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 14,
+   "rejected": 0,
+   "emin": -80.28872771,
+   "seconds": 9223.202594995499
+  },
+  {
+   "smiles": "[H]OC(=O)/C([H])=C(/c1c([H])c([H])c([H])c([H])c1[H])c1c(O[H])c2c(c3c1OC(C([H])([H])[H])(C([H])([H])[H])C([H])=C3[H])O[C@@]([H])(C([H])([H])[H])[C@]([H])(C([H])([H])[H])C2=O",
+   "ok": true,
+   "n": 23,
+   "rejected": 0,
+   "emin": -90.25443356,
+   "seconds": 7450.260648727417
+  },
+  {
+   "smiles": "[H]OC(=O)/C([H])=C(/c1c([H])c([H])c([H])c([H])c1[H])c1c(O[H])c2c(c3c1OC(C([H])([H])[H])(C([H])([H])[H])C([H])=C3[H])O[C@]([H])(C([H])([H])[H])[C@@]([H])(C([H])([H])[H])C2=O",
+   "ok": true,
+   "n": 20,
+   "rejected": 0,
+   "emin": -90.25426801,
+   "seconds": 11060.82106089592
+  },
+  {
+   "smiles": "[H]OC(=O)[C@@]1(C([H])([H])[H])[C@]2([H])C([H])([H])C([H])([H])[C@@]3([H])[C@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@]([H])([C@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[C@@]([H])(O[H])C(O[H])(C([H])([H])[H])C([H])([H])[H])[C@@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@]34C([H])([H])[C@]24[C@@]([H])(O[H])C([H])([H])[C@]1([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]OC(=O)[C@@]1([H])N([H])C([H])([H])[C@]2([H])O[C@]12[H]",
+   "ok": true,
+   "n": 8,
+   "rejected": 0,
+   "emin": -29.39169734,
+   "seconds": 441.13060903549194
+  },
+  {
+   "smiles": "[H]OC(=O)[C@@]1([H])OC(=O)[C@@]([H])(C([H])([H])[H])C1([H])[H]",
+   "ok": true,
+   "n": 7,
+   "rejected": 0,
+   "emin": -33.2397777,
+   "seconds": 426.3276550769806
+  },
+  {
+   "smiles": "[H]OC(=O)[C@@]12C([H])([H])[C@@]([H])(OC(=O)/C([H])=C(\\[H])c3c([H])c([H])c([H])c([H])c3[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[C@]1([H])C1=C([H])C([H])([H])[C@@]3([H])[C@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@@]([H])(O[C@@]5([H])O[C@@]([H])(C([H])([H])O[C@@]6([H])OC([H])([H])[C@@]([H])(O[H])[C@@]([H])(O[H])[C@]6([H])O[C@@]6([H])OC([H])([H])[C@@]([H])(O[H])[C@@]([H])(O[H])[C@]6([H])O[H])[C@]([H])(O[H])[C@@]([H])(O[H])[C@]5([H])N([H])C(=O)C([H])([H])[H])C(C([H])([H])[H])(C([H])([H])[H])[C@@]4([H])C([H])([H])C([H])([H])[C@]3(C([H])([H])[H])[C@@]1(C([H])([H])[H])C([H])([H])[C@]2([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]OC(=O)[C@]1(C([H])([H])[H])[C@@]2([H])C([H])([H])C([H])([H])[C@]3([H])[C@@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@@]([H])([C@@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[C@]([H])(O[H])C(O[H])(C([H])([H])[H])C([H])([H])[H])[C@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@@]34C([H])([H])[C@@]24[C@]([H])(O[H])C([H])([H])[C@@]1([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]OC(=O)[C@]1([H])N([H])C([H])([H])[C@@]2([H])O[C@@]12[H]",
+   "ok": true,
+   "n": 7,
+   "rejected": 0,
+   "emin": -29.39169733,
+   "seconds": 262.9314069747925
+  },
+  {
+   "smiles": "[H]OC(=O)[C@]1([H])OC(=O)[C@]([H])(C([H])([H])[H])C1([H])[H]",
+   "ok": true,
+   "n": 6,
+   "rejected": 0,
+   "emin": -33.23977686,
+   "seconds": 427.5837285518646
+  },
+  {
+   "smiles": "[H]OC(=O)[C@]12C([H])([H])[C@]([H])(OC(=O)/C([H])=C(\\[H])c3c([H])c([H])c([H])c([H])c3[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[C@@]1([H])C1=C([H])C([H])([H])[C@]3([H])[C@@]4(C([H])([H])[H])C([H])([H])C([H])([H])[C@]([H])(O[C@]5([H])O[C@]([H])(C([H])([H])O[C@]6([H])OC([H])([H])[C@]([H])(O[H])[C@]([H])(O[H])[C@@]6([H])O[C@]6([H])OC([H])([H])[C@]([H])(O[H])[C@]([H])(O[H])[C@@]6([H])O[H])[C@@]([H])(O[H])[C@]([H])(O[H])[C@@]5([H])N([H])C(=O)C([H])([H])[H])C(C([H])([H])[H])(C([H])([H])[H])[C@]4([H])C([H])([H])C([H])([H])[C@@]3(C([H])([H])[H])[C@]1(C([H])([H])[H])C([H])([H])[C@@]2([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]OC(C([H])([H])[H])(C([H])([H])[H])[C@@]1([H])O[C@](C([H])([H])[H])(C([H])([H])c2c3[n-]c4c([H])c([H])c([H])c([H])c4c3c([H])c([H])[n+]2C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 89,
+   "rejected": 0,
+   "emin": -72.2926426,
+   "seconds": 12756.84725856781
+  },
+  {
+   "smiles": "[H]OC(C([H])([H])[H])(C([H])([H])[H])[C@]1([H])O[C@@](C([H])([H])[H])(C([H])([H])c2c3[n-]c4c([H])c([H])c([H])c([H])c4c3c([H])c([H])[n+]2C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 85,
+   "rejected": 0,
+   "emin": -72.29265067,
+   "seconds": 12548.523374795914
+  },
+  {
+   "smiles": "[H]OC([H])([H])[C@@]([H])(O[H])[C@]([H])(O[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 141,
+   "rejected": 0,
+   "emin": -25.86486601,
+   "seconds": 668.9098234176636
+  },
+  {
+   "smiles": "[H]OC([H])([H])[C@@]1([H])OC(=O)[C@@]([H])(C([H])([H])[H])C1([H])[H]",
+   "ok": true,
+   "n": 21,
+   "rejected": 0,
+   "emin": -30.1817649,
+   "seconds": 778.7834484577179
+  },
+  {
+   "smiles": "[H]OC([H])([H])[C@]([H])(O[H])[C@@]([H])(O[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 132,
+   "rejected": 0,
+   "emin": -25.86486596,
+   "seconds": 603.1476304531097
+  },
+  {
+   "smiles": "[H]OC([H])([H])[C@]1([H])OC(=O)[C@]([H])(C([H])([H])[H])C1([H])[H]",
+   "ok": true,
+   "n": 20,
+   "rejected": 0,
+   "emin": -30.18176462,
+   "seconds": 542.6948606967926
+  },
+  {
+   "smiles": "[H]ON1C(=[N+]([H])[H])N2C([H])([H])[C@@]([H])(OS(=O)(=O)[O-])C(O[H])(O[H])[C@@]23N([H])C(=[N+]([H])[H])N([H])[C@@]3([H])[C@]1([H])C([H])([H])OC(=O)N([H])S(=O)(=O)[O-]",
+   "ok": true,
+   "n": 33,
+   "rejected": 0,
+   "emin": -106.07829553,
+   "seconds": 12846.790278434753
+  },
+  {
+   "smiles": "[H]ON1C(=[N+]([H])[H])N2C([H])([H])[C@]([H])(OS(=O)(=O)[O-])C(O[H])(O[H])[C@]23N([H])C(=[N+]([H])[H])N([H])[C@]3([H])[C@@]1([H])C([H])([H])OC(=O)N([H])S(=O)(=O)[O-]",
+   "ok": true,
+   "n": 46,
+   "rejected": 0,
+   "emin": -106.07830034,
+   "seconds": 7768.061031341553
+  },
+  {
+   "smiles": "[H]O[C@@]([H])(/C(Br)=C(\\Br)[C@]([H])(O[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 26,
+   "rejected": 0,
+   "emin": -53.24168221,
+   "seconds": 4539.162710905075
+  },
+  {
+   "smiles": "[H]O[C@@]([H])(/C(Br)=C(\\Br)[C@]([H])(O[H])C([H])([H])[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 27,
+   "rejected": 0,
+   "emin": -34.24341399,
+   "seconds": 904.395081281662
+  },
+  {
+   "smiles": "[H]O[C@@]([H])(C(=O)C([H])([H])[H])C1=C([H])C([H])([H])[C@@]([H])(C(=C([H])[H])C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 92,
+   "rejected": 0,
+   "emin": -42.99023573,
+   "seconds": 2042.9302542209625
+  },
+  {
+   "smiles": "[H]O[C@@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[C@@]([H])(O[C@@]1([H])O[C@]([H])(C([H])([H])[H])[C@@]([H])(O[H])C([H])([H])[C@]1([H])O[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 820,
+   "rejected": 0,
+   "emin": -58.32675224,
+   "seconds": 8389.130473852158
+  },
+  {
+   "smiles": "[H]O[C@@]([H])(c1c([H])c([H])c([H])c([H])c1[H])C([H])([H])[C@@]1([H])OC1([H])[H]",
+   "ok": true,
+   "n": 29,
+   "rejected": 0,
+   "emin": -35.64061728,
+   "seconds": 1022.1279566287994
+  },
+  {
+   "smiles": "[H]O[C@@]1([H])C([H])([H])C(=O)OC([H])([H])[C@]1([H])C([H])([H])C([H])([H])[H]",
+   "ok": true,
+   "n": 31,
+   "rejected": 0,
+   "emin": -33.34399801,
+   "seconds": 546.7308459281921
+  },
+  {
+   "smiles": "[H]O[C@@]1([H])C([H])([H])C(=O)O[C@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 38,
+   "rejected": 0,
+   "emin": -36.50725415,
+   "seconds": 541.3078103065491
+  },
+  {
+   "smiles": "[H]O[C@@]1([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@]1([H])C([H])([H])[H]",
+   "ok": true,
+   "n": 12,
+   "rejected": 0,
+   "emin": -26.22737547,
+   "seconds": 325.337895154953
+  },
+  {
+   "smiles": "[H]O[C@@]1([H])[C@]([H])(O[C@@]2([H])C([H])([H])C([H])([H])[C@]34C([H])([H])[C@]35C([H])([H])[C@@]([H])(OC(=O)C([H])([H])[H])[C@@]3(C([H])([H])[H])[C@@](C([H])([H])[H])(C([H])([H])[C@]6([H])O[C@@]7(OC([H])([H])[C@@]8(C([H])([H])[H])O[C@@]78[H])C([H])([H])[C@@]([H])(C([H])([H])[H])[C@]36[H])[C@]5([H])C([H])([H])C([H])([H])[C@@]4([H])C2(C([H])([H])[H])C([H])([H])[H])OC([H])([H])[C@@]([H])(O[H])[C@]1([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]O[C@@]1([H])[C@]([H])(O[H])[C@@]([H])(O[C@]2([H])C([H])([H])C([H])([H])[C@@]34C([H])([H])[C@@]35C([H])([H])[C@]([H])(OC(=O)C([H])([H])[H])[C@]3(C([H])([H])[H])[C@](C([H])([H])[H])(C([H])([H])[C@@]6([H])O[C@]7(OC([H])([H])[C@]8(C([H])([H])[H])O[C@]78[H])C([H])([H])[C@]([H])(C([H])([H])[H])[C@@]36[H])[C@@]5([H])C([H])([H])C([H])([H])[C@]4([H])C2(C([H])([H])[H])C([H])([H])[H])OC([H])([H])[C@]1([H])O[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]O[C@]([H])(/C(Br)=C(\\Br)[C@@]([H])(O[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[H])C(C([H])([H])[H])(C([H])([H])[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 27,
+   "rejected": 0,
+   "emin": -53.24168335,
+   "seconds": 4070.885701417923
+  },
+  {
+   "smiles": "[H]O[C@]([H])(/C(Br)=C(\\Br)[C@@]([H])(O[H])C([H])([H])[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 29,
+   "rejected": 0,
+   "emin": -34.24341407,
+   "seconds": 905.8006870746613
+  },
+  {
+   "smiles": "[H]O[C@]([H])(C(=O)C([H])([H])[H])C1=C([H])C([H])([H])[C@]([H])(C(=C([H])[H])C([H])([H])[H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 86,
+   "rejected": 0,
+   "emin": -42.99023443,
+   "seconds": 2053.066020488739
+  },
+  {
+   "smiles": "[H]O[C@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[C@]([H])(O[C@]1([H])O[C@@]([H])(C([H])([H])[H])[C@]([H])(O[H])C([H])([H])[C@@]1([H])O[H])C([H])([H])[H]",
+   "ok": true,
+   "n": 871,
+   "rejected": 0,
+   "emin": -58.32675711,
+   "seconds": 8127.333194255829
+  },
+  {
+   "smiles": "[H]O[C@]([H])(c1c([H])c([H])c([H])c([H])c1[H])C([H])([H])[C@]1([H])OC1([H])[H]",
+   "ok": true,
+   "n": 31,
+   "rejected": 0,
+   "emin": -35.6406087,
+   "seconds": 981.3703045845032
+  },
+  {
+   "smiles": "[H]O[C@]1([H])C([H])([H])C(=O)OC([H])([H])[C@@]1([H])C([H])([H])C([H])([H])[H]",
+   "ok": true,
+   "n": 31,
+   "rejected": 0,
+   "emin": -33.34399795,
+   "seconds": 538.2831094264984
+  },
+  {
+   "smiles": "[H]O[C@]1([H])C([H])([H])C(=O)O[C@@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])C1([H])[H]",
+   "ok": true,
+   "n": 38,
+   "rejected": 0,
+   "emin": -36.50725411,
+   "seconds": 552.525493144989
+  },
+  {
+   "smiles": "[H]O[C@]1([H])C([H])([H])C([H])([H])C([H])([H])C([H])([H])[C@@]1([H])C([H])([H])[H]",
+   "ok": true,
+   "n": 13,
+   "rejected": 0,
+   "emin": -26.22737542,
+   "seconds": 323.53946328163147
+  },
+  {
+   "smiles": "[H]Oc1c([H])c(O[H])c2c(c1[H])O[C@@]([H])(c1c([H])c([H])c(O[H])c(O[H])c1[H])[C@]([H])(O[H])C2([H])[H]",
+   "ok": true,
+   "n": 14,
+   "rejected": 0,
+   "emin": -63.71193953,
+   "seconds": 2032.0781710147858
+  },
+  {
+   "smiles": "[H]Oc1c([H])c(O[H])c2c(c1[H])O[C@]([H])(c1c([H])c([H])c(O[H])c(O[H])c1[H])[C@@]([H])(O[H])C2([H])[H]",
+   "ok": true,
+   "n": 42,
+   "rejected": 0,
+   "emin": -63.71327709,
+   "seconds": 3842.8159141540527
+  },
+  {
+   "smiles": "[H]Oc1c([H])c2c(c([H])c1C([H])([H])[H])C(=O)O[C@@]([H])(C([H])([H])[C@]([H])(O[H])C([H])([H])[C@@]([H])(O[H])[C@@]([H])(C([H])([H])[H])[C@@]([H])(O[H])[C@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[H])C([H])([H])[C@@]([H])(O[H])C([H])([H])/C([H])=C(\\C([H])([H])[H])[C@]([H])(O[H])[C@]([H])(C([H])([H])[H])/C([H])=C([H])/C([H])=C/2C([H])([H])[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  },
+  {
+   "smiles": "[H]Oc1c([H])c2c(c([H])c1C([H])([H])[H])C(=O)O[C@]([H])(C([H])([H])[C@@]([H])(O[H])C([H])([H])[C@]([H])(O[H])[C@]([H])(C([H])([H])[H])[C@]([H])(O[H])[C@@]([H])(C([H])([H])[H])C([H])([H])C([H])([H])[H])C([H])([H])[C@]([H])(O[H])C([H])([H])/C([H])=C(\\C([H])([H])[H])[C@@]([H])(O[H])[C@@]([H])(C([H])([H])[H])/C([H])=C([H])/C([H])=C/2C([H])([H])[H]",
+   "ok": false,
+   "error": "Command '['/home/meschw04/multidim_nmr/vendor/crest3/crest/crest', 'in.xyz', '--gfn2', '-T', '4', '--ewin', '6.0', '--chrg', '0', '--uhf', '0', '--alpb', 'chloroform']' timed out after 21600 seconds"
+  }
+ ],
+ "controls": [
+  {
+   "pair_id": 2,
+   "etkdg_gap_C": 0.7332949967924591,
+   "etkdg_dEmin": 0.032170009954744914,
+   "crest_dEmin": 0.0050640016693361215,
+   "etkdg_above_crest": 0.14486336864883734
+  },
+  {
+   "pair_id": 3,
+   "etkdg_gap_C": 1.9959355709235354,
+   "etkdg_dEmin": 2.864277305391633,
+   "crest_dEmin": 0.0030183206905897535,
+   "etkdg_above_crest": 3.9139925720972393
+  },
+  {
+   "pair_id": 5,
+   "etkdg_gap_C": 0.6345660762769398,
+   "etkdg_dEmin": 0.15395556714967903,
+   "crest_dEmin": 0.10388419771954006,
+   "etkdg_above_crest": 0.08501979252745823
+  },
+  {
+   "pair_id": 7,
+   "etkdg_gap_C": 0.10108553845553203,
+   "etkdg_dEmin": 0.0037250921750817375,
+   "crest_dEmin": 0.0009663646297003509,
+   "etkdg_above_crest": -0.01304422760205799
+  },
+  {
+   "pair_id": 9,
+   "etkdg_gap_C": 2.9428829041016478,
+   "etkdg_dEmin": 1.2690526450493045,
+   "crest_dEmin": 0.0007153608312258192,
+   "etkdg_above_crest": 1.3467366105584238
+  },
+  {
+   "pair_id": 11,
+   "etkdg_gap_C": 0.04019342571348261,
+   "etkdg_dEmin": 0.0016469394703088156,
+   "crest_dEmin": 0.00020080304100898695,
+   "etkdg_above_crest": -0.015086352477095402
+  },
+  {
+   "pair_id": 12,
+   "etkdg_gap_C": 4.811247535176264,
+   "etkdg_dEmin": 1.6812706724916875,
+   "crest_dEmin": 5.020075969490634e-05,
+   "etkdg_above_crest": 1.7022143894024186
+  },
+  {
+   "pair_id": 15,
+   "etkdg_gap_C": 1.8835485371463534,
+   "etkdg_dEmin": 0.04078430161281489,
+   "crest_dEmin": 0.003055971268163699,
+   "etkdg_above_crest": 2.1574230167567494
+  },
+  {
+   "pair_id": 17,
+   "etkdg_gap_C": 0.1420480185560251,
+   "etkdg_dEmin": 0.013555910770961742,
+   "crest_dEmin": 0.005384031509604448,
+   "etkdg_above_crest": 0.0019240451558820908
+  },
+  {
+   "pair_id": 18,
+   "etkdg_gap_C": 0.02276977565851368,
+   "etkdg_dEmin": 0.0025527500625022216,
+   "crest_dEmin": 3.1375473137295277e-05,
+   "etkdg_above_crest": 1.2404835186609582
+  },
+  {
+   "pair_id": 19,
+   "etkdg_gap_C": 1.2607706790214053,
+   "etkdg_dEmin": 0.004319056900006346,
+   "crest_dEmin": 0.0005522083611026929,
+   "etkdg_above_crest": 0.009682923392667865
+  },
+  {
+   "pair_id": 21,
+   "etkdg_gap_C": 0.081372429918396,
+   "etkdg_dEmin": 0.010046068156331366,
+   "crest_dEmin": 0.00012550190146662742,
+   "etkdg_above_crest": 0.017673848996946007
+  },
+  {
+   "pair_id": 22,
+   "etkdg_gap_C": 5.234316169312237,
+   "etkdg_dEmin": 0.5102557800231704,
+   "crest_dEmin": 3.1375475366656856e-05,
+   "etkdg_above_crest": 1.4131091105272686
+  },
+  {
+   "pair_id": 23,
+   "etkdg_gap_C": 1.1176990928250632,
+   "etkdg_dEmin": 0.1715727683496694,
+   "crest_dEmin": 3.7650568656498965e-05,
+   "etkdg_above_crest": 0.18007353851707744
+  },
+  {
+   "pair_id": 24,
+   "etkdg_gap_C": 2.702418867785209,
+   "etkdg_dEmin": 0.7533962867155387,
+   "crest_dEmin": 0.00012550190146662742,
+   "etkdg_above_crest": 2.033922838805079
+  },
+  {
+   "pair_id": 25,
+   "etkdg_gap_C": 0.6068418639306437,
+   "etkdg_dEmin": 0.028061504456357966,
+   "crest_dEmin": 0.000815762350615632,
+   "etkdg_above_crest": 0.02505317246047485
+  },
+  {
+   "pair_id": 26,
+   "etkdg_gap_C": 0.2542302712995479,
+   "etkdg_dEmin": 0.006922104358340066,
+   "crest_dEmin": 3.1375473137295277e-05,
+   "etkdg_above_crest": 0.00382049495527591
+  },
+  {
+   "pair_id": 27,
+   "etkdg_gap_C": 0.05957233077589308,
+   "etkdg_dEmin": 0.0022734882543314844,
+   "crest_dEmin": 6.275095519203688e-06,
+   "etkdg_above_crest": 0.0017217812744197225
+  },
+  {
+   "pair_id": 28,
+   "etkdg_gap_C": 4.302644633346453,
+   "etkdg_dEmin": 0.6497795241256809,
+   "crest_dEmin": 0.8393316068175365,
+   "etkdg_above_crest": -0.09163969270195875
+  },
+  {
+   "pair_id": 29,
+   "etkdg_gap_C": 0.07782068637028061,
+   "etkdg_dEmin": 0.0020082142610809975,
+   "crest_dEmin": 0.0005271079790258781,
+   "etkdg_above_crest": 0.009760688761496073
+  },
+  {
+   "pair_id": 31,
+   "etkdg_gap_C": 1.099612608959987,
+   "etkdg_dEmin": 0.0075899853099504885,
+   "crest_dEmin": 0.0021711828712955494,
+   "etkdg_above_crest": 0.03802736811941607
+  },
+  {
+   "pair_id": 32,
+   "etkdg_gap_C": 0.15130571153483174,
+   "etkdg_dEmin": 0.005661396356232528,
+   "crest_dEmin": 0.00017570266116153377,
+   "etkdg_above_crest": 0.020471317092679013
+  },
+  {
+   "pair_id": 33,
+   "etkdg_gap_C": 0.44291545497812024,
+   "etkdg_dEmin": 0.004034812042886799,
+   "crest_dEmin": 2.5100382076814753e-05,
+   "etkdg_above_crest": -0.007324625345829229
+  }
+ ]
+}

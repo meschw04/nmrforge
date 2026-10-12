@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: >-
+  If you use nmrforge, please cite it as below. The paper that introduces it
+  will be added here on publication.
+title: "nmrforge: NMR spectra from molecular structure, from 1D to 4D"
+type: software
+authors:
+  - family-names: Schwarting
+    given-names: Marcus
+    affiliation: University at Buffalo
+repository-code: "https://github.com/meschw04/nmrforge"
+license: MIT
+version: 0.1.0.dev0
+keywords:
+  - NMR spectroscopy
+  - spin dynamics
+  - chemical shift prediction
+  - structure elucidation
+  - isospectrality

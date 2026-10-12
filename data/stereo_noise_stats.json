@@ -1,0 +1,32 @@
+{
+ "agree_kcal": 0.1,
+ "etkdg_gap_vs_dEmin_spearman": 0.8817391304347826,
+ "spearman_p": 1.2497252917320779e-08,
+ "n_controls_with_energies": 24,
+ "median_gap_minima_agree": 0.15130571153483174,
+ "median_gap_minima_disagree": 2.9428829041016478,
+ "n_minima_agree": 15,
+ "n_minima_disagree": 9,
+ "crest_failing_controls": 8,
+ "crest_fixed": 6,
+ "etkdg_controls": {
+  "n": 24,
+  "median_C": 0.8670893426184634,
+  "max_C": 8.060593714533297,
+  "within_0p1_ppm": 5
+ },
+ "crest_controls": {
+  "n": 21,
+  "median_C": 0.01495569328872648,
+  "max_C": 2.950328277414144,
+  "within_0p1_ppm": 14
+ },
+ "paired": {
+  "n": 21,
+  "etkdg_median_C": 0.6068418639306437,
+  "crest_median_C": 0.01495569328872648,
+  "etkdg_max_C": 5.234316169312237,
+  "crest_max_C": 2.950328277414144,
+  "improved": 19
+ }
+}

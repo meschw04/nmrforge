@@ -1,0 +1,38 @@
+{
+ "level": "orca/PBE0/pcSseg-2/CPCM(chloroform)//gfn2",
+ "geometry": "gfn2",
+ "solvent": "chloroform",
+ "source": "Fitted in this package against nmrshiftdb2 CDCl3 assignments; held out by molecule. See examples/fit_scaling.py.",
+ "fitted": "2026-09-22",
+ "factors": {
+  "13C": {
+   "slope": -1.0698267001799087,
+   "intercept": 184.3614657719948,
+   "r_squared": 0.9951880151109671,
+   "n_points": 4909,
+   "n_molecules": 584,
+   "held_out_mae_ppm": 2.4793790898925807,
+   "held_out_rmsd_ppm": 3.561840997017964
+  },
+  "1H": {
+   "slope": -1.0652744614387262,
+   "intercept": 31.626066896165916,
+   "r_squared": 0.9641491672086646,
+   "n_points": 3065,
+   "n_molecules": 338,
+   "held_out_mae_ppm": 0.21056998011749162,
+   "held_out_rmsd_ppm": 0.35935179767473197
+  },
+  "15N": {
+   "slope": -1.0585,
+   "intercept": -152.843,
+   "r_squared": 0.99889,
+   "n_points": 9,
+   "n_molecules": 9,
+   "held_out_mae_ppm": 4.04,
+   "held_out_rmsd_ppm": 5.2,
+   "reference": "nitromethane (CH3NO2 = 0 ppm)",
+   "note": "Fitted on nine standard reference compounds rather than on a database: nmrshiftdb2 carries only 37 15N shifts and mixes the nitromethane and ammonia scales without saying which. Error is leave-one-out. The two worst residuals are acetamide (9.2 ppm) and DMF (9.1) -- both amides, whose order the fit actually reverses -- so amide 15N, which is the protein-relevant case, is the weakest part of this."
+  }
+ }
+}

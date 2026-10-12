@@ -1,0 +1,608 @@
+{
+ "pairs": 20,
+ "separated": {
+  "1h_int": {
+   "counted": 5,
+   "count_free": 5
+  },
+  "13c_dept": {
+   "counted": 0,
+   "count_free": 0
+  },
+  "h2bc": {
+   "counted": 1,
+   "count_free": 1
+  },
+  "hmbc_lr": {
+   "counted": 16,
+   "count_free": 14
+  },
+  "inadequate": {
+   "counted": 2,
+   "count_free": 2
+  }
+ },
+ "survive_all_extra_counted": 4,
+ "rows": [
+  {
+   "a": "Cn1cc(P(=S)(N2CCOCC2)N2CCOCC2)cc1P(=O)(N1CCOCC1)N1CCOCC1",
+   "b": "Cn1cc(P(=O)(N2CCOCC2)N2CCOCC2)cc1P(=S)(N1CCOCC1)N1CCOCC1",
+   "tanimoto": 0.7948717948717948,
+   "formula": "C21H37N5O5P2S",
+   "n_carbon_resonances": 9,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": false,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "Cc1ccc(S(=O)(=O)N2CCN(C(=O)c3ccccc3)CC2)cc1",
+   "b": "Cc1ccc(C(=O)N2CCN(S(=O)(=O)c3ccccc3)CC2)cc1",
+   "tanimoto": 0.8918918918918919,
+   "formula": "C18H20N2O3S",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": true,
+     "count_free": true
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": true,
+     "count_free": true
+    }
+   }
+  },
+  {
+   "a": "CN(C)/C=C(/C(=O)c1ccccc1)S(=O)(=O)c1ccc(Cl)cc1",
+   "b": "CN(C)/C=C(/C(=O)c1ccc(Cl)cc1)S(=O)(=O)c1ccccc1",
+   "tanimoto": 0.8947368421052632,
+   "formula": "C17H16ClNO3S",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CCN=C1S/C(=C\\c2ccc(OC)c(OCC)c2)C(=O)N1CC",
+   "b": "CCN=C1S/C(=C\\c2ccc(OCC)c(OC)c2)C(=O)N1CC",
+   "tanimoto": 0.9183673469387755,
+   "formula": "C17H22N2O3S",
+   "n_carbon_resonances": 17,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CC1(C)SC(=S)N(NC(=O)Nc2cccc3ccccc23)C1N(O)C(=O)Nc1ccccc1",
+   "b": "CC1(C)SC(=S)N(NC(=O)Nc2ccccc2)C1N(O)C(=O)Nc1cccc2ccccc12",
+   "tanimoto": 0.9285714285714286,
+   "formula": "C23H23N5O3S2",
+   "n_carbon_resonances": 20,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "C[C@H](NC(=O)c1nc[nH]c1C(=O)N[C@@H](Cc1ccccc1)C(=O)OC(C)(C)C)C(=O)OCc1ccccc1",
+   "b": "C[C@H](NC(=O)c1nc[nH]c1C(=O)N[C@@H](Cc1ccccc1)C(=O)OCc1ccccc1)C(=O)OC(C)(C)C",
+   "tanimoto": 0.9298245614035088,
+   "formula": "C28H32N4O6",
+   "n_carbon_resonances": 22,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CC(C)C[C@H](NC(=O)c1[nH]cnc1C(=O)N[C@@H](C)C(=O)OCc1ccccc1)C(=O)OC(C)(C)C",
+   "b": "CC(C)C[C@H](NC(=O)c1[nH]cnc1C(=O)N[C@@H](C)C(=O)OC(C)(C)C)C(=O)OCc1ccccc1",
+   "tanimoto": 0.9310344827586207,
+   "formula": "C25H34N4O6",
+   "n_carbon_resonances": 20,
+   "verdicts": {
+    "1h_int": {
+     "counted": true,
+     "count_free": true
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "C[C@@H]1NC(=O)[C@H](CC(N)=O)NC(=O)c2cc([N+](=O)[O-])cc(I)c2OCC[C@@H](C(=O)NC(CC(=O)O)C(N)=O)NC1=O",
+   "b": "C[C@@H]1NC(=O)c2cc([N+](=O)[O-])cc(I)c2OCC[C@@H](C(=O)NC(CC(=O)O)C(N)=O)NC(=O)[C@H](CC(N)=O)NC1=O",
+   "tanimoto": 0.9473684210526315,
+   "formula": "C22H26IN7O11",
+   "n_carbon_resonances": 22,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "Cc1ccc(NC(=O)c2ccco2)c(NC(=O)COc2ccccc2)c1",
+   "b": "Cc1ccc(NC(=O)COc2ccccc2)c(NC(=O)c2ccco2)c1",
+   "tanimoto": 1.0,
+   "formula": "C20H18N2O4",
+   "n_carbon_resonances": 18,
+   "verdicts": {
+    "1h_int": {
+     "counted": true,
+     "count_free": true
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": true,
+     "count_free": true
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CC1CCN(c2cc(N3CCOCC3)c([N+](=O)[O-])cc2F)CC1",
+   "b": "CC1CCN(c2cc(N3CCOCC3)c(F)cc2[N+](=O)[O-])CC1",
+   "tanimoto": 1.0,
+   "formula": "C16H22FN3O3",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "c1ccc(-c2nnc(CSc3nnc(-c4cccs4)o3)o2)cc1",
+   "b": "c1ccc(-c2nnc(SCc3nnc(-c4cccs4)o3)o2)cc1",
+   "tanimoto": 1.0,
+   "formula": "C15H10N4O2S2",
+   "n_carbon_resonances": 13,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CCOc1ccc(C2=Nn3c(nnc3-c3ccc(OC)cc3)SC2)cc1",
+   "b": "CCOc1ccc(-c2nnc3n2N=C(c2ccc(OC)cc2)CS3)cc1",
+   "tanimoto": 1.0,
+   "formula": "C19H18N4O2S",
+   "n_carbon_resonances": 15,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": false,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CC(C)C[C@H](NC(=O)c1[nH]cnc1C(=O)N[C@@H](Cc1ccccc1)C(=O)OCc1ccccc1)C(=O)OC(C)(C)C",
+   "b": "CC(C)C[C@H](NC(=O)c1[nH]cnc1C(=O)N[C@@H](Cc1ccccc1)C(=O)OC(C)(C)C)C(=O)OCc1ccccc1",
+   "tanimoto": 1.0,
+   "formula": "C31H38N4O6",
+   "n_carbon_resonances": 24,
+   "verdicts": {
+    "1h_int": {
+     "counted": true,
+     "count_free": true
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CCOc1ccc(NC(=O)CN(c2ccc(OC)cc2)S(C)(=O)=O)cc1",
+   "b": "CCOc1ccc(N(CC(=O)Nc2ccc(OC)cc2)S(C)(=O)=O)cc1",
+   "tanimoto": 1.0,
+   "formula": "C18H22N2O5S",
+   "n_carbon_resonances": 14,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": false,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CCOC(=O)C1=c2s/c(=C\\c3cccnc3)c(=O)n2C(N)=C(C(=O)OC)C1c1cccnc1",
+   "b": "CCOC(=O)C1=C(N)n2c(s/c(=C\\c3cccnc3)c2=O)=C(C(=O)OC)C1c1cccnc1",
+   "tanimoto": 1.0,
+   "formula": "C23H20N4O5S",
+   "n_carbon_resonances": 23,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "O=C(c1ccc(Cl)cc1)C1CCN(C(=O)c2ccccc2)CC1",
+   "b": "O=C(c1ccccc1)C1CCN(C(=O)c2ccc(Cl)cc2)CC1",
+   "tanimoto": 1.0,
+   "formula": "C19H18ClNO2",
+   "n_carbon_resonances": 13,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": false,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "O=[N+]([O-])c1cc(F)c(N2CCCCC2)cc1N1CCOCC1",
+   "b": "O=[N+]([O-])c1cc(F)c(N2CCOCC2)cc1N1CCCCC1",
+   "tanimoto": 1.0,
+   "formula": "C15H20FN3O3",
+   "n_carbon_resonances": 11,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "O=C(/C=C/NNC(=O)c1ccc(Br)cc1)c1ccccc1",
+   "b": "O=C(/C=C/NNC(=O)c1ccccc1)c1ccc(Br)cc1",
+   "tanimoto": 1.0,
+   "formula": "C16H13BrN2O2",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": false
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "O=C(NNC(=S)NC(=O)c1cccnc1)c1ccc(F)cc1",
+   "b": "O=C(NNC(=S)NC(=O)c1ccc(F)cc1)c1cccnc1",
+   "tanimoto": 1.0,
+   "formula": "C14H11FN4O2S",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": true,
+     "count_free": true
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": false,
+     "count_free": false
+    }
+   }
+  },
+  {
+   "a": "CCN1CCN(c2cc(N3CCCC3)c([N+](=O)[O-])cc2F)CC1",
+   "b": "CCN1CCN(c2cc(N3CCCC3)c(F)cc2[N+](=O)[O-])CC1",
+   "tanimoto": 1.0,
+   "formula": "C16H23FN4O2",
+   "n_carbon_resonances": 12,
+   "verdicts": {
+    "1h_int": {
+     "counted": false,
+     "count_free": false
+    },
+    "13c_dept": {
+     "counted": false,
+     "count_free": false
+    },
+    "h2bc": {
+     "counted": false,
+     "count_free": false
+    },
+    "hmbc_lr": {
+     "counted": true,
+     "count_free": true
+    },
+    "inadequate": {
+     "counted": true,
+     "count_free": true
+    }
+   }
+  }
+ ]
+}

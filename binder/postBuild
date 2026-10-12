@@ -1,0 +1,4 @@
+#!/bin/bash
+# Install nmrforge itself, with the extras the tutorials use.
+set -euo pipefail
+pip install --no-cache-dir -e ".[ml,pyscf]"
