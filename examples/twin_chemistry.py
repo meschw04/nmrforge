@@ -72,11 +72,15 @@ def main(argv=None) -> int:
     ap.add_argument("--include-stereo", action="store_true",
                     help="also score same-skeleton pairs, which a stereo-blind "
                          "forward map cannot separate by construction")
+    ap.add_argument("--predicted-carbons", action="store_true",
+                    help="build the 2D peak lists from predicted 13C, not the measured "
+                         "13C the twins were found on; for testing the forward map itself "
+                         "(the stereo-blindness check), not the experiments")
     ap.add_argument("--out", type=Path, default=Path("data/twin_chemistry.json"))
     args = ap.parse_args(argv)
 
     sys.path.insert(0, str(Path(__file__).parent))
-    from find_twins import build_corpus
+    from find_twins import build_corpus, with_measured
     from twin_ladder import predict_shifts
 
     corpus = build_corpus(load_jsonl(args.data))
@@ -87,8 +91,8 @@ def main(argv=None) -> int:
     # predicted spectrum in every experiment and no choice of experiment
     # can separate them. Counting them measured the predictor's
     # stereo-blindness, not the experiments: on nmrshiftdb2 at 2.226 ppm
-    # HMBC broke 97% of different-skeleton pairs and 10% of same-skeleton
-    # ones, and half the pairs were the latter.
+    # the predicted HMBC separated 1 of 150 same-skeleton pairs, which are
+    # more than half the pairs (data/twin_chemistry_stereo_2p226.json).
     def distinct(a, b):
         if a.extra["inchikey"] == b.extra["inchikey"]:
             return False
@@ -126,7 +130,7 @@ def main(argv=None) -> int:
 
     # --- separating power, by size and by chemistry --------------------
     pairs = pairs[:args.max_pairs]
-    mols, index = [], {}
+    mols, index, spectra = [], {}, []
     for p in pairs:
         for s in (p.a, p.b):
             if s.identifier not in index:
@@ -135,9 +139,15 @@ def main(argv=None) -> int:
                     continue
                 index[s.identifier] = len(mols)
                 mols.append(m)
+                spectra.append(s)
     device = torch.device(args.device if torch.cuda.is_available() else "cpu")
     print(f"\npredicting shifts for {len(mols)} molecules ...", flush=True)
+    # carbons from measurement, protons from the network: the pairs are
+    # twins on measured 13C, and predicted 13C would let the network's
+    # error separate them
     shifts = predict_shifts(mols, device)
+    if not args.predicted_carbons:
+        shifts = [with_measured(s, sp) for s, sp in zip(shifts, spectra, strict=True)]
 
     axes = {"1H": (TOLERANCE["1H"],),
             "hsqc": (TOLERANCE["1H"], TOLERANCE["13C"]),
@@ -197,7 +207,8 @@ def main(argv=None) -> int:
          "separating_power_by_size": size_rows,
          "separating_power_by_chemistry": chem_rows,
          "separating_power_by_skeleton": skel_rows,
-         "include_stereo": args.include_stereo}, indent=1))
+         "include_stereo": args.include_stereo,
+         "carbons": "predicted" if args.predicted_carbons else "measured"}, indent=1))
     print(f"\nwritten {args.out}")
     return 0
 

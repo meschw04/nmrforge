@@ -11,21 +11,21 @@
  },
  "structures": 6381,
  "mae_13c": {
-  "held_out": 2.0000546403467054,
-  "training": 1.8173027965915118
+  "held_out": 2.0000548400488625,
+  "training": 1.8173028343692144
  },
  "pairs": 5,
  "all": {
   "1H": {
    "n": 5,
-   "measured_separates": 60.0,
+   "measured_separates": 20.0,
    "measured_tight_separates": 80.0,
    "predicted_separates": 40.0,
-   "agree": 40.0,
+   "agree": 80.0,
    "both": 1,
-   "measured_only": 2,
+   "measured_only": 0,
    "predicted_only": 1,
-   "neither": 1
+   "neither": 3
   },
   "hsqc": {
    "n": 5,
@@ -194,8 +194,8 @@
     },
     "cosy": {
      "counted": true,
-     "count-free": true,
-     "dropout 0.3": 0.76
+     "count-free": false,
+     "dropout 0.3": 0.0
     },
     "hmbc": {
      "counted": true,
@@ -212,7 +212,7 @@
    "n_carbon_classes": 12,
    "held_out": false,
    "measured": {
-    "1H": true,
+    "1H": false,
     "hsqc": true,
     "cosy": false,
     "hmbc": true
@@ -231,7 +231,7 @@
    },
    "measured_count_free": {
     "1H": {
-     "counted": true,
+     "counted": false,
      "count-free": false,
      "dropout 0.3": 0.0
     },
@@ -260,7 +260,7 @@
    "n_carbon_classes": 12,
    "held_out": false,
    "measured": {
-    "1H": true,
+    "1H": false,
     "hsqc": true,
     "cosy": true,
     "hmbc": true
@@ -279,7 +279,7 @@
    },
    "measured_count_free": {
     "1H": {
-     "counted": true,
+     "counted": false,
      "count-free": false,
      "dropout 0.3": 0.0
     },

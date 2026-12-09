@@ -7,6 +7,15 @@ four-bond correlation -- which a real HMBC does show through a
 conjugated system -- has no coupling to transfer through and cannot
 appear. Lumping those in with the rest would hide a documented
 limitation inside an average.
+
+Recall alone says nothing about the converse, how many of the peaks the
+twin survey's graph lists predict a real spectrum shows. So for each
+record it also reports precision: of the two- and three-bond correlations
+the molecular graph lists among assigned atoms (by symmetry class,
+exchangeable protons left out, as in the survey), how many the record
+contains. A record lists what its authors assigned, so a listed peak
+missing from it may be unobserved or merely unreported, and precision is
+a lower bound.
 """
 
 from __future__ import annotations
@@ -36,6 +45,32 @@ def separations(record, experiment, resolved):
     return out
 
 
+def graph_precision(record, experiment, resolved):
+    """Graph-listed 2-3-bond correlations among assigned atoms, and how many the record has."""
+    from rdkit import Chem
+    from rdkit.Chem import rdmolops
+
+    mol = record.molecule().rdkit_mol
+    d = rdmolops.GetDistanceMatrix(mol)
+    rank = list(Chem.CanonicalRankAtoms(mol, breakTies=False))
+    assigned = {i for v in resolved.values() for i in v}
+
+    def key(a, b):
+        return frozenset((rank[a], rank[b])) if experiment == "cosy" else (rank[a], rank[b])
+
+    ref = {key(a, b) for c in record.by_experiment(experiment)
+           for a in resolved.get(c.label_1, []) for b in resolved.get(c.label_2, [])}
+    hs = [a.GetIdx() for a in mol.GetAtoms() if a.GetSymbol() == "H" and a.GetIdx() in assigned
+          and a.GetNeighbors()[0].GetSymbol() not in ("O", "N", "S")]
+    if experiment == "hmbc":
+        cs = [a.GetIdx() for a in mol.GetAtoms() if a.GetSymbol() == "C" and a.GetIdx() in assigned]
+        listed = {key(c, h) for c in cs for h in hs if d[c, h] in (2, 3)}
+    else:
+        listed = {key(i, j) for i in hs for j in hs
+                  if i < j and d[i, j] in (2, 3) and rank[i] != rank[j]}
+    return len(listed), len(listed & ref)
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--experiments", nargs="+", default=["cosy", "hmbc"])
@@ -48,6 +83,8 @@ def main(argv=None) -> int:
     for experiment in args.experiments:
         by_sep = collections.defaultdict(lambda: [0, 0])   # matched, total
         rows, seen = [], set()
+        listed_tot = listed_hit = 0
+        molecules = set()
         for record in iter_fixtures(experiment):
             if record.name in seen:
                 continue
@@ -62,13 +99,23 @@ def main(argv=None) -> int:
             resolved, _ = resolve_labels(record)
             seps = separations(record, experiment, resolved)
             missed = set(score.missed)
+            # precision once per molecule: two encodings of one compound
+            # would count its listed peaks twice
+            mol_key = record.name.split("_full")[0]
+            listed = in_record = None
+            if mol_key not in molecules:
+                molecules.add(mol_key)
+                listed, in_record = graph_precision(record, experiment, resolved)
+                listed_tot += listed
+                listed_hit += in_record
             for label, n in seps.items():
                 by_sep[n][1] += 1
                 if label not in missed:
                     by_sep[n][0] += 1
             rows.append({"record": record.name, "matched": score.matched,
                          "reference": score.n_reference,
-                         "known_error": record.has_known_error})
+                         "known_error": record.has_known_error,
+                         "graph_listed": listed, "graph_listed_in_record": in_record})
             print(f"  {record.name[:40]:40s} {score.matched:3d}/"
                   f"{score.n_reference:<3d}"
                   + ("  [file has a deliberate error]"
@@ -87,8 +134,12 @@ def main(argv=None) -> int:
             print(f"    within the coupling model (<=3 bonds): "
                   f"{short}/{short_t} = {100 * short / short_t:.1f}%")
         print()
+        if listed_tot:
+            print(f"    graph-listed 2-3-bond peaks in the records: {listed_hit}/{listed_tot}"
+                  f" = {100 * listed_hit / listed_tot:.1f}%")
         report[experiment] = {
             "overall": {"matched": hit, "total": tot},
+            "precision": {"graph_listed": listed_tot, "in_record": listed_hit},
             "by_separation": {str(k): {"matched": v[0], "total": v[1]}
                               for k, v in sorted(by_sep.items())},
             "records": rows,

@@ -1,0 +1,54 @@
+# The environment in which the twin study's results were regenerated during
+# the November 2026 recovery (see "Recovery Record" in docs/reproducing.md).
+# With it, the nmrshiftdb2 shift table rebuilds to its frozen SHA-256,
+# `python examples/reproduce.py rerun` regenerates every results file, and
+# every checked value holds. Graph-network shifts differ by up to ~5e-5 ppm
+# between GPU and CPU, and with the exact bottleneck matching of Eq. (1) no
+# twin or separation verdict on GEOM-Drug differs between the two devices.
+#
+#   micromamba create -n nmrforge -f environment-repro.yml
+#   micromamba activate nmrforge
+#   pip install --no-deps -e .
+#
+# RDKit is the pin that matters most: canonical SMILES, InChIKeys and ETKDG
+# embeddings change between RDKit releases, and with them the twin census.
+# The original study ran PyTorch 2.6. PyTorch 2.11 (cu128) is used here because
+# 2.6 cannot drive Blackwell GPUs (sm_120); graph-network inference runs in
+# deterministic mode and gave identical results.
+#
+# xtb and CREST are needed only to recompute conformer ensembles from scratch
+# (the committed checkpoints are reused otherwise). The original geometries
+# used xtb 6.3.3; 6.8.0 is what conda-forge provides now and is untested
+# against the archived checkpoints. ORCA 6.1.1 is needed only
+# to recompute the DFT. It is not on conda-forge; get it from
+# https://www.faccts.de/orca/ and point $NMRFORGE_ORCA at it.
+name: nmrforge
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.16
+  - xtb=6.8.0
+  - crest=3.0.2
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.11.0
+      - rdkit==2026.3.6
+      - numpy==2.5.5
+      - scipy==1.18.1
+      - matplotlib==3.11.2
+      - pydantic==2.14.4
+      - PyYAML==6.0.4
+      - typing_extensions==4.16.0
+      - platformdirs==4.14.8
+      - rich==15.0.0
+      - typer==0.29.2
+      - scikit-learn==1.9.1
+      - nmrglue==0.12
+      - pandas==3.1.1
+      - requests==2.34.2
+      - h5py==3.16.0
+      - pyscf==2.15.1
+      - basis_set_exchange==0.12
+      - pyscf-properties @ git+https://github.com/pyscf/properties@4eee5a430fb47eca5962f36fdcaf75c2b87e7ede
+      - pytest==9.2.0

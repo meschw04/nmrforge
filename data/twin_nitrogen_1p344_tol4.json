@@ -4,47 +4,48 @@
  "n15_tolerance_ppm": 4.04,
  "rows": {
   "1H": {
-   "n_containing_pct": 66.67,
-   "amide_pct": 100.0
+   "n_containing_pct": 60.0,
+   "amide_pct": null
   },
   "hsqc": {
-   "n_containing_pct": 73.33,
-   "amide_pct": 50.0
+   "n_containing_pct": 60.0,
+   "amide_pct": null
   },
   "cosy": {
-   "n_containing_pct": 53.33,
-   "amide_pct": 100.0
+   "n_containing_pct": 50.0,
+   "amide_pct": null
   },
   "hmbc": {
-   "n_containing_pct": 86.67,
-   "amide_pct": 100.0
+   "n_containing_pct": 90.0,
+   "amide_pct": null
   },
   "15N": {
-   "n_containing_pct": 60.0,
-   "amide_pct": 100.0
+   "n_containing_pct": 50.0,
+   "amide_pct": null
   },
   "hsqc15n": {
-   "n_containing_pct": 26.67,
-   "amide_pct": 50.0
+   "n_containing_pct": 10.0,
+   "amide_pct": null
   },
   "hmbc + 15N": {
-   "n_containing_pct": 93.33,
-   "amide_pct": 100.0
+   "n_containing_pct": 100.0,
+   "amide_pct": null
   },
   "hmbc + hsqc15n": {
-   "n_containing_pct": 86.67,
-   "amide_pct": 100.0
+   "n_containing_pct": 90.0,
+   "amide_pct": null
   },
   "1H + hsqc + cosy + hmbc": {
-   "n_containing_pct": 86.67,
-   "amide_pct": 100.0
+   "n_containing_pct": 90.0,
+   "amide_pct": null
   },
   "1H + hsqc + cosy + hmbc + 15N + hsqc15n": {
-   "n_containing_pct": 93.33,
-   "amide_pct": 100.0
+   "n_containing_pct": 100.0,
+   "amide_pct": null
   }
  },
- "stereo_pairs_set_aside": 46,
- "pairs_scored": 15,
- "amide_pairs": 2
+ "stereo_pairs_set_aside": 41,
+ "pairs_scored": 10,
+ "pairs_without_15n_dft": 1,
+ "amide_pairs": 0
 }

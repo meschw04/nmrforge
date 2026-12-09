@@ -1,10 +1,10 @@
 {
- "corpus": 32526,
- "comparable": 20494,
+ "corpus": 28075,
+ "comparable": 15905,
  "levels": {
   "0.1": {
-   "pairs": 43,
-   "molecules": 83,
+   "pairs": 40,
+   "molecules": 77,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -65,8 +65,8 @@
    ]
   },
   "0.25": {
-   "pairs": 57,
-   "molecules": 111,
+   "pairs": 50,
+   "molecules": 97,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -127,8 +127,8 @@
    ]
   },
   "0.5": {
-   "pairs": 68,
-   "molecules": 133,
+   "pairs": 60,
+   "molecules": 117,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -189,8 +189,8 @@
    ]
   },
   "1.0": {
-   "pairs": 98,
-   "molecules": 190,
+   "pairs": 82,
+   "molecules": 158,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -251,8 +251,8 @@
    ]
   },
   "1.344": {
-   "pairs": 130,
-   "molecules": 251,
+   "pairs": 107,
+   "molecules": 205,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -313,8 +313,8 @@
    ]
   },
   "2.0": {
-   "pairs": 275,
-   "molecules": 521,
+   "pairs": 222,
+   "molecules": 426,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -375,8 +375,8 @@
    ]
   },
   "2.226": {
-   "pairs": 332,
-   "molecules": 617,
+   "pairs": 270,
+   "molecules": 512,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -437,8 +437,8 @@
    ]
   },
   "3.0": {
-   "pairs": 673,
-   "molecules": 1166,
+   "pairs": 499,
+   "molecules": 900,
    "examples": [
     {
      "a": "[H]C([H])=C1C([H])([H])C([H])([H])C([H])(C([H])(C([H])([H])[H])C([H])([H])[H])C2([H])C([H])=C(C([H])([H])[H])C(=O)C([H])([H])C12[H]",
@@ -497,6 +497,32 @@
      "formula": "C20H28O3"
     }
    ]
+  }
+ },
+ "constitutional_by_size_1p344": {
+  "1-4": {
+   "molecules": 3137,
+   "with_twin": 6
+  },
+  "5-7": {
+   "molecules": 8302,
+   "with_twin": 20
+  },
+  "8-10": {
+   "molecules": 7615,
+   "with_twin": 8
+  },
+  "11-14": {
+   "molecules": 4861,
+   "with_twin": 16
+  },
+  "15-20": {
+   "molecules": 2711,
+   "with_twin": 2
+  },
+  "21+": {
+   "molecules": 1449,
+   "with_twin": 4
   }
  }
 }

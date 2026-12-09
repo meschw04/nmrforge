@@ -12,7 +12,8 @@
 
 Put these files in this directory:
 
-- `dsgdb9nsd_*.xyz`
+- `dsgdb9nsd.xyz.tar.bz2`  (keep the archive: its SHA-256 is frozen in data/frozen/inputs.json)
+- `dsgdb9nsd_*.xyz`  (133,885 files, unpacked from it)
 
 **Cite:** Ramakrishnan et al., Sci. Data 1, 140022 (2014), doi:10.1038/sdata.2014.22
 

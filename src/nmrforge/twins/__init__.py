@@ -31,6 +31,7 @@ separates most of the constitutional ones. ``examples/reproduce.py``
 regenerates those numbers and ``docs/reproducing.md`` explains how.
 """
 
+from .candidates import CandidateTwin, check_candidates
 from .core import (
     Spectrum,
     TwinPair,
@@ -41,4 +42,4 @@ from .core import (
 )
 
 __all__ = ["Spectrum", "spectral_radius", "transport_distance",
-           "candidate_pairs", "find_twins", "TwinPair"]
+           "candidate_pairs", "find_twins", "TwinPair", "check_candidates", "CandidateTwin"]

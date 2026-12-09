@@ -1,0 +1,1336 @@
+{
+ "summary": {
+  "13C | DFT + scaling | diastereomers": {
+   "pairs": 17,
+   "identical_measured": 2,
+   "pairs_decidable": 15,
+   "pairs_correct": 8,
+   "pairs_correct_mae": 6,
+   "pairs_clear": 9,
+   "pairs_clear_correct": 6,
+   "dp4_max_p_right": 0.7123633195673121,
+   "dp4_min_p_right": 0.21714060836799745,
+   "dp4_pairs_favour_right": 9,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.8802095605940418,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 18,
+   "spectra": 30,
+   "median_assignment_gap": 0.056218763120682524,
+   "pairs_assignment_gap_below_0.05": 6,
+   "median_diff_correlation": 0.07267225794793612,
+   "median_sign_agreement_large": 0.5,
+   "median_measured_max_diff": 1.0500000000000007,
+   "median_predicted_max_diff": 2.8932022127079264
+  },
+  "13C | DFT + scaling | E/Z": {
+   "pairs": 3,
+   "identical_measured": 1,
+   "pairs_decidable": 2,
+   "pairs_correct": 2,
+   "pairs_correct_mae": 1,
+   "pairs_clear": 1,
+   "pairs_clear_correct": 1,
+   "dp4_max_p_right": 0.7356611572100844,
+   "dp4_min_p_right": 0.4925557864119682,
+   "dp4_pairs_favour_right": 1,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.7687803569457987,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 3,
+   "spectra": 4,
+   "median_assignment_gap": 0.07395191563784331,
+   "pairs_assignment_gap_below_0.05": 1,
+   "median_diff_correlation": 0.6633108459556508,
+   "median_sign_agreement_large": 1.0,
+   "median_measured_max_diff": 0.8850000000000051,
+   "median_predicted_max_diff": 1.8786954979439656
+  },
+  "13C | DFT + learned correction | diastereomers": {
+   "pairs": 17,
+   "identical_measured": 2,
+   "pairs_decidable": 15,
+   "pairs_correct": 8,
+   "pairs_correct_mae": 9,
+   "pairs_clear": 9,
+   "pairs_clear_correct": 6,
+   "dp4_max_p_right": 0.790699741095377,
+   "dp4_min_p_right": 0.22170644507797077,
+   "dp4_pairs_favour_right": 10,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.8802095605940418,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 16,
+   "spectra": 30,
+   "median_assignment_gap": 0.025000000000000355,
+   "pairs_assignment_gap_below_0.05": 9,
+   "median_diff_correlation": 0.07267160346593306,
+   "median_sign_agreement_large": 0.5,
+   "median_measured_max_diff": 1.0500000000000007,
+   "median_predicted_max_diff": 2.8932037353515625
+  },
+  "13C | DFT + learned correction | E/Z": {
+   "pairs": 3,
+   "identical_measured": 1,
+   "pairs_decidable": 2,
+   "pairs_correct": 2,
+   "pairs_correct_mae": 2,
+   "pairs_clear": 1,
+   "pairs_clear_correct": 1,
+   "dp4_max_p_right": 0.7613816768894652,
+   "dp4_min_p_right": 0.4927037267628797,
+   "dp4_pairs_favour_right": 1,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.7687803569457987,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 2,
+   "spectra": 4,
+   "median_assignment_gap": 0.14781692504882693,
+   "pairs_assignment_gap_below_0.05": 0,
+   "median_diff_correlation": 0.6633082091895881,
+   "median_sign_agreement_large": 1.0,
+   "median_measured_max_diff": 0.8850000000000051,
+   "median_predicted_max_diff": 1.8786964416503906
+  },
+  "1H | DFT + scaling | diastereomers": {
+   "pairs": 2,
+   "identical_measured": 0,
+   "pairs_decidable": 2,
+   "pairs_correct": 2,
+   "pairs_correct_mae": 0,
+   "pairs_clear": 1,
+   "pairs_clear_correct": 1,
+   "dp4_max_p_right": 0.7257505327241252,
+   "dp4_min_p_right": 0.5000197730311754,
+   "dp4_pairs_favour_right": 2,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.7536052008862327,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 2,
+   "spectra": 4,
+   "median_assignment_gap": 1.3877787807814457e-17,
+   "pairs_assignment_gap_below_0.05": 2,
+   "median_diff_correlation": 0.05894448967941977,
+   "median_sign_agreement_large": 1.0,
+   "median_measured_max_diff": 0.18600000000000005,
+   "median_predicted_max_diff": 0.45753198911507376
+  },
+  "1H | DFT + learned correction | diastereomers": {
+   "pairs": 2,
+   "identical_measured": 0,
+   "pairs_decidable": 2,
+   "pairs_correct": 2,
+   "pairs_correct_mae": 0,
+   "pairs_clear": 1,
+   "pairs_clear_correct": 1,
+   "dp4_max_p_right": 0.6678711146419966,
+   "dp4_min_p_right": 0.4999811174509503,
+   "dp4_pairs_favour_right": 1,
+   "dp4_ceiling_pairs_above_0.95": 1,
+   "dp4_ceiling_median": 0.7536052008862327,
+   "dp4_pairs_confident": 0,
+   "spectra_correct": 2,
+   "spectra": 4,
+   "median_assignment_gap": 2.7755575615628914e-17,
+   "pairs_assignment_gap_below_0.05": 2,
+   "median_diff_correlation": 0.05894458969559637,
+   "median_sign_agreement_large": 1.0,
+   "median_measured_max_diff": 0.18600000000000005,
+   "median_predicted_max_diff": 0.45753204822540283
+  }
+ },
+ "rows": [
+  {
+   "pair_id": 0,
+   "kind": "E/Z",
+   "n_carbon_classes": 5,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "3:Deuteriumoxide (D2O) 4:Deuteriumoxide (D2O)",
+   "nuclei": {
+    "13C": {
+     "atoms": 5,
+     "identical_measured": true,
+     "measured_max_diff": 0.0,
+     "DFT + scaling": {
+      "mae_right": [
+       5.730672326566879,
+       5.561320172681048
+      ],
+      "mae_swapped": [
+       5.561320172681048,
+       5.730672326566879
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 11.324264012070998,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       4.669671173095706,
+       4.391272354125978
+      ],
+      "mae_swapped": [
+       4.391272354125978,
+       4.669671173095706
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 11.324264526367188,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 3,
+   "kind": "diastereomers",
+   "n_carbon_classes": 22,
+   "solvent_a": "2:Unreported",
+   "solvent_b": "2:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 22,
+     "identical_measured": true,
+     "measured_max_diff": 0.0,
+     "DFT + scaling": {
+      "mae_right": [
+       2.913433866818767,
+       2.617034590888869
+      ],
+      "mae_swapped": [
+       2.617034590888869,
+       2.913433866818767
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.749204614726674,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.464701746160333,
+       2.000820062810723
+      ],
+      "mae_swapped": [
+       2.000820062810723,
+       2.464701746160333
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.749204635620117,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    },
+    "1H": {
+     "atoms": 8,
+     "identical_measured": false,
+     "measured_max_diff": 0.3700000000000001,
+     "DFT + scaling": {
+      "mae_right": [
+       0.1526699638800856,
+       0.14380021051807332
+      ],
+      "mae_swapped": [
+       0.20442521051807316,
+       0.0920449638800857
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.7257505327241252,
+      "dp4_ceiling_p_right": 0.9996895722954977,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 0.5666091262342707,
+      "diff_correlation": 0.1795712628766913,
+      "sign_agreement_large": 1.0,
+      "n_large": 2
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       0.1683830056587856,
+       0.13126320188244187
+      ],
+      "mae_swapped": [
+       0.19188820188244193,
+       0.10775800565878549
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.6678711146419966,
+      "dp4_ceiling_p_right": 0.9996895722954977,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 0.5666091442108154,
+      "diff_correlation": 0.1795715540321633,
+      "sign_agreement_large": 1.0,
+      "n_large": 2
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 5,
+   "kind": "diastereomers",
+   "n_carbon_classes": 15,
+   "solvent_a": "0:Chloroform-D1 (CDCl3)",
+   "solvent_b": "0:Chloroform-D1 (CDCl3)",
+   "nuclei": {
+    "13C": {
+     "atoms": 15,
+     "identical_measured": true,
+     "measured_max_diff": 0.0,
+     "DFT + scaling": {
+      "mae_right": [
+       1.5768664515356314,
+       2.1351637541323876
+      ],
+      "mae_swapped": [
+       2.1351637541323876,
+       1.5768664515356314
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 4.759649389142822,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.1677856953938799,
+       1.5363718159993494
+      ],
+      "mae_swapped": [
+       1.5363718159993494,
+       1.1677856953938799
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5,
+      "dp4_ceiling_p_right": 0.5,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 4.759647369384766,
+      "diff_correlation": null,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 6,
+   "kind": "diastereomers",
+   "n_carbon_classes": 16,
+   "solvent_a": "0:Chloroform-D1 (CDCl3)",
+   "solvent_b": "2:Chloroform-D1 (CDCl3)",
+   "nuclei": {
+    "13C": {
+     "atoms": 16,
+     "identical_measured": false,
+     "measured_max_diff": 0.3399999999999892,
+     "DFT + scaling": {
+      "mae_right": [
+       2.365335399221327,
+       2.1588064044700963
+      ],
+      "mae_swapped": [
+       2.1956814044700974,
+       2.3284603992213255
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5256769264106932,
+      "dp4_ceiling_p_right": 0.7865430289217438,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 3.681912357586299,
+      "diff_correlation": 0.1913976179182601,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.9163397312164303,
+       1.5251765823364263
+      ],
+      "mae_swapped": [
+       1.5683015823364252,
+       1.9169647312164302
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.4675441259435274,
+      "dp4_ceiling_p_right": 0.7865430289217438,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 3.681915283203125,
+      "diff_correlation": 0.1913967204807285,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 9,
+   "kind": "E/Z",
+   "n_carbon_classes": 3,
+   "solvent_a": "0:Unreported 1:Chloroform-D1 (CDCl3) 2:Chloroform-D1 (CDCl3)",
+   "solvent_b": "0:Unreported 1:Chloroform-D1 (CDCl3)",
+   "nuclei": {
+    "13C": {
+     "atoms": 3,
+     "identical_measured": false,
+     "measured_max_diff": 0.46999999999999886,
+     "DFT + scaling": {
+      "mae_right": [
+       5.368437757336404,
+       4.968337838365438
+      ],
+      "mae_swapped": [
+       5.048337838365441,
+       5.288437757336401
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.4925557864119682,
+      "dp4_ceiling_p_right": 0.5480592728645871,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 0.8223361879718709,
+      "diff_correlation": 0.5999150704090935,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.705630187988286,
+       2.3055287679036476
+      ],
+      "mae_swapped": [
+       2.3855287679036508,
+       2.9385177612304667
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.4927037267628797,
+      "dp4_ceiling_p_right": 0.5480592728645871,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 0.8223419189453125,
+      "diff_correlation": 0.599910452757901,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 10,
+   "kind": "diastereomers",
+   "n_carbon_classes": 12,
+   "solvent_a": "0:Methanol-D4 (CD3OD) 1:Methanol-D4 (CD3OD)",
+   "solvent_b": "0:Methanol-D4 (CD3OD) 1:Methanol-D4 (CD3OD)",
+   "nuclei": {
+    "13C": {
+     "atoms": 12,
+     "identical_measured": false,
+     "measured_max_diff": 0.7000000000000028,
+     "DFT + scaling": {
+      "mae_right": [
+       1.143389896048267,
+       0.875374405897548
+      ],
+      "mae_swapped": [
+       0.8494901208302587,
+       1.0900565627149346
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.39152390993758585,
+      "dp4_ceiling_p_right": 0.7245875437589366,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 2.8932022127079264,
+      "diff_correlation": -0.22355665060631288,
+      "sign_agreement_large": 0.0,
+      "n_large": 1
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       0.7244854672749845,
+       1.1637803395589186
+      ],
+      "mae_swapped": [
+       1.095447006225586,
+       0.7878188006083168
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.48527970290673744,
+      "dp4_ceiling_p_right": 0.7245875437589366,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 2.8932037353515625,
+      "diff_correlation": -0.2235561738881745,
+      "sign_agreement_large": 0.0,
+      "n_large": 1
+     }
+    },
+    "1H": {
+     "atoms": 12,
+     "identical_measured": false,
+     "measured_max_diff": 0.0020000000000000018,
+     "DFT + scaling": {
+      "mae_right": [
+       0.159037535322938,
+       0.14103218238428075
+      ],
+      "mae_swapped": [
+       0.1411988490509474,
+       0.15887086865627134
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5000197730311754,
+      "dp4_ceiling_p_right": 0.5075208294769677,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 0.3484548519958768,
+      "diff_correlation": -0.06168228351785176,
+      "sign_agreement_large": null,
+      "n_large": 0
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       0.1430179089970059,
+       0.13998055269983078
+      ],
+      "mae_swapped": [
+       0.14014721936649746,
+       0.14285124233033922
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.4999811174509503,
+      "dp4_ceiling_p_right": 0.5075208294769677,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 0.34845495223999023,
+      "diff_correlation": -0.06168237464097055,
+      "sign_agreement_large": null,
+      "n_large": 0
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 11,
+   "kind": "diastereomers",
+   "n_carbon_classes": 4,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 3,
+     "identical_measured": false,
+     "measured_max_diff": 0.7000000000000028,
+     "DFT + scaling": {
+      "mae_right": [
+       1.3006769953846735,
+       3.255626061864092
+      ],
+      "mae_swapped": [
+       3.088959395197424,
+       1.0673436620513403
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5381109333788583,
+      "dp4_ceiling_p_right": 0.6721672466356463,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 5.065072688023918,
+      "diff_correlation": 0.5894391506992616,
+      "sign_agreement_large": 0.0,
+      "n_large": 1
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       0.9343479792277035,
+       2.9173894882202163
+      ],
+      "mae_swapped": [
+       2.7507228215535484,
+       0.701014645894368
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5460118525724513,
+      "dp4_ceiling_p_right": 0.6721672466356463,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 5.06507682800293,
+      "diff_correlation": 0.589439610072897,
+      "sign_agreement_large": 0.0,
+      "n_large": 1
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 12,
+   "kind": "diastereomers",
+   "n_carbon_classes": 7,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 7,
+     "identical_measured": false,
+     "measured_max_diff": 0.8000000000000007,
+     "DFT + scaling": {
+      "mae_right": [
+       4.634275549590873,
+       0.764293864753592
+      ],
+      "mae_swapped": [
+       0.7892058360592377,
+       4.496926052043862
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.7123633195673121,
+      "dp4_ceiling_p_right": 0.8802095605940418,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.221247506669982,
+      "diff_correlation": 0.4571484432865117,
+      "sign_agreement_large": 0.3333333333333333,
+      "n_large": 3
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       4.198744583129884,
+       0.6001723698207319
+      ],
+      "mae_swapped": [
+       0.6846161433628625,
+       4.055887440272739
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.790699741095377,
+      "dp4_ceiling_p_right": 0.8802095605940418,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.221248626708984,
+      "diff_correlation": 0.45714813081718947,
+      "sign_agreement_large": 0.3333333333333333,
+      "n_large": 3
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 13,
+   "kind": "diastereomers",
+   "n_carbon_classes": 5,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 5,
+     "identical_measured": false,
+     "measured_max_diff": 0.8000000000000043,
+     "DFT + scaling": {
+      "mae_right": [
+       4.346976039289169,
+       4.712473094462558
+      ],
+      "mae_swapped": [
+       4.402473094462558,
+       4.404419706779813
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.503606115297122,
+      "dp4_ceiling_p_right": 0.81492440662708,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 1.3551948021835898,
+      "diff_correlation": -0.05739768160598145,
+      "sign_agreement_large": 0.5,
+      "n_large": 2
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       3.7906584167480473,
+       3.3184516143798843
+      ],
+      "mae_swapped": [
+       3.0901360321044904,
+       3.860658416748046
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5002089581868756,
+      "dp4_ceiling_p_right": 0.81492440662708,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 1.355194091796875,
+      "diff_correlation": -0.057401634576753124,
+      "sign_agreement_large": 0.5,
+      "n_large": 2
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 14,
+   "kind": "diastereomers",
+   "n_carbon_classes": 4,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 4,
+     "identical_measured": false,
+     "measured_max_diff": 0.9100000000000108,
+     "DFT + scaling": {
+      "mae_right": [
+       2.65484823926084,
+       2.1124118330214907
+      ],
+      "mae_swapped": [
+       2.4024118330214916,
+       2.364848239260839
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.4933108391327335,
+      "dp4_ceiling_p_right": 0.6597429790088654,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 2.727761352440524,
+      "diff_correlation": -0.0027428602874671063,
+      "sign_agreement_large": 1.0,
+      "n_large": 2
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.7340277099609382,
+       2.253251438140869
+      ],
+      "mae_swapped": [
+       2.5932514381408707,
+       2.4440277099609373
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.4944274145507206,
+      "dp4_ceiling_p_right": 0.6597429790088654,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 2.7277603149414062,
+      "diff_correlation": -0.0027415850987713287,
+      "sign_agreement_large": 1.0,
+      "n_large": 2
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 15,
+   "kind": "diastereomers",
+   "n_carbon_classes": 7,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 7,
+     "identical_measured": false,
+     "measured_max_diff": 1.0,
+     "DFT + scaling": {
+      "mae_right": [
+       2.763736126676282,
+       1.2514539101406417
+      ],
+      "mae_swapped": [
+       1.0657396244263533,
+       2.318265385644987
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.21714060836799745,
+      "dp4_ceiling_p_right": 0.928631321252539,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.213962802773771,
+      "diff_correlation": -0.2871281076870508,
+      "sign_agreement_large": 0.0,
+      "n_large": 5
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.2566741398402614,
+       1.6753049305507137
+      ],
+      "mae_swapped": [
+       1.6916791915893548,
+       1.7281027112688356
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.25089803889962414,
+      "dp4_ceiling_p_right": 0.928631321252539,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 6.213962554931641,
+      "diff_correlation": -0.28712857659048036,
+      "sign_agreement_large": 0.0,
+      "n_large": 5
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 16,
+   "kind": "diastereomers",
+   "n_carbon_classes": 16,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported 1:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 16,
+     "identical_measured": false,
+     "measured_max_diff": 1.0500000000000007,
+     "DFT + scaling": {
+      "mae_right": [
+       1.7274018111958753,
+       2.51791149253501
+      ],
+      "mae_swapped": [
+       2.5916614925350094,
+       1.6797473056236214
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.5694409265639071,
+      "dp4_ceiling_p_right": 0.8447156020732505,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 9.667404062540818,
+      "diff_correlation": 0.00026468679611720296,
+      "sign_agreement_large": 1.0,
+      "n_large": 1
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.9535169148445126,
+       2.7284495830535893
+      ],
+      "mae_swapped": [
+       2.66844958305359,
+       2.0322669148445116
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.5857558615301404,
+      "dp4_ceiling_p_right": 0.8447156020732505,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 9.667404174804688,
+      "diff_correlation": 0.00026473256190073286,
+      "sign_agreement_large": 1.0,
+      "n_large": 1
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 17,
+   "kind": "diastereomers",
+   "n_carbon_classes": 7,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 7,
+     "identical_measured": false,
+     "measured_max_diff": 1.1000000000000014,
+     "DFT + scaling": {
+      "mae_right": [
+       1.401697667131805,
+       1.2038001823994875
+      ],
+      "mae_swapped": [
+       1.7466573252566313,
+       0.9723225408276058
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.6374212406124059,
+      "dp4_ceiling_p_right": 0.9119244054435212,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 1.501528435997784,
+      "diff_correlation": 0.4389879877411587,
+      "sign_agreement_large": 0.75,
+      "n_large": 4
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.2300631114414766,
+       1.281900841849191
+      ],
+      "mae_swapped": [
+       1.760191835675921,
+       0.7765444346836637
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.550202063207031,
+      "dp4_ceiling_p_right": 0.9119244054435212,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 1.50152587890625,
+      "diff_correlation": 0.43898819973168585,
+      "sign_agreement_large": 0.75,
+      "n_large": 4
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 18,
+   "kind": "diastereomers",
+   "n_carbon_classes": 5,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 5,
+     "identical_measured": false,
+     "measured_max_diff": 1.1000000000000014,
+     "DFT + scaling": {
+      "mae_right": [
+       1.7994649215399008,
+       1.5353625653974845
+      ],
+      "mae_swapped": [
+       1.8553625653974848,
+       1.9194649215399011
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.6255874474718275,
+      "dp4_ceiling_p_right": 0.8157263761219444,
+      "a_correct": true,
+      "b_correct": true,
+      "predicted_max_diff": 2.2002982392323105,
+      "diff_correlation": 0.1817819049012366,
+      "sign_agreement_large": 0.5,
+      "n_large": 2
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.856293182373045,
+       2.2639228820800765
+      ],
+      "mae_swapped": [
+       2.515510711669921,
+       2.9762931823730456
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.7157367376238654,
+      "dp4_ceiling_p_right": 0.8157263761219444,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 2.200298309326172,
+      "diff_correlation": 0.18178354365771748,
+      "sign_agreement_large": 0.5,
+      "n_large": 2
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 19,
+   "kind": "diastereomers",
+   "n_carbon_classes": 12,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 12,
+     "identical_measured": false,
+     "measured_max_diff": 1.1000000000000014,
+     "DFT + scaling": {
+      "mae_right": [
+       3.406117676070114,
+       3.335692765049641
+      ],
+      "mae_swapped": [
+       3.4356927650496414,
+       3.306117676070114
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.5010452947998009,
+      "dp4_ceiling_p_right": 0.9144194409943595,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 0.7518175007392323,
+      "diff_correlation": 0.07267225794793612,
+      "sign_agreement_large": 0.0,
+      "n_large": 2
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.282224241892496,
+       2.5686370531717957
+      ],
+      "mae_swapped": [
+       2.468637053171793,
+       2.432224241892498
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.5671685715993067,
+      "dp4_ceiling_p_right": 0.9144194409943595,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 0.7518177032470703,
+      "diff_correlation": 0.07267160346593306,
+      "sign_agreement_large": 0.0,
+      "n_large": 2
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 20,
+   "kind": "diastereomers",
+   "n_carbon_classes": 15,
+   "solvent_a": "0:Unreported 3:Dimethylsulphoxide-D6 (DMSO-D6, C2D6SO)",
+   "solvent_b": "2:Dimethylsulphoxide-D6 (DMSO-D6, C2D6SO)",
+   "nuclei": {
+    "13C": {
+     "atoms": 15,
+     "identical_measured": false,
+     "measured_max_diff": 1.1399999999999864,
+     "DFT + scaling": {
+      "mae_right": [
+       2.7048944424105184,
+       2.913347337291207
+      ],
+      "mae_swapped": [
+       2.5560140039578756,
+       3.0179911317411325
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.4642636725350074,
+      "dp4_ceiling_p_right": 0.9468055584014047,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 4.84144162042378,
+      "diff_correlation": -0.05690525737270742,
+      "sign_agreement_large": 0.5,
+      "n_large": 6
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.3877066853841127,
+       1.853201700846352
+      ],
+      "mae_swapped": [
+       1.6429854736328122,
+       1.6307022094726555
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.5060867630442247,
+      "dp4_ceiling_p_right": 0.9468055584014047,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 4.8414459228515625,
+      "diff_correlation": -0.05690533031594262,
+      "sign_agreement_large": 0.5,
+      "n_large": 6
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 21,
+   "kind": "diastereomers",
+   "n_carbon_classes": 6,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 6,
+     "identical_measured": false,
+     "measured_max_diff": 2.0,
+     "DFT + scaling": {
+      "mae_right": [
+       1.2021262997429496,
+       1.001388659840572
+      ],
+      "mae_swapped": [
+       0.7013886598405682,
+       1.602126299742957
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.49080812808090635,
+      "dp4_ceiling_p_right": 0.9075935721761889,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 1.5634024847370256,
+      "diff_correlation": 0.3660703221428855,
+      "sign_agreement_large": 0.3333333333333333,
+      "n_large": 3
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.5974320729573552,
+       1.0909499486287413
+      ],
+      "mae_swapped": [
+       1.467751502990722,
+       1.5955819447835264
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.6659422126952952,
+      "dp4_ceiling_p_right": 0.9075935721761889,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 1.5634021759033203,
+      "diff_correlation": 0.36607156280901526,
+      "sign_agreement_large": 0.3333333333333333,
+      "n_large": 3
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 22,
+   "kind": "diastereomers",
+   "n_carbon_classes": 6,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 6,
+     "identical_measured": false,
+     "measured_max_diff": 1.2000000000000028,
+     "DFT + scaling": {
+      "mae_right": [
+       1.0492087871668225,
+       1.111398688497624
+      ],
+      "mae_swapped": [
+       1.141794286343469,
+       1.218222196486651
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.611252615705018,
+      "dp4_ceiling_p_right": 0.9373876648046154,
+      "a_correct": true,
+      "b_correct": true,
+      "predicted_max_diff": 0.43392306140324877,
+      "diff_correlation": 0.8832493022172386,
+      "sign_agreement_large": 1.0,
+      "n_large": 4
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       0.9982540766398138,
+       0.7888986587524419
+      ],
+      "mae_swapped": [
+       1.0222319920857774,
+       0.8043695449829116
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.5323937633339364,
+      "dp4_ceiling_p_right": 0.9373876648046154,
+      "a_correct": true,
+      "b_correct": true,
+      "predicted_max_diff": 0.433929443359375,
+      "diff_correlation": 0.883246563662255,
+      "sign_agreement_large": 1.0,
+      "n_large": 4
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 23,
+   "kind": "diastereomers",
+   "n_carbon_classes": 8,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 8,
+     "identical_measured": false,
+     "measured_max_diff": 1.2000000000000028,
+     "DFT + scaling": {
+      "mae_right": [
+       2.4148725644541345,
+       2.782565587206657
+      ],
+      "mae_swapped": [
+       2.4676255554366717,
+       2.877372564454136
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.498346281790802,
+      "dp4_ceiling_p_right": 0.9822517967577855,
+      "a_correct": true,
+      "b_correct": true,
+      "predicted_max_diff": 5.443673576663311,
+      "diff_correlation": -0.15687949979645016,
+      "sign_agreement_large": 0.6,
+      "n_large": 5
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       2.468225002288815,
+       2.401285028457641
+      ],
+      "mae_swapped": [
+       1.8732790470123302,
+       2.6015124320983882
+      ],
+      "pair_correct": false,
+      "pair_correct_mae": false,
+      "dp4_p_right": 0.22170644507797077,
+      "dp4_ceiling_p_right": 0.9822517967577855,
+      "a_correct": false,
+      "b_correct": true,
+      "predicted_max_diff": 5.443674087524414,
+      "diff_correlation": -0.15687962311843875,
+      "sign_agreement_large": 0.6,
+      "n_large": 5
+     }
+    }
+   }
+  },
+  {
+   "pair_id": 24,
+   "kind": "E/Z",
+   "n_carbon_classes": 10,
+   "solvent_a": "0:Unreported",
+   "solvent_b": "0:Unreported",
+   "nuclei": {
+    "13C": {
+     "atoms": 10,
+     "identical_measured": false,
+     "measured_max_diff": 1.3000000000000114,
+     "DFT + scaling": {
+      "mae_right": [
+       1.0636172529840962,
+       1.395211155056569
+      ],
+      "mae_swapped": [
+       1.2855082990943258,
+       1.4691277714977105
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.7356611572100844,
+      "dp4_ceiling_p_right": 0.9895014410270102,
+      "a_correct": true,
+      "b_correct": true,
+      "predicted_max_diff": 2.9350548079160603,
+      "diff_correlation": 0.7267066215022081,
+      "sign_agreement_large": 1.0,
+      "n_large": 6
+     },
+     "DFT + learned correction": {
+      "mae_right": [
+       1.2230087280273465,
+       1.4518798828125028
+      ],
+      "mae_swapped": [
+       1.7917163085937517,
+       1.1615524291992216
+      ],
+      "pair_correct": true,
+      "pair_correct_mae": true,
+      "dp4_p_right": 0.7613816768894652,
+      "dp4_ceiling_p_right": 0.9895014410270102,
+      "a_correct": true,
+      "b_correct": false,
+      "predicted_max_diff": 2.9350509643554688,
+      "diff_correlation": 0.7267059656212752,
+      "sign_agreement_large": 1.0,
+      "n_large": 6
+     }
+    }
+   }
+  }
+ ],
+ "skipped": [
+  {
+   "pair_id": 1,
+   "reason": "no CREST DFT"
+  },
+  {
+   "pair_id": 2,
+   "reason": "no CREST DFT"
+  },
+  {
+   "pair_id": 4,
+   "reason": "no CREST DFT"
+  },
+  {
+   "pair_id": 7,
+   "reason": "no CREST DFT"
+  },
+  {
+   "pair_id": 8,
+   "reason": "no CREST DFT"
+  }
+ ]
+}

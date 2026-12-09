@@ -6,7 +6,7 @@ a structural statement -- one molecule has more two-to-three-bond C-H
 correlations than the other -- and it assumes every one of them appears.
 Real HMBC does not oblige: some 3J couplings pass near zero through a
 Karplus minimum, some 4J ones show up, and weak peaks are lost in noise.
-If HMBC's 93-96% rested on counts, it would not survive a real spectrum.
+If HMBC's 86% rested on counts, it would not survive a real spectrum.
 
 So each constitutional twin pair is rescored under rules that never look
 at counts:

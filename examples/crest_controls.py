@@ -98,7 +98,8 @@ def main(argv=None) -> int:
         ra, rb = done.get(c["a"], {}), done.get(c["b"], {})
         if not (ra.get("ok") and rb.get("ok")):
             continue
-        row = {"pair_id": c["constructed_from"], "etkdg_gap_C": gaps.get(c["constructed_from"]),
+        row = {"pair_id": c["constructed_from"], "control_a": c["a"], "control_b": c["b"],
+               "etkdg_gap_C": gaps.get(c["constructed_from"]),
                "etkdg_dEmin": abs(etkdg[c["a"]] - etkdg[c["b"]]) * HARTREE
                if c["a"] in etkdg and c["b"] in etkdg else None,
                "crest_dEmin": abs(ra["emin"] - rb["emin"]) * HARTREE,

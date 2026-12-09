@@ -1,42 +1,42 @@
 {
  "0.1": {
-  "pairs": 43,
-  "same_connectivity": 39,
-  "different_skeleton": 4
+  "pairs": 40,
+  "same_connectivity": 38,
+  "different_skeleton": 2
  },
  "0.25": {
-  "pairs": 57,
-  "same_connectivity": 49,
-  "different_skeleton": 8
+  "pairs": 50,
+  "same_connectivity": 44,
+  "different_skeleton": 6
  },
  "0.5": {
-  "pairs": 68,
-  "same_connectivity": 58,
-  "different_skeleton": 10
+  "pairs": 60,
+  "same_connectivity": 53,
+  "different_skeleton": 7
  },
  "1.0": {
-  "pairs": 98,
-  "same_connectivity": 74,
-  "different_skeleton": 24
+  "pairs": 82,
+  "same_connectivity": 65,
+  "different_skeleton": 17
  },
  "1.344": {
-  "pairs": 130,
-  "same_connectivity": 89,
-  "different_skeleton": 41
+  "pairs": 107,
+  "same_connectivity": 79,
+  "different_skeleton": 28
  },
  "2.0": {
-  "pairs": 275,
-  "same_connectivity": 147,
-  "different_skeleton": 128
+  "pairs": 222,
+  "same_connectivity": 131,
+  "different_skeleton": 91
  },
  "2.226": {
-  "pairs": 332,
-  "same_connectivity": 164,
-  "different_skeleton": 168
+  "pairs": 270,
+  "same_connectivity": 150,
+  "different_skeleton": 120
  },
  "3.0": {
-  "pairs": 673,
-  "same_connectivity": 222,
-  "different_skeleton": 451
+  "pairs": 499,
+  "same_connectivity": 204,
+  "different_skeleton": 295
  }
 }

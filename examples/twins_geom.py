@@ -108,8 +108,8 @@ def main(argv=None) -> int:
     # predicted spectrum in every experiment and no choice of experiment
     # can separate them. Counting them measured the predictor's
     # stereo-blindness, not the experiments: on nmrshiftdb2 at 2.226 ppm
-    # HMBC broke 97% of different-skeleton pairs and 10% of same-skeleton
-    # ones, and half the pairs were the latter.
+    # the predicted HMBC separated 1 of 150 same-skeleton pairs, which are
+    # more than half the pairs (data/twin_chemistry_stereo_2p226.json).
 
     skeleton_of = {s.identifier: Chem.MolToInchiKey(Chem.RemoveHs(mols[s.extra["index"]])).split("-")[0]
                    for s in corpus}

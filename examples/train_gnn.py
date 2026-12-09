@@ -117,7 +117,11 @@ def main(argv=None) -> int:
                          "carbon and proton do not peak together")
     ap.add_argument("--ignore-stereo", action="store_true",
                     help="keep stereoisomers in the same split")
+    ap.add_argument("--seed", type=int, default=0,
+                    help="seeds the weight initialisation; the shipped weights predate "
+                         "this option, so they are reproduced by hash, not bit for bit")
     args = ap.parse_args(argv)
+    torch.manual_seed(args.seed)
 
     device = torch.device(args.device if torch.cuda.is_available() else "cpu")
     print(f"device: {device}", flush=True)

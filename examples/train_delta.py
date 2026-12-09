@@ -116,7 +116,11 @@ def main(argv=None) -> int:
                     help="drop DELTA50's molecules, so the published "
                          "benchmark can judge this model too")
     ap.add_argument("--out", type=Path, default=Path("data/ml/delta_gnn.pt"))
+    ap.add_argument("--seed", type=int, default=0,
+                    help="seeds the weight initialisation; the shipped weights predate "
+                         "this option, so they are reproduced by hash, not bit for bit")
     args = ap.parse_args(argv)
+    torch.manual_seed(args.seed)
 
     if not args.pairs.exists():
         alt = args.pairs.with_suffix(".partial.json")

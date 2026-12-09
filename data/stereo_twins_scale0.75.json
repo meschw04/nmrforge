@@ -58,12 +58,12 @@
   "nmrshiftdb2 C": {
    "median": 0.7337340127491316,
    "max": 8.060593714533297,
-   "n": 26
+   "n": 22
   },
   "nmrshiftdb2 H": {
-   "median": 0.1529468451919902,
+   "median": 0.1792402399141219,
    "max": 0.7270089300003999,
-   "n": 26
+   "n": 22
   },
   "GEOM-Drug C": {
    "median": 4.046071211710647,
@@ -81,9 +81,9 @@
    "n": 4
   },
   "nmrshiftdb2 N": {
-   "median": 0.07635025916657412,
+   "median": 0.10626236364143438,
    "max": 3.541962567335986,
-   "n": 4
+   "n": 3
   }
  },
  "noe_cutoff_angstrom": 4.0,
@@ -94,17 +94,17 @@
   "C": {
    "median": 1.108655850892525,
    "max": 8.060593714533297,
-   "n": 30
+   "n": 26
   },
   "H": {
-   "median": 0.21019244365809225,
+   "median": 0.2248155279639532,
    "max": 0.7270089300003999,
-   "n": 30
+   "n": 26
   },
   "N": {
-   "median": 0.8892634741730916,
+   "median": 1.302711254307468,
    "max": 5.949115885667823,
-   "n": 8
+   "n": 7
   }
  },
  "controls": [
@@ -118,7 +118,7 @@
    "gap_H": 0.15936967442465289
   },
   {
-   "pair_id": 5,
+   "pair_id": 3,
    "heavy_atoms": 31,
    "rotatable": 3,
    "conformers_a": 8,
@@ -127,7 +127,7 @@
    "gap_H": 0.14092821683990064
   },
   {
-   "pair_id": 6,
+   "pair_id": 4,
    "heavy_atoms": 42,
    "rotatable": 8,
    "conformers_a": 2,
@@ -136,7 +136,7 @@
    "gap_H": 0.7270089300003999
   },
   {
-   "pair_id": 7,
+   "pair_id": 5,
    "heavy_atoms": 19,
    "rotatable": 0,
    "conformers_a": 2,
@@ -145,160 +145,7 @@
    "gap_H": 0.23938928511641855
   },
   {
-   "pair_id": 9,
-   "heavy_atoms": 16,
-   "rotatable": 2,
-   "conformers_a": 2,
-   "conformers_b": 3,
-   "gap_C": 2.9428829041016478,
-   "gap_H": 0.1465240159593275
-  },
-  {
-   "pair_id": 11,
-   "heavy_atoms": 10,
-   "rotatable": 0,
-   "conformers_a": 1,
-   "conformers_b": 1,
-   "gap_C": 0.04019342571348261,
-   "gap_H": 0.0018774504340424158
-  },
-  {
-   "pair_id": 12,
-   "heavy_atoms": 10,
-   "rotatable": 2,
-   "conformers_a": 2,
-   "conformers_b": 3,
-   "gap_C": 4.811247535176264,
-   "gap_H": 0.35704763500216874
-  },
-  {
-   "pair_id": 15,
-   "heavy_atoms": 17,
-   "rotatable": 5,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 1.8835485371463534,
-   "gap_H": 0.2536787225182078
-  },
-  {
-   "pair_id": 17,
-   "heavy_atoms": 12,
-   "rotatable": 3,
-   "conformers_a": 7,
-   "conformers_b": 6,
-   "gap_C": 0.1420480185560251,
-   "gap_H": 0.06148987013327245
-  },
-  {
-   "pair_id": 18,
-   "heavy_atoms": 8,
-   "rotatable": 0,
-   "conformers_a": 2,
-   "conformers_b": 2,
-   "gap_C": 0.02276977565851368,
-   "gap_H": 0.021706865651707985
-  },
-  {
-   "pair_id": 19,
-   "heavy_atoms": 7,
-   "rotatable": 1,
-   "conformers_a": 3,
-   "conformers_b": 3,
-   "gap_C": 1.2607706790214053,
-   "gap_H": 0.22127408191259024
-  },
-  {
-   "pair_id": 20,
-   "heavy_atoms": 36,
-   "rotatable": 6,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 2.7109264413817726,
-   "gap_H": 0.22835697401531618
-  },
-  {
-   "pair_id": 21,
-   "heavy_atoms": 26,
-   "rotatable": 2,
-   "conformers_a": 4,
-   "conformers_b": 4,
-   "gap_C": 0.081372429918396,
-   "gap_H": 0.03270321442312385
-  },
-  {
-   "pair_id": 22,
-   "heavy_atoms": 7,
-   "rotatable": 2,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 5.234316169312237,
-   "gap_H": 0.316785812902284
-  },
-  {
-   "pair_id": 23,
-   "heavy_atoms": 10,
-   "rotatable": 1,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 1.1176990928250632,
-   "gap_H": 0.12445781856420934
-  },
-  {
-   "pair_id": 24,
-   "heavy_atoms": 18,
-   "rotatable": 4,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 2.702418867785209,
-   "gap_H": 0.32414196910095017
-  },
-  {
-   "pair_id": 25,
-   "heavy_atoms": 14,
-   "rotatable": 3,
-   "conformers_a": 8,
-   "conformers_b": 8,
-   "gap_C": 0.6068418639306437,
-   "gap_H": 0.10666274417551058
-  },
-  {
-   "pair_id": 26,
-   "heavy_atoms": 8,
-   "rotatable": 1,
-   "conformers_a": 5,
-   "conformers_b": 6,
-   "gap_C": 0.2542302712995479,
-   "gap_H": 0.10903858767574803
-  },
-  {
-   "pair_id": 27,
-   "heavy_atoms": 9,
-   "rotatable": 1,
-   "conformers_a": 4,
-   "conformers_b": 4,
-   "gap_C": 0.05957233077589308,
-   "gap_H": 0.01477168062768941
-  },
-  {
-   "pair_id": 28,
-   "heavy_atoms": 21,
-   "rotatable": 1,
-   "conformers_a": 5,
-   "conformers_b": 4,
-   "gap_C": 4.302644633346453,
-   "gap_H": 0.36711888001403814
-  },
-  {
-   "pair_id": 29,
-   "heavy_atoms": 10,
-   "rotatable": 1,
-   "conformers_a": 4,
-   "conformers_b": 4,
-   "gap_C": 0.07782068637028061,
-   "gap_H": 0.11268392878812916
-  },
-  {
-   "pair_id": 31,
+   "pair_id": 6,
    "heavy_atoms": 20,
    "rotatable": 1,
    "conformers_a": 2,
@@ -307,16 +154,133 @@
    "gap_H": 0.3770788104159788
   },
   {
-   "pair_id": 32,
+   "pair_id": 7,
+   "heavy_atoms": 10,
+   "rotatable": 0,
+   "conformers_a": 1,
+   "conformers_b": 1,
+   "gap_C": 0.04019342571348261,
+   "gap_H": 0.0018774504340424158
+  },
+  {
+   "pair_id": 8,
+   "heavy_atoms": 36,
+   "rotatable": 6,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 2.7109264413817726,
+   "gap_H": 0.22835697401531618
+  },
+  {
+   "pair_id": 10,
+   "heavy_atoms": 17,
+   "rotatable": 5,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 1.8835485371463534,
+   "gap_H": 0.2536787225182078
+  },
+  {
+   "pair_id": 12,
+   "heavy_atoms": 8,
+   "rotatable": 0,
+   "conformers_a": 2,
+   "conformers_b": 2,
+   "gap_C": 0.02276977565851368,
+   "gap_H": 0.021706865651707985
+  },
+  {
+   "pair_id": 13,
+   "heavy_atoms": 7,
+   "rotatable": 1,
+   "conformers_a": 3,
+   "conformers_b": 3,
+   "gap_C": 1.2607706790214053,
+   "gap_H": 0.22127408191259024
+  },
+  {
+   "pair_id": 14,
+   "heavy_atoms": 7,
+   "rotatable": 2,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 5.234316169312237,
+   "gap_H": 0.316785812902284
+  },
+  {
+   "pair_id": 15,
+   "heavy_atoms": 10,
+   "rotatable": 1,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 1.1176990928250632,
+   "gap_H": 0.12445781856420934
+  },
+  {
+   "pair_id": 16,
+   "heavy_atoms": 18,
+   "rotatable": 4,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 2.702418867785209,
+   "gap_H": 0.32414196910095017
+  },
+  {
+   "pair_id": 17,
+   "heavy_atoms": 8,
+   "rotatable": 1,
+   "conformers_a": 5,
+   "conformers_b": 6,
+   "gap_C": 0.2542302712995479,
+   "gap_H": 0.10903858767574803
+  },
+  {
+   "pair_id": 18,
+   "heavy_atoms": 9,
+   "rotatable": 1,
+   "conformers_a": 4,
+   "conformers_b": 4,
+   "gap_C": 0.05957233077589308,
+   "gap_H": 0.01477168062768941
+  },
+  {
+   "pair_id": 19,
+   "heavy_atoms": 14,
+   "rotatable": 3,
+   "conformers_a": 8,
+   "conformers_b": 8,
+   "gap_C": 0.6068418639306437,
+   "gap_H": 0.10666274417551058
+  },
+  {
+   "pair_id": 20,
+   "heavy_atoms": 21,
+   "rotatable": 1,
+   "conformers_a": 5,
+   "conformers_b": 4,
+   "gap_C": 4.302644633346453,
+   "gap_H": 0.36711888001403814
+  },
+  {
+   "pair_id": 21,
+   "heavy_atoms": 10,
+   "rotatable": 1,
+   "conformers_a": 4,
+   "conformers_b": 4,
+   "gap_C": 0.07782068637028061,
+   "gap_H": 0.11268392878812916
+  },
+  {
+   "pair_id": 22,
    "heavy_atoms": 9,
    "rotatable": 1,
    "conformers_a": 6,
    "conformers_b": 6,
    "gap_C": 0.15130571153483174,
-   "gap_H": 0.19911080540359427
+   "gap_H": 0.19911080540359094
   },
   {
-   "pair_id": 33,
+   "pair_id": 23,
    "heavy_atoms": 11,
    "rotatable": 0,
    "conformers_a": 4,
@@ -328,15 +292,15 @@
  "by_map": {
   "DFT + scaling": {
    "all": {
-    "pairs": 74,
-    "13C": 87.84,
-    "1H": 97.3,
-    "15N": 35.14,
-    "hsqc": 97.3,
-    "cosy": 93.24,
-    "hmbc": 97.3,
-    "noesy": 98.65,
-    "any": 98.65
+    "pairs": 66,
+    "13C": 87.88,
+    "1H": 96.97,
+    "15N": 36.36,
+    "hsqc": 96.97,
+    "cosy": 93.94,
+    "hmbc": 96.97,
+    "noesy": 98.48,
+    "any": 98.48
    },
    "nmrshiftdb2 E/Z": {
     "pairs": 3,
@@ -350,13 +314,13 @@
     "any": 66.67
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 28,
-    "13C": 78.57,
-    "1H": 96.43,
-    "15N": 10.71,
-    "hsqc": 96.43,
-    "cosy": 92.86,
-    "hmbc": 96.43,
+    "pairs": 20,
+    "13C": 75.0,
+    "1H": 95.0,
+    "15N": 5.0,
+    "hsqc": 95.0,
+    "cosy": 95.0,
+    "hmbc": 95.0,
     "noesy": 100.0,
     "any": 100.0
    },
@@ -383,15 +347,15 @@
     "any": 100.0
    },
    "nmrshiftdb2 enantiomers, CONTROL": {
-    "pairs": 26,
-    "13C": 26.92,
-    "1H": 53.85,
-    "15N": 3.85,
-    "hsqc": 53.85,
-    "cosy": 53.85,
-    "hmbc": 53.85,
-    "noesy": 65.38,
-    "any": 65.38
+    "pairs": 22,
+    "13C": 27.27,
+    "1H": 54.55,
+    "15N": 4.55,
+    "hsqc": 54.55,
+    "cosy": 54.55,
+    "hmbc": 54.55,
+    "noesy": 68.18,
+    "any": 68.18
    },
    "GEOM-Drug enantiomers, CONTROL": {
     "pairs": 4,
@@ -407,15 +371,15 @@
   },
   "DFT + scaling, noise-floored": {
    "all": {
-    "pairs": 74,
-    "13C": 44.59,
-    "1H": 40.54,
-    "15N": 18.92,
-    "hsqc": 58.11,
-    "cosy": 40.54,
-    "hmbc": 63.51,
-    "noesy": 83.78,
-    "any": 87.84
+    "pairs": 66,
+    "13C": 34.85,
+    "1H": 31.82,
+    "15N": 19.7,
+    "hsqc": 54.55,
+    "cosy": 33.33,
+    "hmbc": 56.06,
+    "noesy": 84.85,
+    "any": 89.39
    },
    "nmrshiftdb2 E/Z": {
     "pairs": 3,
@@ -429,48 +393,48 @@
     "any": 66.67
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 28,
-    "13C": 28.57,
-    "1H": 21.43,
-    "15N": 7.14,
-    "hsqc": 25.0,
-    "cosy": 21.43,
-    "hmbc": 32.14,
+    "pairs": 20,
+    "13C": 5.0,
+    "1H": 0.0,
+    "15N": 5.0,
+    "hsqc": 5.0,
+    "cosy": 5.0,
+    "hmbc": 15.0,
     "noesy": 75.0,
-    "any": 78.57
+    "any": 80.0
    },
    "GEOM-Drug E/Z": {
     "pairs": 21,
-    "13C": 47.62,
+    "13C": 38.1,
     "1H": 61.9,
     "15N": 28.57,
     "hsqc": 90.48,
-    "cosy": 66.67,
-    "hmbc": 90.48,
+    "cosy": 57.14,
+    "hmbc": 85.71,
     "noesy": 80.95,
     "any": 90.48
    },
    "GEOM-Drug diastereomers": {
     "pairs": 22,
-    "13C": 63.64,
-    "1H": 45.45,
+    "13C": 59.09,
+    "1H": 31.82,
     "15N": 27.27,
-    "hsqc": 72.73,
-    "cosy": 45.45,
-    "hmbc": 81.82,
+    "hsqc": 68.18,
+    "cosy": 40.91,
+    "hmbc": 68.18,
     "noesy": 100.0,
     "any": 100.0
    },
    "nmrshiftdb2 enantiomers, CONTROL": {
-    "pairs": 26,
+    "pairs": 22,
     "13C": 0.0,
     "1H": 0.0,
     "15N": 0.0,
     "hsqc": 0.0,
     "cosy": 0.0,
-    "hmbc": 3.85,
-    "noesy": 34.62,
-    "any": 34.62
+    "hmbc": 0.0,
+    "noesy": 40.91,
+    "any": 40.91
    },
    "GEOM-Drug enantiomers, CONTROL": {
     "pairs": 4,
@@ -486,39 +450,39 @@
   },
   "DFT + scaling, own control": {
    "all": {
-    "pairs": 23,
-    "13C": 65.22,
-    "1H": 60.87,
-    "15N": 8.7,
-    "hsqc": 65.22,
-    "cosy": 60.87,
-    "hmbc": 69.57,
-    "noesy": 82.61,
-    "any": 82.61
+    "pairs": 19,
+    "13C": 57.89,
+    "1H": 52.63,
+    "15N": 5.26,
+    "hsqc": 57.89,
+    "cosy": 57.89,
+    "hmbc": 63.16,
+    "noesy": 78.95,
+    "any": 78.95
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 23,
-    "13C": 65.22,
-    "1H": 60.87,
-    "15N": 8.7,
-    "hsqc": 65.22,
-    "cosy": 60.87,
-    "hmbc": 69.57,
-    "noesy": 82.61,
-    "any": 82.61
+    "pairs": 19,
+    "13C": 57.89,
+    "1H": 52.63,
+    "15N": 5.26,
+    "hsqc": 57.89,
+    "cosy": 57.89,
+    "hmbc": 63.16,
+    "noesy": 78.95,
+    "any": 78.95
    }
   },
   "DFT + learned correction": {
    "all": {
-    "pairs": 74,
-    "13C": 97.3,
-    "1H": 98.65,
-    "15N": 35.14,
-    "hsqc": 98.65,
-    "cosy": 94.59,
-    "hmbc": 98.65,
-    "noesy": 98.65,
-    "any": 98.65
+    "pairs": 66,
+    "13C": 96.97,
+    "1H": 98.48,
+    "15N": 36.36,
+    "hsqc": 98.48,
+    "cosy": 95.45,
+    "hmbc": 98.48,
+    "noesy": 98.48,
+    "any": 98.48
    },
    "nmrshiftdb2 E/Z": {
     "pairs": 3,
@@ -532,12 +496,12 @@
     "any": 66.67
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 28,
-    "13C": 96.43,
+    "pairs": 20,
+    "13C": 95.0,
     "1H": 100.0,
-    "15N": 10.71,
+    "15N": 5.0,
     "hsqc": 100.0,
-    "cosy": 96.43,
+    "cosy": 100.0,
     "hmbc": 100.0,
     "noesy": 100.0,
     "any": 100.0
@@ -565,15 +529,15 @@
     "any": 100.0
    },
    "nmrshiftdb2 enantiomers, CONTROL": {
-    "pairs": 26,
-    "13C": 42.31,
-    "1H": 61.54,
-    "15N": 3.85,
-    "hsqc": 61.54,
-    "cosy": 57.69,
-    "hmbc": 61.54,
-    "noesy": 69.23,
-    "any": 69.23
+    "pairs": 22,
+    "13C": 40.91,
+    "1H": 59.09,
+    "15N": 4.55,
+    "hsqc": 59.09,
+    "cosy": 68.18,
+    "hmbc": 59.09,
+    "noesy": 68.18,
+    "any": 77.27
    },
    "GEOM-Drug enantiomers, CONTROL": {
     "pairs": 4,
@@ -589,15 +553,15 @@
   },
   "DFT + learned correction, noise-floored": {
    "all": {
-    "pairs": 74,
-    "13C": 40.54,
-    "1H": 41.89,
-    "15N": 18.92,
-    "hsqc": 56.76,
-    "cosy": 40.54,
-    "hmbc": 63.51,
-    "noesy": 83.78,
-    "any": 87.84
+    "pairs": 66,
+    "13C": 33.33,
+    "1H": 33.33,
+    "15N": 19.7,
+    "hsqc": 53.03,
+    "cosy": 31.82,
+    "hmbc": 56.06,
+    "noesy": 84.85,
+    "any": 89.39
    },
    "nmrshiftdb2 E/Z": {
     "pairs": 3,
@@ -611,15 +575,15 @@
     "any": 66.67
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 28,
-    "13C": 32.14,
-    "1H": 25.0,
-    "15N": 7.14,
-    "hsqc": 32.14,
-    "cosy": 21.43,
-    "hmbc": 32.14,
+    "pairs": 20,
+    "13C": 10.0,
+    "1H": 0.0,
+    "15N": 5.0,
+    "hsqc": 10.0,
+    "cosy": 5.0,
+    "hmbc": 15.0,
     "noesy": 75.0,
-    "any": 78.57
+    "any": 80.0
    },
    "GEOM-Drug E/Z": {
     "pairs": 21,
@@ -627,32 +591,32 @@
     "1H": 61.9,
     "15N": 28.57,
     "hsqc": 85.71,
-    "cosy": 61.9,
-    "hmbc": 90.48,
+    "cosy": 52.38,
+    "hmbc": 85.71,
     "noesy": 80.95,
     "any": 90.48
    },
    "GEOM-Drug diastereomers": {
     "pairs": 22,
-    "13C": 54.55,
-    "1H": 45.45,
+    "13C": 50.0,
+    "1H": 36.36,
     "15N": 27.27,
     "hsqc": 63.64,
-    "cosy": 50.0,
-    "hmbc": 81.82,
+    "cosy": 40.91,
+    "hmbc": 68.18,
     "noesy": 100.0,
     "any": 100.0
    },
    "nmrshiftdb2 enantiomers, CONTROL": {
-    "pairs": 26,
+    "pairs": 22,
     "13C": 0.0,
     "1H": 0.0,
     "15N": 0.0,
     "hsqc": 0.0,
     "cosy": 0.0,
-    "hmbc": 3.85,
-    "noesy": 34.62,
-    "any": 34.62
+    "hmbc": 0.0,
+    "noesy": 40.91,
+    "any": 40.91
    },
    "GEOM-Drug enantiomers, CONTROL": {
     "pairs": 4,
@@ -668,26 +632,26 @@
   },
   "DFT + learned correction, own control": {
    "all": {
-    "pairs": 23,
-    "13C": 82.61,
-    "1H": 52.17,
-    "15N": 8.7,
-    "hsqc": 86.96,
-    "cosy": 60.87,
-    "hmbc": 91.3,
-    "noesy": 82.61,
-    "any": 95.65
+    "pairs": 19,
+    "13C": 78.95,
+    "1H": 36.84,
+    "15N": 5.26,
+    "hsqc": 84.21,
+    "cosy": 57.89,
+    "hmbc": 89.47,
+    "noesy": 78.95,
+    "any": 94.74
    },
    "nmrshiftdb2 diastereomers": {
-    "pairs": 23,
-    "13C": 82.61,
-    "1H": 52.17,
-    "15N": 8.7,
-    "hsqc": 86.96,
-    "cosy": 60.87,
-    "hmbc": 91.3,
-    "noesy": 82.61,
-    "any": 95.65
+    "pairs": 19,
+    "13C": 78.95,
+    "1H": 36.84,
+    "15N": 5.26,
+    "hsqc": 84.21,
+    "cosy": 57.89,
+    "hmbc": 89.47,
+    "noesy": 78.95,
+    "any": 94.74
    }
   }
  }

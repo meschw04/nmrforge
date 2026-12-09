@@ -58,7 +58,25 @@ def main(argv=None) -> int:
     gaps, dE = np.array(gaps), np.array(dE)
     rho = spearmanr(dE, gaps)
 
-    cc = json.loads(Path("data/crest_controls.json").read_text())["controls"]
+    # crest_controls.json was written before charged molecules were left out
+    # of the stereo analysis, so apply the same scope here as stereo_twins.py
+    # analyse does: a control built from a molecule with any formally charged
+    # atom (zwitterions, nitro groups) is not counted.
+    from rdkit import Chem
+
+    def charged(smi: str) -> bool:
+        mol = Chem.MolFromSmiles(smi)
+        if mol is None:
+            raise ValueError(f"unparsable SMILES {smi!r}")
+        return any(at.GetFormalCharge() for at in mol.GetAtoms())
+
+    # rows are matched on the control's structure, since pair numbers change
+    # whenever the pair list is rebuilt; controls no longer in the list are
+    # out of scope
+    in_scope = {(c["a"], c["b"]) for c in controls.values()}
+    cc = [r for r in json.loads(Path("data/crest_controls.json").read_text())["controls"]
+          if (r["control_a"], r["control_b"]) in in_scope
+          and not (charged(r["control_a"]) or charged(r["control_b"]))]
     failing = [r for r in cc if (r["etkdg_dEmin"] or 0) >= AGREE]
     fixed = [r for r in failing if r["crest_dEmin"] < 0.02]
 

@@ -16,7 +16,7 @@ Put these files in this directory:
 
 **Cite:** Cohen et al., Molecules 28, 2449 (2023), doi:10.3390/molecules28062449
 
-Any filename is fine; the loader reads whatever archive or CSV is in the directory.
+Unzip it here, keeping the archive: the loader reads the extracted `dataset/` directory, and the SHA-256 of `DELTA50-dataset-v1.0.0.zip` (Zenodo md5 6acb0d5b...) is frozen in data/frozen/inputs.json.
 
 ---
 

@@ -30,9 +30,9 @@
    "pairs_scored": 20,
    "pairs_total": 20,
    "different_skeleton_pct": 100.0,
-   "1H": 65.0,
+   "1H": 55.0,
    "hsqc": 65.0,
-   "cosy": 60.0,
+   "cosy": 35.0,
    "hmbc": 95.0
   },
   "11-14": {
@@ -41,10 +41,10 @@
    "pairs_scored": 164,
    "pairs_total": 164,
    "different_skeleton_pct": 100.0,
-   "1H": 59.15,
+   "1H": 46.34,
    "hsqc": 58.54,
-   "cosy": 71.34,
-   "hmbc": 93.29
+   "cosy": 49.39,
+   "hmbc": 84.76
   },
   "15-20": {
    "molecules": 140368,
@@ -52,10 +52,10 @@
    "pairs_scored": 237,
    "pairs_total": 237,
    "different_skeleton_pct": 100.0,
-   "1H": 57.81,
-   "hsqc": 58.65,
-   "cosy": 65.82,
-   "hmbc": 96.2
+   "1H": 42.62,
+   "hsqc": 57.38,
+   "cosy": 44.3,
+   "hmbc": 86.92
   },
   "21-30": {
    "molecules": 35093,
@@ -63,10 +63,10 @@
    "pairs_scored": 71,
    "pairs_total": 71,
    "different_skeleton_pct": 100.0,
-   "1H": 49.3,
+   "1H": 35.21,
    "hsqc": 52.11,
-   "cosy": 60.56,
-   "hmbc": 84.51
+   "cosy": 28.17,
+   "hmbc": 80.28
   },
   "31+": {
    "molecules": 576,
@@ -83,38 +83,38 @@
  "by_chemistry": {
   "carbonyl": {
    "pairs": 383,
-   "1H": 55.09,
-   "hsqc": 54.57,
-   "cosy": 64.49,
-   "hmbc": 93.73
+   "1H": 40.99,
+   "hsqc": 53.79,
+   "cosy": 40.99,
+   "hmbc": 83.81
   },
   "aromatic-rich": {
    "pairs": 369,
-   "1H": 62.06,
-   "hsqc": 61.79,
-   "cosy": 67.21,
-   "hmbc": 94.85
+   "1H": 46.34,
+   "hsqc": 61.52,
+   "cosy": 43.63,
+   "hmbc": 85.09
   },
   "polycyclic": {
    "pairs": 338,
-   "1H": 54.14,
+   "1H": 42.31,
    "hsqc": 56.8,
-   "cosy": 63.31,
-   "hmbc": 92.9
+   "cosy": 42.31,
+   "hmbc": 85.5
   },
   "amide / peptide-like": {
    "pairs": 316,
-   "1H": 58.54,
-   "hsqc": 56.33,
-   "cosy": 64.24,
-   "hmbc": 95.25
+   "1H": 41.77,
+   "hsqc": 55.38,
+   "cosy": 41.77,
+   "hmbc": 83.23
   },
   "heteroatom-rich": {
    "pairs": 64,
-   "1H": 73.44,
+   "1H": 57.81,
    "hsqc": 68.75,
-   "cosy": 79.69,
-   "hmbc": 95.31
+   "cosy": 54.69,
+   "hmbc": 84.38
   }
  }
 }

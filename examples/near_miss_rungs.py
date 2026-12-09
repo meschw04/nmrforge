@@ -15,7 +15,6 @@ import json
 import sys
 from pathlib import Path
 
-import nmrforge as nf
 from nmrforge.twins.dimensions import axes_for, cross_peaks, peaks_separable
 
 EXTRA = ("1h_int", "13c_dept", "h2bc", "hmbc_lr", "inadequate")
@@ -27,17 +26,24 @@ def main(argv=None) -> int:
     ap.add_argument("--out", type=Path, default=Path("data/near_miss_rungs.json"))
     args = ap.parse_args(argv)
     sys.path.insert(0, str(Path(__file__).parent))
+    import torch
     from peak_count_robustness import unexplained
+    from rdkit import Chem
+    from twin_ladder import predict_shifts
 
     survivors = json.loads((args.results / "near_misses.json").read_text())["survivors"]
     axes = axes_for()
+    # the same molecules and predictor as near_misses.py, so verdicts agree with the survey
+    mols = [Chem.AddHs(Chem.MolFromSmiles(s)) for r in survivors for s in (r["a"], r["b"])]
+    device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    shifts = predict_shifts(mols, device)
     rows = []
-    for r in survivors:
-        a, b = nf.parameters(r["a"], level="graph"), nf.parameters(r["b"], level="graph")
+    for k, r in enumerate(survivors):
+        ma, mb, sa, sb = mols[2 * k], mols[2 * k + 1], shifts[2 * k], shifts[2 * k + 1]
         v = {}
         for e in EXTRA:
-            pa = cross_peaks(a.molecule.rdkit_mol, a.shifts, e)
-            pb = cross_peaks(b.molecule.rdkit_mol, b.shifts, e)
+            pa = cross_peaks(ma, sa, e)
+            pb = cross_peaks(mb, sb, e)
             v[e] = {"counted": bool(peaks_separable(pa, pb, axes[e])[0]),
                     "count_free": bool(unexplained(pa, pb, axes[e]) or unexplained(pb, pa, axes[e]))}
         rows.append({"a": r["a"], "b": r["b"], "tanimoto": r["tanimoto"], "formula": r["formula"],

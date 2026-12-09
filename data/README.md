@@ -34,6 +34,9 @@ to get the files and under what licence (see `docs/datasets.md`).
 | `crest_controls.json` | `crest_controls.py` | whether CREST finds conformers the ETKDG search missed |
 | `stereo_twins*.json`, `stereo_twins_log.txt` | `stereo_twins.py analyse` | separation of stereoisomer twins, at several tolerance scales |
 | `stereo_noise_stats.json` | `stereo_noise_stats.py` | where the stereo-aware DFT noise comes from |
+| `stereo_measured_test.json` | `stereo_measured_test.py` | whether stereo-aware DFT picks the right diastereomer for a measured ¹³C spectrum |
+| `heldout_errors.json` | `heldout_errors.py` | per-atom error of each forward map on held-out nmrshiftdb2 molecules |
+| `identification_test.json` | `identification_test.py` | how often a simulated measurement picks the right molecule of a twin pair |
 
 ## Forward Maps and Validation
 

@@ -1,0 +1,86 @@
+{
+ "pairs": 497,
+ "draws_per_molecule": 20,
+ "levels": {
+  "DELTA50 error": {
+   "mae_ppm": {
+    "13C": 1.344,
+    "1H": 0.134
+   },
+   "trials": 19880,
+   "identified_pct": {
+    "1H": {
+     "counted": 63.11,
+     "count_free": 59.84
+    },
+    "hsqc": {
+     "counted": 66.47,
+     "count_free": 65.4
+    },
+    "cosy": {
+     "counted": 67.86,
+     "count_free": 60.33
+    },
+    "hmbc": {
+     "counted": 82.28,
+     "count_free": 74.52
+    }
+   },
+   "truth_beyond_tolerance_pct": {
+    "1H": 96.56,
+    "hsqc": 99.91,
+    "cosy": 93.41,
+    "hmbc": 99.99
+   }
+  },
+  "held-out nmrshiftdb2 error": {
+   "mae_ppm": {
+    "13C": 1.905,
+    "1H": 0.2036
+   },
+   "trials": 19880,
+   "identified_pct": {
+    "1H": {
+     "counted": 58.46,
+     "count_free": 56.54
+    },
+    "hsqc": {
+     "counted": 60.19,
+     "count_free": 59.34
+    },
+    "cosy": {
+     "counted": 65.88,
+     "count_free": 57.13
+    },
+    "hmbc": {
+     "counted": 77.12,
+     "count_free": 67.3
+    }
+   },
+   "truth_beyond_tolerance_pct": {
+    "1H": 99.52,
+    "hsqc": 100.0,
+    "cosy": 97.75,
+    "hmbc": 100.0
+   }
+  }
+ },
+ "separated_pct": {
+  "1H": {
+   "counted": 43.46,
+   "count_free": 30.78
+  },
+  "hsqc": {
+   "counted": 57.34,
+   "count_free": 56.54
+  },
+  "cosy": {
+   "counted": 43.06,
+   "count_free": 32.19
+  },
+  "hmbc": {
+   "counted": 85.71,
+   "count_free": 80.28
+  }
+ }
+}

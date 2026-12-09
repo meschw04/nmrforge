@@ -8,7 +8,8 @@ the same forward-map error -- by factors from 0.5 to 2 and repeats the
 constitutional-twin sweep. A conclusion that survives the whole range
 does not depend on having guessed the error right.
 
-Two corpora, as in the report: GEOM-Drug with predicted 13C, and
+Each experiment is scored under the counting rule and the count-free
+rule of peak_count_robustness.py. Two corpora, as in the report: GEOM-Drug with predicted 13C, and
 nmrshiftdb2 with measured 13C for finding twins. Predictions are made
 once and shared across every scale.
 """
@@ -39,8 +40,11 @@ def score(pairs, mols, shifts, index, k, cap, rng):
     """Separating power of each experiment at tolerance scale k."""
     th, tc = k * TOLERANCE["1H"], k * TOLERANCE["13C"]
     axes = {"1H": (th,), "hsqc": (th, tc), "cosy": (th, th), "hmbc": (th, tc)}
-    sample = pairs if len(pairs) <= cap else rng.sample(pairs, cap)
+    from peak_count_robustness import unexplained
+
+    sample = pairs if not cap or len(pairs) <= cap else rng.sample(pairs, cap)
     hits = {e: 0 for e in EXPERIMENTS}
+    free = {e: 0 for e in EXPERIMENTS}
     n = 0
     for p in sample:
         ia, ib = index.get(p.a.identifier), index.get(p.b.identifier)
@@ -48,21 +52,29 @@ def score(pairs, mols, shifts, index, k, cap, rng):
             continue
         n += 1
         for e in EXPERIMENTS:
-            hits[e] += peaks_separable(cross_peaks(mols[ia], shifts[ia], e),
-                                       cross_peaks(mols[ib], shifts[ib], e), axes[e])[0]
-    return n, {e: 100 * hits[e] / n if n else float("nan") for e in EXPERIMENTS}
+            pa = cross_peaks(mols[ia], shifts[ia], e)
+            pb = cross_peaks(mols[ib], shifts[ib], e)
+            hits[e] += peaks_separable(pa, pb, axes[e])[0]
+            # the count-free rule: some peak of one has no peak of the other within tolerance
+            free[e] += unexplained(pa, pb, axes[e]) or unexplained(pb, pa, axes[e])
+    pct = (lambda h: 100 * h / n) if n else (lambda h: float("nan"))
+    return n, {**{e: pct(hits[e]) for e in EXPERIMENTS},
+               **{f"{e} count-free": pct(free[e]) for e in EXPERIMENTS}}
 
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--scales", type=float, nargs="+", default=[0.5, 0.75, 1.0, 1.5, 2.0])
-    ap.add_argument("--cap", type=int, default=3000, help="pairs scored per scale")
+    ap.add_argument("--cap", type=int, default=0,
+                    help="pairs scored per scale; 0 scores every pair. A cap samples "
+                         "pairs, and the sample then depends on how near-tied float "
+                         "distances sort, which differs between GPU and CPU")
     ap.add_argument("--device", default="cuda:0")
     ap.add_argument("--out", type=Path, default=Path("data/tolerance_sensitivity.json"))
     args = ap.parse_args(argv)
 
     sys.path.insert(0, str(Path(__file__).parent))
-    from find_twins import build_corpus
+    from find_twins import build_corpus, with_measured
     from twin_ladder import predict_shifts
     from twins_qm9 import collapse
 
@@ -100,7 +112,8 @@ def main(argv=None) -> int:
         n, power = score(pairs, mols, shifts, index, k, args.cap, rng)
         rows[str(k)] = {"twin_pairs": len(pairs), "scored": n, **power}
         print(f"  scale {k:4.2f}: {len(pairs):6d} constitutional pairs, scored {n:5d}  "
-              + "  ".join(f"{e} {power[e]:5.1f}%" for e in EXPERIMENTS), flush=True)
+              + "  ".join(f"{e} {power[e]:5.1f}%" for e in EXPERIMENTS)
+              + f"  (hmbc count-free {power['hmbc count-free']:5.1f}%)", flush=True)
     report["corpora"]["GEOM-Drug"] = rows
 
     # ---- nmrshiftdb2: measured 13C finds the twins, predictions separate them
@@ -116,7 +129,8 @@ def main(argv=None) -> int:
     needed = sorted({s for ps in all_pairs.values() for p in ps
                      for s in (p.a.identifier, p.b.identifier)})
     nm = [parse_smiles(by_id[i].smiles) for i in needed]
-    nshifts = predict_shifts(nm, device)
+    # carbons from measurement, protons from the network (find_twins.with_measured)
+    nshifts = [with_measured(s, by_id[i]) for s, i in zip(predict_shifts(nm, device), needed, strict=True)]
     nindex = {ident: j for j, ident in enumerate(needed)}
     rows = {}
     for k in args.scales:

@@ -1,0 +1,79 @@
+{
+ "graph network, its test split": {
+  "molecules": 4349,
+  "13C": {
+   "mae_ppm": 1.905,
+   "atoms": 36265
+  },
+  "1H": {
+   "mae_ppm": 0.2036,
+   "atoms": 20362
+  }
+ },
+ "DFT test split": {
+  "molecules": 176,
+  "graph network": {
+   "13C": {
+    "mae_ppm": 1.6552,
+    "atoms": 1844
+   },
+   "1H": {
+    "mae_ppm": 0.1291,
+    "atoms": 664
+   }
+  },
+  "DFT + scaling": {
+   "13C": {
+    "mae_ppm": 2.633,
+    "atoms": 1844
+   },
+   "1H": {
+    "mae_ppm": 0.2176,
+    "atoms": 664
+   }
+  },
+  "DFT + learned correction": {
+   "13C": {
+    "mae_ppm": 1.8697,
+    "atoms": 1844
+   },
+   "1H": {
+    "mae_ppm": 0.2027,
+    "atoms": 664
+   }
+  }
+ },
+ "DFT test split, also held out from the graph network": {
+  "molecules": 21,
+  "graph network": {
+   "13C": {
+    "mae_ppm": 1.6288,
+    "atoms": 256
+   },
+   "1H": {
+    "mae_ppm": 0.114,
+    "atoms": 89
+   }
+  },
+  "DFT + scaling": {
+   "13C": {
+    "mae_ppm": 2.7232,
+    "atoms": 256
+   },
+   "1H": {
+    "mae_ppm": 0.1733,
+    "atoms": 89
+   }
+  },
+  "DFT + learned correction": {
+   "13C": {
+    "mae_ppm": 1.8836,
+    "atoms": 256
+   },
+   "1H": {
+    "mae_ppm": 0.1483,
+    "atoms": 89
+   }
+  }
+ }
+}

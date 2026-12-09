@@ -32,9 +32,12 @@ Phases, run in order and each resumable:
 from __future__ import annotations
 
 import argparse
+import getpass
 import json
+import os
 import random
 import sys
+import tempfile
 import time
 import zlib
 from collections import Counter, defaultdict
@@ -231,8 +234,8 @@ def crest_ensembles(todo, args):
     ETKDG plus GFN2 re-optimisation missed the global minimum often enough
     that two mirror images -- identical in reality -- came out up to 8 ppm
     apart in 13C; the gap tracked the difference in their minima
-    (Spearman 0.87), and CREST brought the minima of 6 of 8 failing
-    controls into agreement (examples/crest_controls.py).
+    (Spearman 0.88), and CREST brought the minima of 5 of 7 failing
+    controls into agreement (uncharged scope) (examples/crest_controls.py).
     """
     from concurrent.futures import ProcessPoolExecutor, as_completed
 
@@ -482,7 +485,10 @@ def phase_analyse(args) -> int:
     records = {smi: rows for smi, rows in ensembles.items() if finished.get(smi)}
     chosen = json.loads(PAIRS.read_text())["chosen"]
     if not getattr(args, "include_charged", False):
-        # same scope as the twin corpora, which keep neutral molecules only
+        # Any formally charged atom excludes a pair, zwitterions and nitro
+        # groups included. This is stricter than the twin corpora, which
+        # exclude only molecules with a net charge; DFT on formal charges in
+        # implicit solvent is the less reliable case either way.
         def charged(smi):
             return any(at.GetFormalCharge() for at in Chem.MolFromSmiles(smi).GetAtoms())
         dropped = [r["pair_id"] for r in chosen if charged(r["a"]) or charged(r["b"])]
@@ -740,7 +746,9 @@ def main(argv=None) -> int:
                     help="CREST: keep conformers until they hold this Boltzmann weight")
     ap.add_argument("--crest-threads", type=int, default=4)
     ap.add_argument("--crest-timeout", type=float, default=6 * 3600)
-    ap.add_argument("--crest-scratch", default="/scratch/meschw04/nmrforge_crest_stereo")
+    ap.add_argument("--crest-scratch",
+                    default=str(Path(os.environ.get("NMRFORGE_SCRATCH", tempfile.gettempdir()))
+                                / f"nmrforge_crest_stereo_{getpass.getuser()}"))
     ap.add_argument("--workers", type=int, default=None, help="concurrent ORCA jobs")
     ap.add_argument("--result-dir", type=Path, default=None,
                     help="write the analysis here instead of data/")

@@ -56,6 +56,7 @@ def summarise(rows):
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--device", default="cuda:0")
+    ap.add_argument("--results", type=Path, default=Path("data"), help="directory holding near_misses.json")
     ap.add_argument("--out", type=Path, default=Path("data/intensity_rungs.json"))
     args = ap.parse_args(argv)
 
@@ -138,7 +139,7 @@ def main(argv=None) -> int:
         "constitutional": summarise(rows),
         "by_size": {k: summarise(v) for k, v in by_size.items()},
     }
-    nm = json.loads(Path("data/near_misses.json").read_text())["survivors"]
+    nm = json.loads((args.results / "near_misses.json").read_text())["survivors"]
     near = {(r["a"], r["b"]) for r in nm}
     caught = {e: sum(1 for r in rows if (r["a"], r["b"]) in near and r["v"][e]["counted"])
               for e in ("1h_int", "13c_dept")}

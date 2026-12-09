@@ -182,3 +182,133 @@ def test_intensity_rungs():
     assert peaks_separable([(20.0, 2.0)], [(20.3, 1.0)], ax["13c_dept"])[0]
     assert not peaks_separable([(20.0, 2.0)], [(20.3, 2.0)], ax["13c_dept"])[0]
     assert not peaks_separable([(20.0,)], [(20.3,)], ax["13C"])[0]
+
+
+def test_peaks_separable_uses_bottleneck_matching():
+    """Eq. (1) minimises the worst-matched peak, not the summed distance.
+
+    In the matrix below the min-sum matching (diagonal, total 1.5) leaves a
+    peak 1.5 tolerances away, while pairing crosswise keeps every peak
+    within 0.9: not separable.
+    """
+    import numpy as np
+
+    from nmrforge.twins.dimensions import _bottleneck, axes_for, peaks_separable
+
+    assert _bottleneck(np.array([[0.0, 0.9], [0.9, 1.5]])) == 0.9
+    # Both matchings sum to 2, but only the straight one keeps the worst
+    # peak at 1, and d == 1 is not separated
+    assert peaks_separable([(0.0,), (1.0,)], [(1.0,), (2.0,)], (1.0,)) == (False, 1.0)
+    # The count axis (tolerance 1/2) decides the pairing: matching by count
+    # costs 1/1.344, matching by shift alone would cost a count difference of 2
+    sep, d = peaks_separable([(20.0, 2.0), (21.0, 3.0)], [(21.0, 2.0), (20.0, 3.0)],
+                             axes_for()["13c_dept"])
+    assert not sep and abs(d - 1 / 1.344) < 1e-12
+    assert peaks_separable([], [], (1.0,)) == (False, 0.0)
+    assert peaks_separable([(0.0,)], [], (1.0,)) == (True, float("inf"))
+
+
+def test_bottleneck_matches_brute_force_with_ties():
+    """Exhaustive check on small lists, rounded so that ties are common."""
+    import itertools
+
+    import numpy as np
+
+    from nmrforge.twins.dimensions import peaks_separable
+
+    rng = np.random.default_rng(1)
+    for _ in range(400):
+        n = int(rng.integers(1, 7))
+        x = np.round(rng.normal(size=(n, 2)), 1)
+        y = np.round(rng.normal(size=(n, 2)), 1)
+        cost = np.linalg.norm(x[:, None] - y[None], ord=np.inf, axis=-1)
+        brute = min(max(cost[i, p[i]] for i in range(n)) for p in itertools.permutations(range(n)))
+        sep, d = peaks_separable([tuple(r) for r in x], [tuple(r) for r in y], (1.0, 1.0))
+        assert d == brute and sep == (brute > 1.0)
+
+
+def test_peaks_separable_verdict_is_stable_under_rounding_noise():
+    """Float32-sized perturbations change a verdict only right at d = 1."""
+    import numpy as np
+
+    from nmrforge.twins.dimensions import peaks_separable
+
+    rng = np.random.default_rng(2)
+    for _ in range(300):
+        n = int(rng.integers(2, 12))
+        x, y = rng.normal(size=(n, 2)), rng.normal(size=(n, 2)) * 0.5
+        sep, d = peaks_separable([tuple(r) for r in x], [tuple(r) for r in y], (1.0, 1.0))
+        if abs(d - 1.0) < 1e-5:
+            continue
+        xn = x + rng.uniform(-1e-6, 1e-6, size=x.shape)
+        assert peaks_separable([tuple(r) for r in xn], [tuple(r) for r in y], (1.0, 1.0))[0] == sep
+
+
+def test_peaks_separable_rejects_bad_input():
+    import numpy as np
+    import pytest
+
+    from nmrforge.twins.dimensions import _bottleneck, peaks_separable
+
+    with pytest.raises(ValueError):
+        peaks_separable([(1.0,), (float("nan"),)], [(1.0,), (50.0,)], (1.344,))
+    with pytest.raises(ValueError):
+        peaks_separable([(0.0, 0.0)], [(0.2, 5.0)], (1.344,))  # one tolerance, two axes
+    with pytest.raises(ValueError):
+        _bottleneck(np.ones((2, 3)))
+
+
+def _fake_shifts(mol):
+    # distinct, deterministic shifts per atom, keyed by a renumbering-invariant label
+    from rdkit import Chem
+
+    ranks = list(Chem.CanonicalRankAtoms(mol, breakTies=True))
+    return {i: (10.0 + ranks[i] if a.GetSymbol() == "C" else 1.0 + 0.3 * ranks[i])
+            for i, a in enumerate(mol.GetAtoms()) if a.GetSymbol() in ("C", "H")}
+
+
+def test_cosy_peaks_do_not_depend_on_atom_order():
+    import random
+
+    from rdkit import Chem
+
+    from nmrforge.twins.dimensions import cross_peaks
+
+    mol = Chem.AddHs(Chem.MolFromSmiles("CCC(C)CC=O"))
+    order = list(range(mol.GetNumAtoms()))
+    random.Random(1).shuffle(order)
+    other = Chem.RenumberAtoms(mol, order)
+    for experiment in ("cosy", "hmbc", "hsqc", "1H"):
+        x = np.array(cross_peaks(mol, _fake_shifts(mol), experiment))
+        y = np.array(cross_peaks(other, _fake_shifts(other), experiment))
+        assert x.shape == y.shape and np.allclose(x, y), experiment
+    assert all(lo <= hi for lo, hi in cross_peaks(mol, _fake_shifts(mol), "cosy"))
+
+
+def test_exchangeable_protons_are_left_out_by_default():
+    from rdkit import Chem
+
+    from nmrforge.twins.dimensions import cross_peaks
+
+    mol = Chem.AddHs(Chem.MolFromSmiles("NCCO"))
+    shifts = _fake_shifts(mol)
+    assert len(cross_peaks(mol, shifts, "1H")) == 2            # the two CH2 groups
+    assert len(cross_peaks(mol, shifts, "1H", exchangeable=True)) == 4
+    assert len(cross_peaks(mol, {**shifts, 0: 40.0}, "hsqc15n")) == 1   # NH2 still seen
+
+
+def test_check_candidates_finds_a_known_twin_and_what_separates_it():
+    import pytest
+
+    pytest.importorskip("torch")
+    from nmrforge.twins import check_candidates
+
+    # a GEOM-Drug constitutional twin pair from the study (worst 13C 0.04 ppm)
+    a = "CCOC(=O)c1[nH]c(C)c(C(=O)OCc2ccc(C)cc2)c1C"
+    b = "CCOC(=O)c1c(C)[nH]c(C(=O)OCc2ccc(C)cc2)c1C"
+    twins = check_candidates([a, b, "CCCCCCO"])
+    assert len(twins) == 1
+    t = twins[0]
+    assert {t.a, t.b} == {a, b} and t.worst_13c_ppm < 0.1
+    assert t.separated_by == "hmbc"
+    assert [r.experiment for r in t.ladder] == ["13C", "1H", "hsqc", "cosy", "hmbc"]

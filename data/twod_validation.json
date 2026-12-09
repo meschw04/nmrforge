@@ -4,6 +4,10 @@
    "matched": 34,
    "total": 34
   },
+  "precision": {
+   "graph_listed": 6,
+   "in_record": 6
+  },
   "by_separation": {
    "2": {
     "matched": 6,
@@ -27,25 +31,33 @@
     "record": "3,5-Bis(trifluoromethyl)aniline-sym__compound1.nmredata",
     "matched": 0,
     "reference": 0,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": 0,
+    "graph_listed_in_record": 0
    },
    {
     "record": "arborinine_full_assignments-a__compound1.nmredata",
     "matched": 6,
     "reference": 6,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": 3,
+    "graph_listed_in_record": 3
    },
    {
     "record": "arborinine_full_assignments__compound1.nmredata",
     "matched": 6,
     "reference": 6,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": null,
+    "graph_listed_in_record": null
    },
    {
     "record": "caryophyllene_oxide_full_assignments_hasError__compound1.nmredata",
     "matched": 22,
     "reference": 22,
-    "known_error": true
+    "known_error": true,
+    "graph_listed": 3,
+    "graph_listed_in_record": 3
    }
   ]
  },
@@ -53,6 +65,10 @@
   "overall": {
    "matched": 89,
    "total": 94
+  },
+  "precision": {
+   "graph_listed": 59,
+   "in_record": 46
   },
   "by_separation": {
    "1": {
@@ -85,25 +101,33 @@
     "record": "3,5-Bis(trifluoromethyl)aniline-sym__compound1.nmredata",
     "matched": 0,
     "reference": 0,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": 0,
+    "graph_listed_in_record": 0
    },
    {
     "record": "arborinine_full_assignments-a__compound1.nmredata",
     "matched": 15,
     "reference": 15,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": 21,
+    "graph_listed_in_record": 12
    },
    {
     "record": "arborinine_full_assignments__compound1.nmredata",
     "matched": 19,
     "reference": 21,
-    "known_error": false
+    "known_error": false,
+    "graph_listed": null,
+    "graph_listed_in_record": null
    },
    {
     "record": "caryophyllene_oxide_full_assignments_hasError__compound1.nmredata",
     "matched": 55,
     "reference": 58,
-    "known_error": true
+    "known_error": true,
+    "graph_listed": 38,
+    "graph_listed_in_record": 34
    }
   ]
  }

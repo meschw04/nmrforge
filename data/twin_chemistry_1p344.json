@@ -1,47 +1,49 @@
 {
  "threshold_ppm": 1.344,
- "corpus": 32526,
- "pairs": 41,
+ "corpus": 28075,
+ "pairs": 28,
  "twin_rate_by_size": {
   "1-4": {
-   "molecules": 2328,
-   "twinned": 8,
-   "rate_pct": 0.344
+   "molecules": 3137,
+   "twinned": 6,
+   "rate_pct": 0.191
   },
   "5-7": {
-   "molecules": 7727,
+   "molecules": 8302,
    "twinned": 20,
-   "rate_pct": 0.259
+   "rate_pct": 0.241
   },
   "8-10": {
-   "molecules": 8985,
-   "twinned": 20,
-   "rate_pct": 0.223
+   "molecules": 7615,
+   "twinned": 8,
+   "rate_pct": 0.105
   },
   "11-14": {
-   "molecules": 6804,
-   "twinned": 24,
-   "rate_pct": 0.353
+   "molecules": 4861,
+   "twinned": 16,
+   "rate_pct": 0.329
   },
   "15-20": {
-   "molecules": 4518,
+   "molecules": 2711,
    "twinned": 2,
-   "rate_pct": 0.044
+   "rate_pct": 0.074
   },
   "21+": {
-   "molecules": 2164,
-   "twinned": 8,
-   "rate_pct": 0.37
+   "molecules": 1449,
+   "twinned": 4,
+   "rate_pct": 0.276
   }
  },
  "separating_power_by_size": {},
- "separating_power_by_chemistry": {
-  "aromatic-rich": {
-   "pairs": 25,
-   "1H": 48.0,
-   "hsqc": 60.0,
-   "cosy": 52.0,
-   "hmbc": 96.0
+ "separating_power_by_chemistry": {},
+ "separating_power_by_skeleton": {
+  "different skeleton": {
+   "pairs": 28,
+   "1H": 42.86,
+   "hsqc": 53.57,
+   "cosy": 53.57,
+   "hmbc": 92.86
   }
- }
+ },
+ "include_stereo": false
 }

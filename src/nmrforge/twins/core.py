@@ -119,7 +119,11 @@ class TwinPair:
 
 def find_twins(spectra, *, threshold: float, require_distinct=None,
                metric: str = "max"):
-    """Every pair closer than ``threshold`` ppm, as a Wasserstein-1 mean.
+    """Every pair closer than ``threshold`` ppm by ``metric``.
+
+    The default, ``"max"``, is the worst-matched peak of the sorted
+    pairing, which in one dimension is the exact bottleneck matching of
+    the paper's Eq. (1); ``"mean"`` gives the Wasserstein-1 mean.
 
     ``threshold`` should be a resolution -- a linewidth, or the error of
     the forward map being used -- not a number chosen for a pleasing

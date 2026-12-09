@@ -21,8 +21,9 @@ forward map cannot separate.
 Cross-peak lists are taken from the molecular graph rather than by
 running the simulator on all 130,000 molecules. That shortcut is only
 defensible because the simulator was checked against assigned
-experimental correlations first: COSY 34/34, HMBC 86/89 within its
-coupling model, HSQC 1730/1730. The graph predicts the peaks; the
+experimental correlations first: COSY 28/28 and HMBC 86/89 within the
+coupling model, HSQC 1854/1854, and 46 of 59 graph-listed HMBC peaks
+appear in fully assigned records (examples/validate_2d.py). The graph predicts the peaks; the
 simulator was shown to produce them.
 """
 
@@ -76,12 +77,20 @@ def _classes(mol):
 
 
 def cross_peaks(mol, shifts: dict[int, float], experiment: str, *,
-                cluster_ppm: float | None = None):
+                cluster_ppm: float | None = None, exchangeable: bool = False):
     """The correlations an experiment should show, from the graph.
 
     ``shifts`` is per atom. Returns a list of tuples: one value for a 1D
     experiment, (direct, indirect) for a 2D one, collapsed onto
-    equivalence classes so a methyl counts once.
+    equivalence classes so a methyl counts once. A symmetric experiment
+    (COSY, INADEQUATE) gives each peak in shift order, so that the result
+    does not depend on how the atoms are numbered.
+
+    Protons on O, N and S are left out unless ``exchangeable`` is set,
+    except in the 1H-15N HSQC, which observes them directly. Their shifts
+    depend on solvent, concentration and temperature, they are often
+    broadened or missing, and the shift models are not trained to predict
+    them, so no prediction error stated for carbon-bound protons applies.
     """
     from rdkit.Chem import rdmolops
 
@@ -90,6 +99,11 @@ def cross_peaks(mol, shifts: dict[int, float], experiment: str, *,
     rep = _classes(mol)
     dist = rdmolops.GetDistanceMatrix(mol)
     sym = {i: mol.GetAtomWithIdx(i).GetSymbol() for i in range(mol.GetNumAtoms())}
+    if not exchangeable and experiment != "hsqc15n":
+        shifts = {i: v for i, v in shifts.items()
+                  if not (sym.get(i) == "H" and
+                          any(nb.GetSymbol() in ("O", "N", "S")
+                              for nb in mol.GetAtomWithIdx(i).GetNeighbors()))}
 
     def collapse(pairs):
         seen: dict[tuple, list[tuple]] = {}
@@ -120,13 +134,13 @@ def cross_peaks(mol, shifts: dict[int, float], experiment: str, *,
 
     if experiment == "13c_dept":
         # 13C with DEPT multiplicity: (shift, attached protons)
-        out = {}
+        out: dict[int, tuple[list[float], float]] = {}
         for i in shifts:
             if sym.get(i) == "C":
                 n_h = sum(1 for nb in mol.GetAtomWithIdx(i).GetNeighbors()
                           if nb.GetSymbol() == "H")
-                out.setdefault(rep.get(i, i), (shifts[i], float(n_h)))
-        return sorted(out.values())
+                out.setdefault(rep.get(i, i), ([], float(n_h)))[0].append(shifts[i])
+        return sorted((float(np.mean(v)), n_h) for v, n_h in out.values())
 
     if experiment in ("13C", "1H", "15N"):
         want = {"13C": "C", "1H": "H", "15N": "N"}[experiment]
@@ -162,7 +176,8 @@ def cross_peaks(mol, shifts: dict[int, float], experiment: str, *,
                 pairs.append(((rep.get(i, i), rep.get(k, k)), (shifts[i], shifts[k])))
             elif (experiment == "cosy" and sym.get(k) == "H"
                   and 2 <= n <= 3 and rep.get(i, i) < rep.get(k, k)):
-                pairs.append(((rep.get(i, i), rep.get(k, k)), (shifts[i], shifts[k])))
+                # symmetric about the diagonal: store each peak in shift order
+                pairs.append(((rep.get(i, i), rep.get(k, k)), tuple(sorted((shifts[i], shifts[k])))))
     return collapse(pairs)
 
 
@@ -174,23 +189,58 @@ def peaks_separable(a, b, tolerances) -> tuple[bool, float]:
     Otherwise the peaks are matched optimally and the pair is separable
     when the best possible matching still leaves a peak further than the
     tolerance allows.
-    """
-    from scipy.optimize import linear_sum_assignment
 
+    "Best" means the bottleneck matching of the paper's Eq. (1): the one
+    whose worst-matched peak is closest. An earlier version took the
+    minimum-*sum* matching (``linear_sum_assignment``) and reported its
+    worst peak. That is never smaller than the bottleneck value, often
+    larger, and because min-sum matchings are frequently tied it jumped
+    with float32 rounding noise in the predicted shifts (GPU against CPU
+    flipped 5 of 497 1H verdicts and 10 DEPT ones).
+    """
     if len(a) != len(b):
         return True, float("inf")
     if not a:
         return False, 0.0
 
     x, y = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
-    tol = np.asarray(tolerances, dtype=float)[:x.shape[1]]
+    if x.ndim != 2 or x.shape != y.shape:
+        raise ValueError(f"peak lists must have one shape, got {x.shape} and {y.shape}")
+    if np.isnan(x).any() or np.isnan(y).any():
+        raise ValueError("NaN in peak positions")
+    tol = np.asarray(tolerances, dtype=float).ravel()
+    if tol.size < x.shape[1]:
+        # a short tuple would broadcast one tolerance over every axis
+        raise ValueError(f"{tol.size} tolerances for {x.shape[1]}-dimensional peaks")
+    tol = tol[:x.shape[1]]
     # cost in units of the tolerance, so axes with different scales are
     # weighted by how well each is actually predicted
     cost = np.linalg.norm(
         (x[:, None, :] - y[None, :, :]) / tol, ord=np.inf, axis=-1)
-    rows, cols = linear_sum_assignment(cost)
-    worst = float(cost[rows, cols].max())
+    worst = _bottleneck(cost)
     return worst > 1.0, worst
+
+
+def _bottleneck(cost: np.ndarray) -> float:
+    """Smallest t such that a perfect matching uses only costs <= t."""
+    from scipy.sparse import csr_matrix
+    from scipy.sparse.csgraph import maximum_bipartite_matching
+
+    if cost.ndim != 2 or cost.shape[0] != cost.shape[1]:
+        raise ValueError(f"square cost matrix required, got {cost.shape}")
+    if np.isnan(cost).any():
+        raise ValueError("NaN in cost matrix")
+    n = cost.shape[0]
+    values = np.unique(cost)
+    lo, hi = 0, len(values) - 1
+    while lo < hi:
+        mid = (lo + hi) // 2
+        match = maximum_bipartite_matching(csr_matrix(cost <= values[mid]), perm_type="column")
+        if int((match >= 0).sum()) == n:
+            hi = mid
+        else:
+            lo = mid + 1
+    return float(values[lo])
 
 
 def axes_for(tolerance=None) -> dict[str, tuple[float, ...]]:

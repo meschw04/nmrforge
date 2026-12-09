@@ -50,31 +50,57 @@ def atom_map(src, dst) -> dict[int, int] | None:
     return {src_idx: dst_idx for dst_idx, src_idx in enumerate(match)}
 
 
+def _graph_key(mol):
+    """Elements and connectivity, ignoring bond orders, charges and geometry."""
+    from rdkit.Chem.rdMolHash import HashFunction, MolHash
+
+    return MolHash(Chem.Mol(mol), HashFunction.ElementGraph)
+
+
+def _input_graph(inp: Path):
+    """The molecule an ORCA input describes, with connectivity from its geometry."""
+    from rdkit.Chem import rdDetermineBonds
+
+    block = inp.read_text(errors="replace").split("* xyz", 1)[-1].split("*", 1)[0].splitlines()[1:]
+    lines = [ln for ln in block if ln.split()]
+    mol = Chem.MolFromXYZBlock(f"{len(lines)}\n\n" + "\n".join(lines))
+    if mol is None:
+        return None
+    rdDetermineBonds.DetermineConnectivity(mol)
+    return mol
+
+
 def reuse_scratch(names, molecules, scratch=Path("/tmp/nmrforge")):
-    """Parameters from ORCA outputs already on disk, keyed like compute_many.
+    """Parameters from ORCA outputs already on disk.
 
     The outputs behind the published numbers are frozen in
     data/frozen/nitrogen_orca.tar.xz; unpack it and pass ``--scratch``.
+    An output is matched to a molecule by its graph (elements and
+    connectivity read from the input geometry), not by the name of its
+    directory, since the names are positions in a pair list that changes
+    whenever the corpus does. ``names`` is kept for the call signature.
     """
     from nmrforge.engines.orca import parse_orca_output
 
+    by_graph: dict[str, Path] = {}
+    for d in sorted(scratch.glob("*_*"), key=lambda q: q.stat().st_mtime):
+        f = d / "nmr.out"
+        if not (f.exists() and (d / "nmr.inp").exists()):
+            continue
+        if "ORCA TERMINATED NORMALLY" not in f.read_text(errors="replace"):
+            continue
+        g = _input_graph(d / "nmr.inp")
+        if g is not None:
+            by_graph[_graph_key(g)] = f          # latest finished run wins
     out = []
-    for name, mol in zip(names, molecules, strict=True):
-        best = None
-        for d in sorted(scratch.glob(f"{name}_*"), key=lambda q: q.stat().st_mtime):
-            f = d / "nmr.out"
-            if f.exists() and "ORCA TERMINATED NORMALLY" in f.read_text(errors="replace"):
-                best = f
-        # the directory name says which molecule this was meant to be; the
-        # input file says which it was. Trust the second.
+    for _name, mol in zip(names, molecules, strict=True):
+        best = by_graph.get(_graph_key(mol.rdkit_mol)) if mol.rdkit_mol is not None else None
+        # shieldings are read by atom position, so the atom order must agree too
         if best is not None:
-            inp = (best.parent / "nmr.inp").read_text(errors="replace")
-            block = inp.split("* xyz", 1)[-1].split("*", 1)[0].splitlines()[1:]
-            elements = [ln.split()[0] for ln in block if ln.split()]
-            if elements != list(mol.symbols):
+            g = _input_graph(best.parent / "nmr.inp")
+            if [a.GetSymbol() for a in g.GetAtoms()] != list(mol.symbols):
                 best = None
-        out.append(parse_orca_output(best.read_text(errors="replace"), mol)
-                   if best else None)
+        out.append(parse_orca_output(best.read_text(errors="replace"), mol) if best else None)
     return out
 
 
@@ -103,7 +129,7 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
 
     sys.path.insert(0, str(Path(__file__).parent))
-    from find_twins import build_corpus
+    from find_twins import build_corpus, with_measured
     from twin_chemistry import chemistry
     from twin_ladder import predict_shifts
 
@@ -139,7 +165,7 @@ def main(argv=None) -> int:
     if not pairs:
         return 0
 
-    mols, index, smiles_of = [], {}, []
+    mols, index, smiles_of, spectra = [], {}, [], []
     for p in pairs:
         for s in (p.a, p.b):
             if s.identifier not in index:
@@ -149,11 +175,14 @@ def main(argv=None) -> int:
                 index[s.identifier] = len(mols)
                 mols.append(m)
                 smiles_of.append(s.smiles)
+                spectra.append(s)
     print(f"{len(mols)} distinct molecules", flush=True)
 
-    # 13C and 1H from the shipped network, as in the other sweeps
+    # 1H from the shipped network and 13C from measurement: the pairs are
+    # twins on measured 13C, so predicted 13C would let the network's error
+    # separate them (find_twins.with_measured)
     device = torch.device(args.device if torch.cuda.is_available() else "cpu")
-    shifts = predict_shifts(mols, device)
+    shifts = [with_measured(s, sp) for s, sp in zip(predict_shifts(mols, device), spectra, strict=True)]
 
     # 15N from DFT, at the protocol its factors were fitted for
     t0 = time.time()
@@ -230,6 +259,7 @@ def main(argv=None) -> int:
     overall = defaultdict(list)
     amide = defaultdict(list)
     set_aside = 0
+    no_dft = 0
     for p in pairs:
         if not constitutional(p.a, p.b):
             set_aside += 1
@@ -239,6 +269,7 @@ def main(argv=None) -> int:
         ia = index.get(p.a.identifier)
         ib = index.get(p.b.identifier)
         if ia is None or ib is None or ia not in usable or ib not in usable:
+            no_dft += 1
             continue
         is_amide = ("amide / peptide-like" in chemistry(mols[ia])
                     and "amide / peptide-like" in chemistry(mols[ib]))
@@ -277,6 +308,7 @@ def main(argv=None) -> int:
     report["stereo_pairs_set_aside"] = set_aside
     print(f"{set_aside} same-skeleton pairs set aside")
     report["pairs_scored"] = len(overall.get("1H", []))
+    report["pairs_without_15n_dft"] = no_dft
     report["amide_pairs"] = len(amide.get("1H", []))
     print(f"\n{report['pairs_scored']} pairs scored, "
           f"{report['amide_pairs']} of them amide")

@@ -33,6 +33,9 @@ nmr.out
 data/raw/**
 !data/raw/*/
 !data/raw/*/README.md
+# BMRB revises its pooled statistics in place, so the copy the study used is
+# kept (BMRB data are redistributable; see data/raw/bmrb-stats/README.md)
+!data/raw/bmrb-stats/aa_filt.csv
 data/cache/
 data/downloads/
 
@@ -41,3 +44,7 @@ data/ml/
 data/*.partial.json
 .logs/
 docs/paper/template/
+
+# Windows alternate-data-stream files left by downloads on WSL
+*:Zone.Identifier
+*:PG$Secure

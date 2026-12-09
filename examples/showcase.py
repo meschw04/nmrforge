@@ -1,4 +1,11 @@
-"""Render a panel of experiments on one molecule, to eyeball the output."""
+"""Render a panel of experiments on one molecule, to eyeball the output.
+
+    python examples/showcase.py                       # ethyl acetate, showcase.png
+    python examples/showcase.py "CC(C)=O" --out acetone.png
+"""
+import argparse
+from pathlib import Path
+
 import matplotlib
 
 matplotlib.use("Agg")
@@ -6,8 +13,12 @@ import matplotlib.pyplot as plt
 
 import nmrforge as nf
 
-MOLECULE = "CC(=O)OCC"   # ethyl acetate
-FIELD = 400.0
+ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+ap.add_argument("molecule", nargs="?", default="CC(=O)OCC", help="SMILES (default: ethyl acetate)")
+ap.add_argument("--field", type=float, default=400.0, help="1H frequency in MHz")
+ap.add_argument("--out", type=Path, default=Path("showcase.png"))
+args = ap.parse_args()
+MOLECULE, FIELD = args.molecule, args.field
 
 fig, axes = plt.subplots(2, 3, figsize=(16, 9))
 plans = [
@@ -24,5 +35,6 @@ for ax, (exp, kw, title) in zip(axes.ravel(), plans, strict=True):
     print(f"{exp:12s} {len(r.peaks):6d} transitions  {r.timings['simulate']:.2f}s")
 fig.suptitle(f"nmrforge: {MOLECULE} at {FIELD:.0f} MHz (level='fast')", fontsize=13)
 fig.tight_layout()
-fig.savefig("/tmp/nf/showcase.png", dpi=100)
-print("written /tmp/nf/showcase.png")
+args.out.parent.mkdir(parents=True, exist_ok=True)
+fig.savefig(args.out, dpi=100)
+print(f"written {args.out}")

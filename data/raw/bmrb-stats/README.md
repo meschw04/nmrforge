@@ -12,8 +12,8 @@ Fetch with `nmrforge data --fetch`.
 
 **Cite:** Hoch et al., Nucleic Acids Res. 51, D368 (2023), doi:10.1093/nar/gkac1050
 
-BMRB updates these statistics over time; the SHA-256 of the file the study used is frozen in data/frozen/inputs.json.
+BMRB updates these statistics in place, and the copy the original study used (SHA-256 20d68c24...) could no longer be downloaded by November 2026. The file retrieved on 2026-11-23 is therefore committed here (an exception to the rule that nothing in data/raw/ is tracked) and its hash frozen in data/frozen/inputs.json. Against the earlier file it moves each experiment's typing accuracy by at most 0.03 percentage points, which changes no published value.
 
 ---
 
-Written by `nmrforge data --init`. Record where the files came from and when, so the provenance survives. Nothing in `data/raw/` is tracked by git except this README.
+Written by `nmrforge data --init`. Record where the files came from and when, so the provenance survives. Nothing in `data/raw/` is tracked by git except the READMEs and, here, aa_filt.csv.
