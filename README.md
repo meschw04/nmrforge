@@ -293,6 +293,11 @@ will be added here on publication) and the data behind the level you used,
 such as nmrshiftdb2 for the shipped networks and DELTA50 for its scaling
 factors. [CITATION.cff](CITATION.cff) has the details.
 
+The release used in the paper is archived on Zenodo at
+[10.5281/zenodo.25018349](https://doi.org/10.5281/zenodo.25018349), and the
+nmrshiftdb2 shift table it was trained on at
+[10.5281/zenodo.25025991](https://doi.org/10.5281/zenodo.25025991).
+
 ## Licence
 
 The code is MIT ([LICENSE](LICENSE)). The trained weights in
