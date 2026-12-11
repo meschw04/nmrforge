@@ -86,7 +86,7 @@ Other limits worth knowing:
 
 ## Provenance and licence
 
-Trained on nmrshiftdb2 (CC BY-SA 4.0). **The weights are distributed
+Trained on nmrshiftdb2 (nmrshiftdb2 Data License, an ODbL-based share-alike license). **The weights are distributed
 under CC BY-SA 4.0**, not the package's MIT licence — redistributing
 them or anything derived from them requires the same terms and credit to
 nmrshiftdb2. See `LICENSE-MODELS` at the repository root.

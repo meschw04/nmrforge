@@ -8,9 +8,11 @@ Licence:     Creative Commons Attribution-ShareAlike 4.0 International
 Why these terms and not the code's
 ----------------------------------
 The weights were fitted to assigned spectra from nmrshiftdb2, which is
-published under CC BY-SA 4.0. A model trained on a share-alike dataset is
-best treated as a derivative of it, so the weights carry nmrshiftdb2's
-licence forward rather than the package's MIT licence. The code and the
+published under the nmrshiftdb2 Data License, an extension of the Open
+Database License (ODbL) with share-alike terms. A model trained on a
+share-alike dataset is best treated as a derivative of it, so the weights
+are released under a share-alike licence, CC BY-SA 4.0, rather than the
+package's MIT licence. The code and the
 weights are separate works distributed together; using the code does not
 put your own project under share-alike terms.
 
@@ -32,7 +34,7 @@ Attribution for the training data
 Steinbeck, C.; Krause, S.; Kuhn, S. NMRShiftDB -- Constructing a Free
 Chemical Information System with Open-Source Components.
 J. Chem. Inf. Comput. Sci. 2003, 43 (6), 1733-1739.
-https://nmrshiftdb.nmr.uni-koeln.de/   Licence: CC BY-SA 4.0
+https://nmrshiftdb.nmr.uni-koeln.de/   Licence: nmrshiftdb2 Data License (ODbL-based)
 
 What is deliberately absent
 ---------------------------

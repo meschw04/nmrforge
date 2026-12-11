@@ -302,5 +302,6 @@ nmrshiftdb2 shift table it was trained on at
 
 The code is MIT ([LICENSE](LICENSE)). The trained weights in
 `src/nmrforge/data/models/` are CC BY-SA 4.0 ([LICENSE-MODELS](LICENSE-MODELS)),
-because they were fitted to nmrshiftdb2, which carries that licence. Using the
+because they were fitted to nmrshiftdb2, whose data license (an extension of
+the ODbL) has share-alike terms. Using the
 models to make predictions puts no licence on the predictions or on your work.

@@ -5,8 +5,8 @@ at the same point in training and a single shared model is worse at both
 than two models are at one each.
 
 Licensing is worth stating here rather than only in a file nobody opens.
-These weights were fitted to nmrshiftdb2, which is CC BY-SA 4.0, and are
-distributed under that same licence: if you redistribute them, or a model
+These weights were fitted to nmrshiftdb2, whose data license (an extension
+of the ODbL) is share-alike, and are distributed under CC BY-SA 4.0: if you redistribute them, or a model
 derived from them, it has to carry the same terms and credit
 nmrshiftdb2. The package's own code is MIT and unaffected -- the two
 travel together but are separate works. Nothing under a NonCommercial
