@@ -284,7 +284,7 @@ def power_by_size(t, theme):
     ax.set_xticks(x, [f"{b}\nn={d[b]['pairs']}" for b in bins])
     ax.set_xlabel("distinct ¹³C resonances per molecule")
     ax.set_ylabel("¹³C twins separated (%)")
-    ax.set_ylim(40, 100)
+    ax.set_ylim(0, 100)
     ax.set_xlim(-0.3, len(bins) - 0.7)
     if not rates.exists():
         legend(ax, t, ncol=4, loc="lower center", bbox_to_anchor=(0.5, 1.0))

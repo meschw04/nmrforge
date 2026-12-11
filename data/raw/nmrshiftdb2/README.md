@@ -6,7 +6,7 @@
 
 **Source:** https://sourceforge.net/projects/nmrshiftdb2/files/data/
 **Licence:** nmrshiftdb2 licence (ODbL-derived). Clause 4.5 names NMR prediction software and requires an OSI licence — MIT satisfies it. Share-alike applies to any derived subset we publish.
-**Redistributable:** the raw files no — keep them out of git and out of any release. The derived shift table (`data/ml/nmrshiftdb_shifts.jsonl`, from `examples/extract_shifts.py`) is deposited with the paper's OSF data under the same nmrshiftdb2 Data License, as share-alike requires, so that a rerun does not depend on SourceForge still serving the 2026-03-15 files.
+**Redistributable:** the raw files no — keep them out of git and out of any release. The derived shift table (`data/ml/nmrshiftdb_shifts.jsonl`, from `examples/extract_shifts.py`) is deposited as its own Zenodo record (10.5281/zenodo.25025991), separate from the code archive (10.5281/zenodo.25018349), under the same nmrshiftdb2 Data License, as share-alike requires, so that a rerun does not depend on SourceForge still serving the 2026-03-15 files.
 
 **Fetch by hand.** SourceForge download pages need a browser.
 
